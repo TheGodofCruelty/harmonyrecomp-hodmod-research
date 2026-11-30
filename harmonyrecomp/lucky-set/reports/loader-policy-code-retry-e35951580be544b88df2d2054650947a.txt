@@ -1,0 +1,56 @@
+BUILD ONLY: No game or loader launched; no package imported, enabled, installed or applied.
+DANGER: Output contains a DIFFERENT replacement byte at a placeholder host RVA. NEVER enable, install or apply it.
+This is not a valid game patch. Even a loader listing does not prove policy or native DLL activation.
+UTC: 2026-11-30T12:06:27.6848888Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Source: D:\Games\Retro\Recompiles\harmonyrecomp\Research\loader-policy-diagnostics-d670acbcdb554d78a4888a004b6ccb5e\policy-code-capability.hodmod
+Source SHA256 before: 56BF4E5FAF1111BC0809D05EC0BC7AE52742598E77B955A69EAA43E1FAD46420
+Source SHA256 after:  56BF4E5FAF1111BC0809D05EC0BC7AE52742598E77B955A69EAA43E1FAD46420
+Package: D:\Games\Retro\Recompiles\harmonyrecomp\Research\loader-policy-code-retry-e35951580be544b88df2d2054650947a\policy-code-capability-retry.hodmod
+Package SHA256: 7AFE916048CCF7DDAAC7F35A3B8F907EFFCE33F29193BE37A2CCF16DC4643A68
+Saved ZIP re-opened: exactly one root hodmod.json; saved JSON matches generated JSON.
+Saved manifest:
+{
+    "format":  "hodmod",
+    "format_version":  1,
+    "id":  "policy-code-retry-e35951580be5",
+    "version":  1,
+    "title":  "Policy diagnostic - code retry",
+    "summary":  "Diagnostic only. Never enable or use in the game.",
+    "warning":  "Placeholder code write. NEVER enable, install or apply this mod.",
+    "needs":  [
+                  "code-patch"
+              ],
+    "builds":  [
+                   {
+                       "tested":  false,
+                       "family":  "wrexxial",
+                       "name":  "wrexxial-v0.6.0"
+                   }
+               ],
+    "groups":  [
+                   {
+                       "when":  "early",
+                       "id":  "diagnostic",
+                       "families":  [
+                                        "wrexxial"
+                                    ],
+                       "writes":  [
+                                      {
+                                          "what":  "Placeholder only; do not enable.",
+                                          "target":  {
+                                                         "kind":  "host-rva",
+                                                         "rva":  {
+                                                                     "wrexxial-v0.6.0":  "0x1000"
+                                                                 }
+                                                     },
+                                          "expect":  "FF",
+                                          "id":  "placeholder",
+                                          "write":  "FE"
+                                      }
+                                  ]
+                   }
+               ]
+}
+No installed files were intentionally changed; only the original package was hash-checked.
+Parser behavior and exact cause of the prior validation error remain unverified.

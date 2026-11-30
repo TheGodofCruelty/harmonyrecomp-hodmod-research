@@ -1,0 +1,25 @@
+Lucky builder probe: read-only inspection of generated files
+Loader data: C:\Users\TheGodofCruelty\Documents\harmonyrecomp
+Search: guardset_dlc*.dat containing 11 22 33 44 55 66 77 88.
+A missing match can mean the loader has not generated output, or writes it elsewhere.
+This cannot establish item text lookup or in-game safety.
+
+=== C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\item\guardset_dlc61.dat ===
+SHA-256: DFF3CB1C3CCE67FD9927740A0334D2067B4589B1965B74B9AB7B12711E4A7181
+Length=98; marker offset=0x10; first=0xFA
+Magic=GURD; version=1; count=1
+At recipe row +8:  F4 02 00 00
+At recipe row +58: 00 63
+At recipe row +70: 00 00 04 D2
+Final 4 bytes:     00 01 00 D2
+0000: 47 55 52 44 00 00 00 01 00 00 00 01 00 00 00 FA
+0010: 11 22 33 44 55 66 77 88 F4 02 00 00 00 00 00 00
+0020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0040: 00 00 00 00 00 00 00 00 00 00 00 63 00 00 00 00
+0050: 00 00 00 00 00 00 00 00 04 D2 00 00 00 00 00 01
+0060: 00 D2
+Nearby English text bank: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\text\textres61_en.txrc; bytes=128; SHA-256=5C9B5032DE31CF9679969D7F7B20DFEBA4B2548299704887F342797B94BF3B6B
+
+Guard table candidates scanned: 5; probe marker matches: 1
+Current base guardset SHA-256: E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050

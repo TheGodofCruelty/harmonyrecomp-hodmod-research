@@ -1,0 +1,76 @@
+V2: retained process handle and asynchronous child output capture.
+WINDOWS SYNTHETIC COMPONENT TEST: executes a copy of the reported native DLL in a separate PowerShell process.
+No game, loader state, installed packages, proxy, chain or saves are intentionally read or modified.
+DLL loading executes native code with current-user permissions; a child process and Research folder are not a security sandbox.
+Hash checks are snapshots, not atomic verification or proof of binary provenance. No independent PE inspection is performed.
+Synthetic test input is not live loader state. Authorization must always deny; this is not a plugin or game integration test.
+UTC: 2026-11-30T16:26:28.7322098Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\companion-state-component-run-061ac6a5e89b4955bf2b51da34a1874d
+Runner SHA-256: D3CEE66D986D98E0B817C76A30A024801037699CF7867ABB0FB51BD65351367C
+Original DLL: D:\Games\Retro\Recompiles\harmonyrecomp\Research\companion-state-component-build-a488dcf715c8420e84946685ae296dda\harmony-companion-state.dll
+Original DLL SHA-256 before: 4B86E4A807478EA7D03457E7A2001BD73D5FBB074E5758A8FB5BD1947917B845
+Copied DLL SHA-256 before: 4B86E4A807478EA7D03457E7A2001BD73D5FBB074E5758A8FB5BD1947917B845
+Child PowerShell: C:\Windows\system32\WindowsPowerShell\v1.0\PowerShell.exe
+Starting child once with a 90-second timeout; the copied DLL will be loaded and called.
+Child exit code: 0
+--- worker stdout ---
+Child DLL SHA-256 immediately before load: 4B86E4A807478EA7D03457E7A2001BD73D5FBB074E5758A8FB5BD1947917B845
+PASS ABI version : 1
+PASS enabled : 2
+PASS disabled : 3
+PASS missing id : 1
+PASS missing enabled : 4
+PASS string enabled : 4
+PASS null enabled : 4
+PASS non-object record : 4
+PASS unrelated nested key : 3
+PASS duplicate id : 0
+PASS case-colliding keys : 0
+PASS malformed json : 0
+PASS trailing content : 0
+PASS top level array : 0
+PASS leading-zero number : 0
+PASS escaped property refused : 0
+PASS non-ascii refused : 0
+PASS valid value escape : 2
+PASS case-sensitive id : 1
+PASS invalid requested id : 0
+PASS empty requested id : 0
+PASS empty input : 0
+PASS oversized input : 0
+PASS excess nesting : 0
+PASS 64 object keys : 2
+PASS 65 object keys refused : 0
+PASS null pointers : 0
+PASS deny observation=0 consent=0 : 0
+PASS deny observation=0 consent=1 : 0
+PASS deny observation=0 consent=2 : 0
+PASS deny observation=0 consent=4294967295 : 0
+PASS deny observation=1 consent=0 : 0
+PASS deny observation=1 consent=1 : 0
+PASS deny observation=1 consent=2 : 0
+PASS deny observation=1 consent=4294967295 : 0
+PASS deny observation=2 consent=0 : 0
+PASS deny observation=2 consent=1 : 0
+PASS deny observation=2 consent=2 : 0
+PASS deny observation=2 consent=4294967295 : 0
+PASS deny observation=3 consent=0 : 0
+PASS deny observation=3 consent=1 : 0
+PASS deny observation=3 consent=2 : 0
+PASS deny observation=3 consent=4294967295 : 0
+PASS deny observation=4 consent=0 : 0
+PASS deny observation=4 consent=1 : 0
+PASS deny observation=4 consent=2 : 0
+PASS deny observation=4 consent=4294967295 : 0
+PASS deny observation=4294967295 consent=0 : 0
+PASS deny observation=4294967295 consent=1 : 0
+PASS deny observation=4294967295 consent=2 : 0
+PASS deny observation=4294967295 consent=4294967295 : 0
+RESULT checks=51 failures=0
+
+--- worker stderr ---
+
+Original DLL SHA-256 after: 4B86E4A807478EA7D03457E7A2001BD73D5FBB074E5758A8FB5BD1947917B845
+Copied DLL SHA-256 after: 4B86E4A807478EA7D03457E7A2001BD73D5FBB074E5758A8FB5BD1947917B845
+WINDOWS CONTROL PASSED: synthetic inputs only; no loader authority or game integration established.

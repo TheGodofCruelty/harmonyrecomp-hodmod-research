@@ -1,0 +1,183 @@
+19-TARGET DISPATCH CONTROL: executes a game-named TEST HOST, not the game.
+The host loads the copied proxy and incomplete test chain plus real system DXGI; external side effects are possible.
+Research is not an OS sandbox. Never install or use the NULL-initialized chain with a real DXGI client.
+Checks 19 names and slots, but calls only CreateDXGIFactory1. No game, loader, soul-effect or .hodmod integration is tested.
+Process attach can execute before host preflight. This does not establish safe initialization, concurrency or game compatibility.
+UTC: 2026-11-30T11:49:56.8189681Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Fresh run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2
+No selected process names found; this is not a comprehensive process or offline-state check.
+Proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+RexRuntime SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+SystemDXGI SHA-256 before: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+SourceHost SHA-256 before: E7065636B7802CA0443FA056575B7D57FF6B27FE3A92E3AAB43ECD7DAF0E8AE2
+SourceChain SHA-256 before: 3AC3838F9E4CE01BAA826F76F78CB47903CA50F3AF561C9022A3BC097D1ADC33
+SHA-256: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2\harmonyrecomp.exe ; E7065636B7802CA0443FA056575B7D57FF6B27FE3A92E3AAB43ECD7DAF0E8AE2
+SHA-256: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2\dxgi.dll ; 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+SHA-256: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2\dxgi.chain.dll ; 3AC3838F9E4CE01BAA826F76F78CB47903CA50F3AF561C9022A3BC097D1ADC33
+Fresh directory contains only the three checked copies immediately before execution; checks are not atomic.
+Removed 0 inherited HOD_ variables from the host environment.
+Starting the test host once; timeout 20 seconds. Proxy process-attach occurs before host preflight completes.
+Timed out: False
+Exit code: 0
+--- stdout ---
+Loading copied proxy: process attach may have side effects before preflight.
+PASS: checked 19 proxy entries, chain thunks and NULL target slots; omitted name has NULL proxy slot.
+Loading system DXGI by absolute path after proxy attach.
+Resolved target name:
+ApplyCompatResolutionQuirking
+Resolved target address:
+0x00007FF891BBD9C0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+CompatString
+Resolved target address:
+0x00007FF891BAB9C0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+CompatValue
+Resolved target address:
+0x00007FF891BAB5E0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGIDumpJournal
+Resolved target address:
+0x00007FF891BF9F50
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+PIXBeginCapture
+Resolved target address:
+0x00007FF891BC07B0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+PIXEndCapture
+Resolved target address:
+0x00007FF891BC07B0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+PIXGetCaptureState
+Resolved target address:
+0x00007FF891BC07B0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+SetAppCompatStringPointer
+Resolved target address:
+0x00007FF891BFB840
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+UpdateHMDEmulationStatus
+Resolved target address:
+0x00007FF891BFC740
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+CreateDXGIFactory
+Resolved target address:
+0x00007FF891BBDF20
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+CreateDXGIFactory1
+Resolved target address:
+0x00007FF891BBE0C0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+CreateDXGIFactory2
+Resolved target address:
+0x00007FF891BBDFC0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGID3D10CreateDevice
+Resolved target address:
+0x00007FF891BC0600
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGID3D10CreateLayeredDevice
+Resolved target address:
+0x00007FF891BC0600
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGID3D10GetLayeredDeviceSize
+Resolved target address:
+0x00007FF891BC07B0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGID3D10RegisterLayers
+Resolved target address:
+0x00007FF891BC0600
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGIDeclareAdapterRemovalSupport
+Resolved target address:
+0x00007FF891BA82A0
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGIGetDebugInterface1
+Resolved target address:
+0x00007FF891BFD640
+Owning module path:
+C:\Windows\system32\dxgi.dll
+Resolved target name:
+DXGIReportAdapterConfiguration
+Resolved target address:
+0x00007FF891BA2830
+Owning module path:
+C:\Windows\system32\dxgi.dll
+PASS: 19 system names resolved; owning paths reported, not assumed to be system DXGI.
+PASS: rejected wrong count and NULL, configured 19 targets, rejected repeat; checked all slots.
+Direct system-name CreateDXGIFactory1:
+HRESULT (low 32 bits):
+0x0000000000000000
+PASS: non-null factory interface released.
+Chain CreateDXGIFactory1:
+HRESULT (low 32 bits):
+0x0000000000000000
+PASS: non-null factory interface released.
+Proxy CreateDXGIFactory1:
+HRESULT (low 32 bits):
+0x0000000000000000
+PASS: non-null factory interface released.
+CONTROL PASSED: configured single-threaded test only; no loader or game compatibility established.
+
+--- stderr ---
+
+Output checks: ordered markers=True; resolved names=19; expected name order=True; factory releases=3; failure markers=0.
+Runtime output checks passed; selected files will now be checked after execution.
+Proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Proxy unchanged: True
+Game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game unchanged: True
+RexRuntime SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+RexRuntime unchanged: True
+SystemDXGI SHA-256 after: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+SystemDXGI unchanged: True
+SourceHost SHA-256 after: E7065636B7802CA0443FA056575B7D57FF6B27FE3A92E3AAB43ECD7DAF0E8AE2
+SourceHost unchanged: True
+SourceChain SHA-256 after: 3AC3838F9E4CE01BAA826F76F78CB47903CA50F3AF561C9022A3BC097D1ADC33
+SourceChain unchanged: True
+Game-root chain exists after: False
+--- Run-directory entries after execution ---
+dxgi.chain.dll ; directory=False
+dxgi.dll ; directory=False
+harmonyrecomp.exe ; directory=False
+SHA-256: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2\harmonyrecomp.exe ; E7065636B7802CA0443FA056575B7D57FF6B27FE3A92E3AAB43ECD7DAF0E8AE2
+SHA-256: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2\dxgi.dll ; 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+SHA-256: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-dispatch-run-05a3bbb57f3e4c058d2d3b4efcc775b2\dxgi.chain.dll ; 3AC3838F9E4CE01BAA826F76F78CB47903CA50F3AF561C9022A3BC097D1ADC33
+RUNNER CHECKS PASSED: this isolated single-threaded Factory1 control only.
+Passing does not verify the other 18 APIs, omitted-name behavior, production initialization, game compatibility, soul effects or package activation.

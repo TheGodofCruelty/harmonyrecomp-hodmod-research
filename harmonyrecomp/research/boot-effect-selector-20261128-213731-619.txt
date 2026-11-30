@@ -1,0 +1,140 @@
+READ-ONLY ARMOR EFFECT SELECTOR AND CALLER TRACE
+Only this report is written. Game files, saves, archives, packages and settings are not modified.
+Source paths can reveal your Windows username. This is static analysis, not runtime evidence.
+Extracts selector helper sub_8246E5F0 and +/-30 lines around direct calls to sub_8245E2B0.
+The 78-byte lookup, effect selector, accumulator field and movement semantics still require verification.
+Source directory: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\generated\default
+Numbered files: 66
+
+=== ACCUMULATOR CALL sub_8245DF78 harmonyrecomp_recomp.21.cpp:14082 (context 14052-14112) ===
+14052: 	// cmpwi cr6,r6,3
+14053: 	ctx.cr6.compare<int32_t>(ctx.r6.s32, 3, ctx.xer);
+14054: 	// beq cr6,0x8245dfcc
+14055: 	if (ctx.cr6.eq) goto loc_8245DFCC;
+14056: 	// cmpwi cr6,r6,4
+14057: 	ctx.cr6.compare<int32_t>(ctx.r6.s32, 4, ctx.xer);
+14058: 	// beq cr6,0x8245dfb8
+14059: 	if (ctx.cr6.eq) goto loc_8245DFB8;
+14060: 	// cmpwi cr6,r6,6
+14061: 	ctx.cr6.compare<int32_t>(ctx.r6.s32, 6, ctx.xer);
+14062: 	// bne cr6,0x8245e2a4
+14063: 	if (!ctx.cr6.eq) goto loc_8245E2A4;
+14064: 	// mr r6,r9
+14065: 	ctx.r6.u64 = ctx.r9.u64;
+14066: 	// mr r5,r7
+14067: 	ctx.r5.u64 = ctx.r7.u64;
+14068: 	// bl 0x8245ede8
+14069: 	ctx.lr = 0x8245DFB4;
+14070: 	sub_8245EDE8(ctx, base);
+14071: 	// b 0x8245e2a4
+14072: 	goto loc_8245E2A4;
+14073: loc_8245DFB8:
+14074: 	// mr r5,r29
+14075: 	ctx.r5.u64 = ctx.r29.u64;
+14076: 	// mr r4,r8
+14077: 	ctx.r4.u64 = ctx.r8.u64;
+14078: 	// mr r3,r30
+14079: 	ctx.r3.u64 = ctx.r30.u64;
+14080: 	// bl 0x8245e2b0
+14081: 	ctx.lr = 0x8245DFC8;
+14082: 	sub_8245E2B0(ctx, base);
+14083: 	// b 0x8245e2a4
+14084: 	goto loc_8245E2A4;
+14085: loc_8245DFCC:
+14086: 	// mr r3,r30
+14087: 	ctx.r3.u64 = ctx.r30.u64;
+14088: 	// bl 0x8246c768
+14089: 	ctx.lr = 0x8245DFD4;
+14090: 	sub_8246C768(ctx, base);
+14091: 	// rlwinm. r11,r3,0,18,18
+14092: 	ctx.r11.u64 = __builtin_rotateleft64(ctx.r3.u32 | (ctx.r3.u64 << 32), 0) & 0x2000;
+14093: 	ctx.cr0.compare<int32_t>(ctx.r11.s32, 0, ctx.xer);
+14094: 	// beq 0x8245dfe4
+14095: 	if (ctx.cr0.eq) goto loc_8245DFE4;
+14096: 	// cmpwi cr6,r31,1
+14097: 	ctx.cr6.compare<int32_t>(ctx.r31.s32, 1, ctx.xer);
+14098: 	// beq cr6,0x8245e2a4
+14099: 	if (ctx.cr6.eq) goto loc_8245E2A4;
+14100: loc_8245DFE4:
+14101: 	// lis r31,-32110
+14102: 	ctx.r31.s64 = -2104360960;
+14103: 	// lwz r11,-9872(r31)
+14104: 	ctx.r11.u64 = REX_LOAD_U32(ctx.r31.u32 + -9872);
+14105: 	// cmplwi cr6,r11,0
+14106: 	ctx.cr6.compare<uint32_t>(ctx.r11.u32, 0, ctx.xer);
+14107: 	// beq cr6,0x8245e018
+14108: 	if (ctx.cr6.eq) goto loc_8245E018;
+14109: 	// lwz r3,4(r11)
+14110: 	ctx.r3.u64 = REX_LOAD_U32(ctx.r11.u32 + 4);
+14111: 	// cmplwi cr6,r3,0
+14112: 	ctx.cr6.compare<uint32_t>(ctx.r3.u32, 0, ctx.xer);
+
+=== SELECTOR DEFINITION sub_8246E5F0 harmonyrecomp_recomp.21.cpp:55007-55069 ===
+55007: DEFINE_REX_FUNC(sub_8246E5F0) {
+55008: 	REX_FUNC_PROLOGUE();
+55009: 	uint32_t ea{};
+55010: 	// mflr r12
+55011: 	ctx.r12.u64 = ctx.lr;
+55012: 	// stw r12,-8(r1)
+55013: 	REX_STORE_U32(ctx.r1.u32 + -8, ctx.r12.u32);
+55014: 	// stwu r1,-96(r1)
+55015: 	ea = -96 + ctx.r1.u32;
+55016: 	REX_STORE_U32(ea, ctx.r1.u32);
+55017: 	ctx.r1.u32 = ea;
+55018: 	// lis r11,-32110
+55019: 	ctx.r11.s64 = -2104360960;
+55020: 	// mr r5,r3
+55021: 	ctx.r5.u64 = ctx.r3.u64;
+55022: 	// lwz r11,-9852(r11)
+55023: 	ctx.r11.u64 = REX_LOAD_U32(ctx.r11.u32 + -9852);
+55024: 	// cmplwi cr6,r11,0
+55025: 	ctx.cr6.compare<uint32_t>(ctx.r11.u32, 0, ctx.xer);
+55026: 	// beq cr6,0x8246e630
+55027: 	if (ctx.cr6.eq) goto loc_8246E630;
+55028: 	// lwz r10,4(r11)
+55029: 	ctx.r10.u64 = REX_LOAD_U32(ctx.r11.u32 + 4);
+55030: 	// cmplwi cr6,r10,0
+55031: 	ctx.cr6.compare<uint32_t>(ctx.r10.u32, 0, ctx.xer);
+55032: 	// beq cr6,0x8246e630
+55033: 	if (ctx.cr6.eq) goto loc_8246E630;
+55034: 	// li r6,78
+55035: 	ctx.r6.s64 = 78;
+55036: 	// addi r4,r11,12
+55037: 	ctx.r4.s64 = ctx.r11.s64 + 12;
+55038: 	// mr r3,r10
+55039: 	ctx.r3.u64 = ctx.r10.u64;
+55040: 	// bl 0x8246d8e8
+55041: 	ctx.lr = 0x8246E62C;
+55042: 	sub_8246D8E8(ctx, base);
+55043: 	// b 0x8246e634
+55044: 	goto loc_8246E634;
+55045: loc_8246E630:
+55046: 	// li r3,0
+55047: 	ctx.r3.s64 = 0;
+55048: loc_8246E634:
+55049: 	// cmplwi cr6,r3,0
+55050: 	ctx.cr6.compare<uint32_t>(ctx.r3.u32, 0, ctx.xer);
+55051: 	// beq cr6,0x8246e644
+55052: 	if (ctx.cr6.eq) goto loc_8246E644;
+55053: 	// lhz r3,14(r3)
+55054: 	ctx.r3.u64 = REX_LOAD_U16(ctx.r3.u32 + 14);
+55055: 	// b 0x8246e648
+55056: 	goto loc_8246E648;
+55057: loc_8246E644:
+55058: 	// li r3,0
+55059: 	ctx.r3.s64 = 0;
+55060: loc_8246E648:
+55061: 	// addi r1,r1,96
+55062: 	ctx.r1.s64 = ctx.r1.s64 + 96;
+55063: 	// lwz r12,-8(r1)
+55064: 	ctx.r12.u64 = REX_LOAD_U32(ctx.r1.u32 + -8);
+55065: 	// mtlr r12
+55066: 	ctx.lr = ctx.r12.u64;
+55067: 	// blr 
+55068: 	return;
+55069: }
+
+=== SUMMARY ===
+Selector definitions found: 1
+Direct accumulator call sites: 1; printed: 1; cap: 100
+Incomplete or oversized function scans: 2

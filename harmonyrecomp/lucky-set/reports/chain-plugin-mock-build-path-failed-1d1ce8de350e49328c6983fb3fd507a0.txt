@@ -1,0 +1,12 @@
+BUILD ONLY. Compiler and linker execute; generated host and plugins do not.
+No game, loader, proxy, chain or generated binary is launched or loaded.
+Fixtures are hard-coded and synthetic; no real loader state or .hodmod is read.
+This is not a DXGI chain, production plugin API, game test or security sandbox.
+UTC: 2026-11-30T14:08:11.6761308Z
+Working root: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\Research\chain-plugin-mock-build-1d1ce8de350e49328c6983fb3fd507a0
+BUILD FAILED: Missing file: D:\Games\Retro\Recompiles\harmonyrecomp\Research\harmonyrecomp.exe
+game after-check failed: Missing file: D:\Games\Retro\Recompiles\harmonyrecomp\Research\harmonyrecomp.exe
+proxy after-check failed: Missing file: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi.dll
+rex after-check failed: Missing file: D:\Games\Retro\Recompiles\harmonyrecomp\Research\rexruntime.dll
+Game-root dxgi.chain.dll exists after: False

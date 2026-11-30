@@ -1,0 +1,40 @@
+BUILD ONLY: no game, generated host or DLL is executed.
+Dummy chain is NOT a functioning DXGI implementation; never install it.
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-chain-sandbox-07c2404907b14751a5fccea742c5e95b
+Original proxy SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Linker SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+
+=== compile-chain ===
+Exit code: 0
+--- compile-chain.stdout.txt ---
+
+--- compile-chain.stderr.txt ---
+
+
+=== link-chain ===
+Exit code: 0
+--- link-chain.stdout.txt ---
+
+--- link-chain.stderr.txt ---
+
+
+=== compile-host ===
+Exit code: 0
+--- compile-host.stdout.txt ---
+
+--- compile-host.stderr.txt ---
+
+
+=== link-host ===
+Exit code: 1
+--- link-host.stdout.txt ---
+
+--- link-host.stderr.txt ---
+lld-link: error: undefined symbol: memcpy
+>>> referenced by D:/Games/Retro/Recompiles/harmonyrecomp/Research/dxgi-chain-sandbox-07c2404907b14751a5fccea742c5e95b/sandbox-host.obj:(mainCRTStartup)
+>>> referenced by D:/Games/Retro/Recompiles/harmonyrecomp/Research/dxgi-chain-sandbox-07c2404907b14751a5fccea742c5e95b/sandbox-host.obj:(mainCRTStartup)
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+
+BUILD FAILED: Build step link-host failed.
+Original proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F

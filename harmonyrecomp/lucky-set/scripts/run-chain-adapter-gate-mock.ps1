@@ -1,0 +1,211 @@
+# SYNTHETIC ADAPTER GATE EXECUTION: no game or loader integration.
+# Run from existing Research in 64-bit Windows PowerShell; close game and HoD Tools.
+# Executes one checked native test EXE; Research is not an OS security sandbox.
+# No real loader state, mod, game code, game memory, patch, chain, or save is accessed.
+$ErrorActionPreference = 'Stop'
+$location = Get-Location
+if ($location.Provider.Name -ne 'FileSystem') { throw 'Run from the existing Research folder on the filesystem.' }
+$research = $location.ProviderPath
+if ((Split-Path -Leaf $research) -cne 'Research') { throw 'Run from the existing Research folder.' }
+$root = Split-Path -Parent $research
+if (-not $root) { throw 'Cannot resolve game root as the parent of Research.' }
+$build = Join-Path $research 'chain-adapter-gate-build-7814092472574dc2a5263cc7bd35b630'
+$game = Join-Path $root 'harmonyrecomp.exe'
+$proxy = Join-Path $root 'dxgi.dll'
+$rex = Join-Path $root 'rexruntime.dll'
+$chain = Join-Path $root 'dxgi.chain.dll'
+$id = [guid]::NewGuid().ToString('N')
+$runDir = Join-Path $research ('chain-adapter-gate-run-' + $id)
+# If preflight fails before a run folder exists, this is a single-file report.
+$report = Join-Path $research ('chain-adapter-gate-run-' + $id + '.txt')
+$lines = New-Object 'System.Collections.Generic.List[string]'
+$before = @{}
+$copies = @{}
+$process = $null
+$started = $false
+$timedOut = $false
+$runtimePassed = $false
+$afterPassed = $true
+$reportSaved = $false
+$entries = @(
+    [pscustomobject]@{ Name='game'; Path=$game; Expected='93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B'; Copy=$false },
+    [pscustomobject]@{ Name='proxy'; Path=$proxy; Expected='0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F'; Copy=$false },
+    [pscustomobject]@{ Name='rex'; Path=$rex; Expected='5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD'; Copy=$false },
+    [pscustomobject]@{ Name='mock-adapter-gate.exe'; Path=(Join-Path $build 'mock-adapter-gate.exe'); Expected='C154957ED7AA33BFB3B1A592146AF3701612FCCFA6F626D1831FE59FACE41E2B'; Copy=$true }
+)
+function Note([string] $text) { $lines.Add($text); Write-Host $text }
+function Hash-File([string] $path) {
+    if (-not (Test-Path -LiteralPath $path -PathType Leaf)) { throw "Missing file: $path" }
+    return (Get-FileHash -LiteralPath $path -Algorithm SHA256 -ErrorAction Stop).Hash
+}
+try {
+    Note 'SYNTHETIC ADAPTER TEST: executes one copied native test executable, not the game.'
+    Note 'Research is not an OS security sandbox; executable and dependencies run as the current user.'
+    Note 'No real loader state, mod package, game code or memory, proxy, chain, patches or saves are used by this test.'
+    Note 'Build IDs, byte buffers, claims and callbacks are synthetic; rechecks are not atomic.'
+    Note 'Only the selected game, proxy and Rex files are fingerprinted; the loader executable is not checked.'
+    Note "UTC: $([DateTime]::UtcNow.ToString('o'))"
+    Note "Research: $research"
+    Note "Game root: $root"
+    Note "Source build: $build"
+    Note "Fresh run directory: $runDir"
+    if ($PSCommandPath) { Note "Runner SHA-256: $(Hash-File $PSCommandPath)" }
+    if (-not [Environment]::Is64BitOperatingSystem -or -not [Environment]::Is64BitProcess) { throw 'Requires 64-bit Windows and 64-bit PowerShell.' }
+    $running = @(Get-Process -Name 'harmonyrecomp', 'hodtools', 'HoD Tools' -ErrorAction SilentlyContinue)
+    if ($running.Count -ne 0) {
+        foreach ($item in $running) { Note "Matching process running: $($item.ProcessName) PID $($item.Id)" }
+        throw 'Close the game and HoD Tools before running the test.'
+    }
+    Note 'No selected process names found; this is not a comprehensive process or offline-state check.'
+    if (Test-Path -LiteralPath $chain) { throw 'A game-root dxgi.chain.dll exists; stop and review it before proceeding.' }
+    Note 'Game-root dxgi.chain.dll absent before execution.'
+    foreach ($entry in $entries) {
+        $actual = Hash-File $entry.Path
+        $before[$entry.Name] = $actual
+        Note "$($entry.Name) SHA-256 before: $actual"
+        if ($actual -ne $entry.Expected) { throw "$($entry.Name) differs from the reviewed build/input; refusing execution." }
+    }
+    if (Test-Path -LiteralPath $runDir) { throw 'Run directory already exists; refusing to reuse it.' }
+    New-Item -ItemType Directory -Path $runDir -ErrorAction Stop | Out-Null
+    $report = Join-Path $runDir 'run-report.txt'
+    foreach ($entry in $entries) {
+        if ($entry.Copy) {
+            $destination = Join-Path $runDir $entry.Name
+            Copy-Item -LiteralPath $entry.Path -Destination $destination -ErrorAction Stop
+            $copies[$entry.Name] = $destination
+            $actual = Hash-File $destination
+            Note "Copy $($entry.Name) SHA-256 before: $actual"
+            if ($actual -ne $entry.Expected) { throw "Copied $($entry.Name) hash mismatch; refusing execution." }
+        }
+    }
+    $expectedNames = @($entries | Where-Object { $_.Copy } | ForEach-Object { $_.Name })
+    $items = @(Get-ChildItem -LiteralPath $runDir -Force)
+    if ($items.Count -ne 1 -or @($items | Where-Object { $_.PSIsContainer -or $_.Name -cnotin $expectedNames }).Count -ne 0) {
+        throw 'Unexpected run-directory entries; refusing execution.'
+    }
+    Note 'Fresh directory contains only the checked test executable immediately before execution; checks are not atomic.'
+    $startInfo = New-Object System.Diagnostics.ProcessStartInfo
+    $startInfo.FileName = $copies['mock-adapter-gate.exe']
+    $startInfo.WorkingDirectory = $runDir
+    $startInfo.UseShellExecute = $false
+    $startInfo.CreateNoWindow = $true
+    $startInfo.RedirectStandardOutput = $true
+    $startInfo.RedirectStandardError = $true
+    $startInfo.StandardOutputEncoding = [Text.Encoding]::UTF8
+    $startInfo.StandardErrorEncoding = [Text.Encoding]::UTF8
+    $hodNames = @($startInfo.EnvironmentVariables.Keys | Where-Object { $_ -like 'HOD_*' })
+    foreach ($name in $hodNames) { $startInfo.EnvironmentVariables.Remove($name) }
+    Note "Removed $($hodNames.Count) inherited HOD_ environment variables."
+    Note 'Starting the synthetic adapter test once; timeout 20 seconds.'
+    $process = New-Object System.Diagnostics.Process
+    $process.StartInfo = $startInfo
+    if (-not $process.Start()) { throw 'Could not start the synthetic test process.' }
+    $started = $true
+    $stdoutTask = $process.StandardOutput.ReadToEndAsync()
+    $stderrTask = $process.StandardError.ReadToEndAsync()
+    if (-not $process.WaitForExit(20000)) {
+        $timedOut = $true
+        Note 'TIMEOUT: attempting to stop the synthetic test process process only.'
+        $process.Kill()
+        if (-not $process.WaitForExit(5000)) { throw 'Synthetic host did not exit after termination attempt.' }
+    }
+    $process.WaitForExit()
+    $stdoutClosed = $stdoutTask.Wait(2000)
+    $stderrClosed = $stderrTask.Wait(2000)
+    $stdout = if ($stdoutClosed) { $stdoutTask.Result } else { '[stdout did not close within 2 seconds]' }
+    $stderr = if ($stderrClosed) { $stderrTask.Result } else { '[stderr did not close within 2 seconds]' }
+    Note "Timed out: $timedOut"
+    Note "Exit code: $($process.ExitCode)"
+    Note '--- stdout ---'
+    Note $stdout
+    Note '--- stderr ---'
+    Note $stderr
+    $expectedLines = @(
+        'PASS synthetic adapter selection',
+        'PASS build 101 expected bytes allow callback',
+        'PASS build 202 expected bytes allow callback',
+        'PASS unknown build denied before callback',
+        'PASS mismatched target bytes denied before callback',
+        'PASS overlapping synthetic claim denied before callback',
+        'PASS adjacent nonoverlapping claim allowed',
+        'PASS truncated target range denied before callback',
+        'PASS invalid overflowing claim denied before callback',
+        'PASS changed bytes rejected at callback recheck',
+        'PASS new conflict rejected at callback recheck',
+        'ALL SYNTHETIC ADAPTER GATE CONTROLS PASSED. No game integration tested.'
+    )
+    $actualLines = @($stdout -split '\r?\n' | Where-Object { $_ -ne '' })
+    $linesMatch = ($actualLines.Count -eq $expectedLines.Count)
+    if ($linesMatch) {
+        for ($i = 0; $i -lt $expectedLines.Count; $i++) {
+            if ($actualLines[$i] -cne $expectedLines[$i]) { $linesMatch = $false; break }
+        }
+    }
+    $stderrEmpty = [string]::IsNullOrWhiteSpace($stderr)
+    Note "Output checks: expected ordered lines=$linesMatch; stderr empty=$stderrEmpty; stdout closed=$stdoutClosed; stderr closed=$stderrClosed."
+    if ($timedOut -or $process.ExitCode -ne 0 -or -not $stdoutClosed -or -not $stderrClosed -or -not $linesMatch -or -not $stderrEmpty) {
+        throw 'Synthetic test did not satisfy all runtime output checks; inspect the raw output.'
+    }
+    $runtimePassed = $true
+    Note 'Runtime output checks passed; checking selected inputs and copies after execution.'
+} catch {
+    Note ('TEST INCOMPLETE OR FAILED: ' + $_.Exception.Message)
+} finally {
+    if ($null -ne $process) {
+        if ($started) {
+            try {
+                if (-not $process.HasExited) {
+                    Note 'Cleanup: attempting to stop the synthetic test process process only.'
+                    $process.Kill()
+                    if (-not $process.WaitForExit(5000)) { $afterPassed = $false; Note 'Cleanup warning: synthetic test process did not exit.' }
+                }
+            } catch { $afterPassed = $false; Note ('Cleanup warning: ' + $_.Exception.Message) }
+        }
+        $process.Dispose()
+    }
+    foreach ($entry in $entries) {
+        try {
+            $actual = Hash-File $entry.Path
+            Note "$($entry.Name) SHA-256 after: $actual"
+            if ($before.ContainsKey($entry.Name)) {
+                $same = $actual -eq $before[$entry.Name]
+                Note "$($entry.Name) unchanged: $same"
+                if (-not $same) { $afterPassed = $false }
+            } else { $afterPassed = $false; Note "$($entry.Name) was not checked before execution." }
+        } catch { $afterPassed = $false; Note ("$($entry.Name) after-check failed: " + $_.Exception.Message) }
+    }
+    $chainExists = Test-Path -LiteralPath $chain
+    Note "Game-root dxgi.chain.dll exists after: $chainExists"
+    if ($chainExists) { $afterPassed = $false }
+    if (Test-Path -LiteralPath $runDir -PathType Container) {
+        try {
+            Note '--- Run-directory entries after execution, before report write ---'
+            $items = @(Get-ChildItem -LiteralPath $runDir -Force | Sort-Object Name)
+            foreach ($item in $items) { Note ("{0} ; directory={1}" -f $item.Name, $item.PSIsContainer) }
+            $expectedNames = @($entries | Where-Object { $_.Copy } | ForEach-Object { $_.Name })
+            if ($items.Count -ne 1 -or @($items | Where-Object { $_.PSIsContainer -or $_.Name -cnotin $expectedNames }).Count -ne 0) {
+                $afterPassed = $false; Note 'Unexpected run-directory entries or incomplete copies.'
+            }
+            foreach ($entry in $entries) {
+                if ($entry.Copy) {
+                    $copyPath = Join-Path $runDir $entry.Name
+                    $actual = Hash-File $copyPath
+                    Note "Copy $($entry.Name) SHA-256 after: $actual"
+                    if ($actual -ne $entry.Expected) { $afterPassed = $false; Note "Copy $($entry.Name) mismatch after execution." }
+                }
+            }
+        } catch { $afterPassed = $false; Note ('Run-directory after-check failed: ' + $_.Exception.Message) }
+    } else { $afterPassed = $false }
+    if ($runtimePassed -and $afterPassed) {
+        Note 'RUNNER CHECKS PASSED: synthetic single-threaded fixture test only.'
+    } else {
+        Note 'RUNNER CHECKS NOT PASSED: review failure, timeout and after-check details above.'
+    }
+    Note 'This does not prove real build detection, game-memory checks, conflict discovery, atomicity, production safety, game compatibility or soul-drop behavior.'
+    try {
+        [IO.File]::WriteAllText($report, (($lines -join "`r`n") + "`r`n"), [Text.UTF8Encoding]::new($false))
+        $reportSaved = $true
+        Write-Host "`nReport: $report"
+    } catch { Write-Host ('Could not write report: ' + $_.Exception.Message) }
+}
+if (-not $runtimePassed -or -not $afterPassed -or -not $reportSaved) { exit 1 }

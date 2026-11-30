@@ -1,0 +1,84 @@
+BUILD ONLY: no host, generated DLL, proxy, system DXGI or game is executed.
+The factory-only chain is NOT a complete DXGI implementation. NEVER install it.
+The host must explicitly configure its three target addresses before factory calls.
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-system-factory-build-4ef11ab11eeb49fbac87d75deb206bbc
+Game-root proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+System DXGI path: C:\Windows\system32\dxgi.dll
+System DXGI SHA-256: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Linker SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+
+=== compile-chain ===
+Exit code: 0
+--- compile-chain.stdout.txt ---
+
+--- compile-chain.stderr.txt ---
+
+
+=== link-chain ===
+Exit code: 0
+--- link-chain.stdout.txt ---
+
+--- link-chain.stderr.txt ---
+
+
+=== compile-host-0 ===
+Exit code: 0
+--- compile-host-0.stdout.txt ---
+
+--- compile-host-0.stderr.txt ---
+
+
+=== link-host-0 ===
+Exit code: 0
+--- link-host-0.stdout.txt ---
+
+--- link-host-0.stderr.txt ---
+
+
+=== compile-host-1 ===
+Exit code: 0
+--- compile-host-1.stdout.txt ---
+
+--- compile-host-1.stderr.txt ---
+
+
+=== link-host-1 ===
+Exit code: 0
+--- link-host-1.stdout.txt ---
+
+--- link-host-1.stderr.txt ---
+
+
+=== compile-host-2 ===
+Exit code: 0
+--- compile-host-2.stdout.txt ---
+
+--- compile-host-2.stderr.txt ---
+
+
+=== link-host-2 ===
+Exit code: 0
+--- link-host-2.stdout.txt ---
+
+--- link-host-2.stderr.txt ---
+
+SHA-256 system-factory-chain.c: 9534AA17623EA8763317C3499057538F16987A95098D2BD660BF3E320B47B824
+SHA-256 system-factory-chain.def: BFB7C8842E8AD156AC8530B35AEE6F53E0F1365405EE8D304C39533757D63FDD
+SHA-256 system-factory-host.c: B67DC9DCDEE8B580A2F4C678B413B67311612515AFEFF02786BCA32A2F8D1F21
+SHA-256 system-factory-chain.obj: 4BDE1DEFF9D665523D99663CA14C6CA4C30500349B15AF4444A308D9232BFCD3
+SHA-256 dxgi.chain.dll: 51FB8F4A571F06CC3228EC1FA8B2C2AAF609E232178357C5277163D94FCFFC34
+SHA-256 dxgi.dll: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+SHA-256 system-factory-host-0.obj: 20DA3E4C4D45BBADC8687864EE867F743C6CB0E657B0F5DA981837F90054EFCF
+SHA-256 system-factory-host-0.exe: B9E4C60DB6003DDDEC37CD3D556AB5560C56E746DABF01C171445EFE12A4B3CC
+SHA-256 system-factory-host-1.obj: 32B4CD14979D54674F91D75C78F3181A30F3D8F76E17CF4538CBE1A3415A18F5
+SHA-256 system-factory-host-1.exe: 85C5487836FC1A43231032FF3621676F1652EE96F9955177654E90BDA5FF4A23
+SHA-256 system-factory-host-2.obj: 722C1609D523FB6173DDFCEEA41CE64EB32E42876001A22D6D3DD5BB1B8ABDB2
+SHA-256 system-factory-host-2.exe: 63A370F34950B9DEDBDE9ECC45DF0653116C9B714DC7557EDDA7429288CC88BB
+BUILD SUCCEEDED. No generated binary was executed. Await review and a separate runner.
+Game-root proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root proxy unchanged: True
+Game-root executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root executable unchanged: True
+Game-root chain exists after: False

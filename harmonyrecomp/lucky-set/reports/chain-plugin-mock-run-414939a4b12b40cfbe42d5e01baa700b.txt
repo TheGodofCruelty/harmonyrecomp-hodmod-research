@@ -1,0 +1,32 @@
+SYNTHETIC PLUGIN TEST: executes a copied native host and synthetic DLLs, not the game.
+Native code loading can run initializers; Research is not an OS security sandbox.
+No real loader state, .hodmod, game, proxy, chain or saves are loaded by this test.
+ABI and ID rejection happen AFTER loading; OFF, unknown, no-consent and duplicate fixtures are skipped before loading.
+Only the selected game, proxy and Rex files are fingerprinted; the loader executable is not checked.
+UTC: 2026-11-30T14:24:20.3104594Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Source build: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-plugin-mock-build-6df8860619f343b081d6f6008103db57
+Fresh run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-plugin-mock-run-414939a4b12b40cfbe42d5e01baa700b
+Runner SHA-256: 7DBCD1439E7E0D9149DE52D524065679D525164C3AA195CA7076601CEA82948A
+Matching process running: HoD Tools PID 28456
+Matching process running: hodtools PID 28484
+Matching process running: hodtools PID 28620
+TEST INCOMPLETE OR FAILED: Close the game and HoD Tools before running the test.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game was not checked before execution.
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy was not checked before execution.
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex was not checked before execution.
+mock-plugin-host.exe SHA-256 after: 13A01A0436B8F6868F28F77118B536E69F9F35A8C36E629EB7C2E7C71C2B8354
+mock-plugin-host.exe was not checked before execution.
+mock-plugin-good.dll SHA-256 after: 03EFDA56930614E8DAFA8AF110171D0C9B666218C59EBAA1F6DA5EF4ACD0CF4B
+mock-plugin-good.dll was not checked before execution.
+mock-plugin-bad-abi.dll SHA-256 after: FE85B2B5E23028340E9DBDA522D145DCD69618E78B627CAD4C8C4B4EEDA67DEA
+mock-plugin-bad-abi.dll was not checked before execution.
+mock-plugin-bad-id.dll SHA-256 after: 342B79DDF70212C8D0E7D75D4547FB0DF6CE43B432E6F3D1F5CDA75E2D37524B
+mock-plugin-bad-id.dll was not checked before execution.
+Game-root dxgi.chain.dll exists after: False
+RUNNER CHECKS NOT PASSED: review failure, timeout and after-check details above.
+This does not prove real loader activation, plugin safety, production ABI, game compatibility, game patches or soul-drop behavior.

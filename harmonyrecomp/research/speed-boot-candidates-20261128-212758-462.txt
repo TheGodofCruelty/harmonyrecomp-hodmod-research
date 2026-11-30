@@ -1,0 +1,677 @@
+READ-ONLY SPEED BOOT CANDIDATE REPORT
+Inputs: base guard table and loose official source DLC guard tables only.
+No game files, saves, archives, packages, or mod settings are changed.
+Paths in this report may include your Windows username.
+Base SHA-256 matches recorded clean hash: True
+Runtime row interpretation: file offset 20 + ordinal * 78; candidate global index = first + ordinal.
+A global index is not necessarily the item ID used in movement code. Name/description words are not decoded.
+Category values, stat offsets, and the row interpretation must not be treated as universal or individually confirmed.
+In the tested Three 7s row, +54 is confirmed LCK; other stat labels below are hypotheses based on comparisons.
+Stat words are unsigned raw big-endian values; negative bonuses or other encodings may not match the ranking.
+Sonic screenshot fingerprint: STR +1, CON 0, INT +1, MND 0, LCK 0, HP +5, MP +5, DEF +5.
+Score is the number of these eight hypothesized words that match; a score of 8 does not identify an item or prove speed.
+No category filter is applied. A zero/partial match does not exclude an item or an alternate layout.
+Reported speed tiers: default 1.0; Mercury 1.2; Retro 1.4; Winged/Fuma 1.5; Sonic 1.6. Not independently verified here.
+This is not a runtime capture, a movement-code trace, or an exhaustive scan of mod packages or archives.
+
+=== INPUT TABLES ===
+BASE: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | SHA-256=E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050 | first=0 count=231 bytes=18038
+OFFICIAL SOURCE DLC: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat | SHA-256=8D2B336D302D6D8CA1DCD7771FBBEBA56F417B5D16826523056690C6468B2F7C | first=236 count=4 bytes=332
+OFFICIAL SOURCE DLC: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat | SHA-256=AC17AEA3FB0B7C494A7475994D0490D97B359CA18719BFC3F8EBB6077B495CE8 | first=231 count=5 bytes=410
+OFFICIAL SOURCE DLC: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat | SHA-256=D5892061DF4A6C842443B04EC9DD4A57780E6D1E30EB63070CB9C0B6540AEC72 | first=240 count=5 bytes=410
+OFFICIAL SOURCE DLC: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat | SHA-256=F76B6F71A39C0DED5AE3DDF2F3C7092BEDA34B7AE69B5F77A61104FC4041CB02 | first=245 count=5 bytes=410
+Rows successfully scanned: 250
+
+=== TOP SONIC STAT CANDIDATES (up to 30; includes ties only if within limit) ===
+[6/8] OFFICIAL SOURCE DLC index?=237 ordinal=1 file+0x62 category=0x0004 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat
+  STR=1 CON=1 INT=0 MND=0 LCK=0 HP=5 MP=5 DEF=5
+  name-word=0x00000001 description-word=0x00000001
+  row: 00 00 00 01 00 00 00 01 01 99 00 01 00 04 00 01 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3C 00 01 00 01 00 00 00 00 00 00 00 05 00 05 00 05 00 0A 00 01 00 00 00 00 00 00 00 05 00 00 00 00
+[5/8] BASE index?=72 ordinal=72 file+0x1604 category=0x0001 mask=0x00000020
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=0 INT=0 MND=5 LCK=0 HP=5 MP=5 DEF=8
+  name-word=0x00000048 description-word=0x00000048
+  row: 00 00 00 48 00 00 00 48 00 01 00 01 00 01 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 01 00 00 00 00 00 05 00 00 00 05 00 05 00 08 00 0A 00 48 00 00 55 F0 00 00 00 04 00 00 00 4A
+[5/8] BASE index?=85 ordinal=85 file+0x19FA category=0x0005 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=5 DEF=2
+  name-word=0x0000005E description-word=0x0000005E
+  row: 00 00 00 5E 00 00 00 5E 00 04 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 02 00 0A 00 55 00 00 15 18 00 00 00 03 00 01 00 6D
+[5/8] BASE index?=89 ordinal=89 file+0x1B32 category=0x0005 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=1 MND=0 LCK=0 HP=5 MP=0 DEF=3
+  name-word=0x00000062 description-word=0x00000062
+  row: 00 00 00 62 00 00 00 62 00 05 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 05 00 00 00 03 00 0A 00 59 00 00 0F A0 00 00 00 03 00 00 00 6A
+[5/8] BASE index?=90 ordinal=90 file+0x1B80 category=0x0005 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=0 DEF=3
+  name-word=0x00000063 description-word=0x00000063
+  row: 00 00 00 63 00 00 00 63 00 05 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 05 00 00 00 03 00 0A 00 5A 00 00 12 C0 00 00 00 03 00 01 00 69
+[5/8] BASE index?=122 ordinal=122 file+0x2540 category=0x0005 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=5 DEF=3
+  name-word=0x00000084 description-word=0x00000084
+  row: 00 00 00 84 00 00 00 84 00 03 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 03 00 0A 00 7A 00 00 1F 40 00 00 00 03 00 00 00 74
+[5/8] BASE index?=148 ordinal=148 file+0x2D2C category=0x0002 mask=0x0000061C
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=0 DEF=12
+  name-word=0x000000A1 description-word=0x000000A1
+  row: 00 00 00 A1 00 00 00 A1 00 05 00 01 00 02 00 00 00 00 06 1C 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 05 00 00 00 0C 00 0A 00 94 00 00 2E 18 00 00 00 03 00 00 00 AB
+[4/8] BASE index?=5 ordinal=5 file+0x19A category=0x0004 mask=0x0000061F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=3 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=0 DEF=8
+  name-word=0x00000005 description-word=0x00000005
+  row: 00 00 00 05 00 00 00 05 00 02 00 01 00 04 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 05 00 00 00 08 00 0A 00 05 00 00 1A 90 00 00 00 04 00 00 00 18
+[4/8] BASE index?=12 ordinal=12 file+0x3BC category=0x0004 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=2 DEF=5
+  name-word=0x0000000C description-word=0x0000000C
+  row: 00 00 00 0C 00 00 00 0C 00 03 00 01 00 04 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 05 00 0A 00 0C 00 00 1A 90 00 00 00 03 00 00 00 17
+[4/8] BASE index?=14 ordinal=14 file+0x458 category=0x0004 mask=0x0000063F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=0 DEF=2
+  name-word=0x0000000E description-word=0x0000000E
+  row: 00 00 00 0E 00 00 00 0E 00 09 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 0E 00 00 05 14 00 00 00 01 00 00 00 05
+[4/8] BASE index?=15 ordinal=15 file+0x4A6 category=0x0004 mask=0x0000063F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=1 MND=0 LCK=0 HP=1 MP=0 DEF=2
+  name-word=0x0000000F description-word=0x0000000F
+  row: 00 00 00 0F 00 00 00 0F 00 08 00 00 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 FF FB 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 01 00 00 00 02 00 0A 00 0F 00 00 04 4C 00 00 00 02 00 01 00 06
+[4/8] BASE index?=20 ordinal=20 file+0x62C category=0x0004 mask=0x0000063F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=0 DEF=5
+  name-word=0x00000014 description-word=0x00000014
+  row: 00 00 00 14 00 00 00 14 00 06 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 14 00 00 0B B8 00 00 00 02 00 00 00 0D
+[4/8] BASE index?=28 ordinal=28 file+0x89C category=0x0004 mask=0x00000020
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=2 CON=0 INT=0 MND=3 LCK=0 HP=5 MP=5 DEF=8
+  name-word=0x0000001C description-word=0x0000001C
+  row: 00 00 00 1C 00 00 00 1C 00 00 00 01 00 04 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 03 00 00 00 05 00 05 00 08 00 0A 00 1C 00 00 3A 98 00 00 00 04 00 00 00 1D
+[4/8] BASE index?=49 ordinal=49 file+0xF02 category=0x0001 mask=0x0000061F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=3 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=0 DEF=4
+  name-word=0x00000031 description-word=0x00000031
+  row: 00 00 00 31 00 00 00 31 00 05 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 05 00 00 00 04 00 0A 00 31 00 00 15 7C 00 00 00 03 00 00 00 3B
+[4/8] BASE index?=51 ordinal=51 file+0xF9E category=0x0001 mask=0x000003FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=1 MND=0 LCK=0 HP=0 MP=0 DEF=3
+  name-word=0x00000033 description-word=0x00000033
+  row: 00 00 00 33 00 00 00 33 00 08 00 01 00 01 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 03 00 0A 00 33 00 00 09 60 00 00 00 02 00 01 00 2E
+[4/8] BASE index?=53 ordinal=53 file+0x103A category=0x0001 mask=0x0000063F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=0 DEF=5
+  name-word=0x00000035 description-word=0x00000035
+  row: 00 00 00 35 00 00 00 35 00 06 00 01 00 01 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 FF FB 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 35 00 00 0F A0 00 00 00 02 00 00 00 36
+[4/8] BASE index?=67 ordinal=67 file+0x147E category=0x0001 mask=0x0000061F
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=1 MND=0 LCK=0 HP=2 MP=0 DEF=1
+  name-word=0x00000043 description-word=0x00000043
+  row: 00 00 00 43 00 00 00 43 00 0A 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 02 00 00 00 01 00 0A 00 43 00 00 03 E8 00 00 00 01 00 01 00 26
+[4/8] BASE index?=75 ordinal=75 file+0x16EE category=0x0001 mask=0x000001C0
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=3 INT=1 MND=0 LCK=0 HP=0 MP=5 DEF=3
+  name-word=0x0000004B description-word=0x0000004B
+  row: 00 00 00 4B 00 00 00 4B 00 05 00 01 00 01 00 00 00 00 01 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 01 00 00 00 00 00 00 00 05 00 03 00 0A 00 4B 00 00 11 30 00 00 00 03 00 00 00 39
+[4/8] BASE index?=88 ordinal=88 file+0x1AE4 category=0x0005 mask=0x00000001
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=1 INT=1 MND=0 LCK=0 HP=4 MP=4 DEF=4
+  name-word=0x00000061 description-word=0x00000061
+  row: 00 00 00 61 00 00 00 61 00 01 00 01 00 05 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 01 00 00 00 00 00 04 00 04 00 04 00 0A 00 58 00 00 46 50 00 00 00 04 00 00 00 7A
+[4/8] BASE index?=107 ordinal=107 file+0x20AE category=0x0005 mask=0x000001E0
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=6 MP=6 DEF=5
+  name-word=0x00000074 description-word=0x00000074
+  row: 00 00 00 74 00 00 00 74 00 02 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 00 06 00 05 00 0A 00 6B 00 00 2E E0 00 00 00 04 00 00 00 75
+[4/8] BASE index?=137 ordinal=137 file+0x29D2 category=0x0002 mask=0x000001E1
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=5 DEF=17
+  name-word=0x00000096 description-word=0x00000096
+  row: 00 00 00 96 00 00 00 96 00 02 00 01 00 02 00 00 00 00 01 E1 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 11 00 0A 00 89 00 00 4E 20 00 00 00 04 00 00 00 C1
+[4/8] BASE index?=141 ordinal=141 file+0x2B0A category=0x0002 mask=0x000001E0
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=5 DEF=17
+  name-word=0x0000009A description-word=0x0000009A
+  row: 00 00 00 9A 00 00 00 9A 00 02 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 11 00 0A 00 8D 00 00 4E 20 00 00 00 04 00 00 00 C2
+[4/8] BASE index?=144 ordinal=144 file+0x2BF4 category=0x0002 mask=0x0000061C
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=0 DEF=14
+  name-word=0x0000009D description-word=0x0000009D
+  row: 00 00 00 9D 00 00 00 9D 00 04 00 01 00 02 00 00 00 00 06 1C 00 05 00 00 FF FB 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 0E 00 0A 00 90 00 00 2E E0 00 00 00 03 00 00 00 AD
+[4/8] BASE index?=162 ordinal=162 file+0x3170 category=0x0002 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=0 INT=0 MND=0 LCK=0 HP=1 MP=0 DEF=3
+  name-word=0x000000AF description-word=0x000000AF
+  row: 00 00 00 AF 00 00 00 AF 00 09 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 01 00 00 00 03 00 0A 00 A2 00 00 09 60 00 00 00 01 00 00 00 8E
+[4/8] BASE index?=187 ordinal=187 file+0x390E category=0x0002 mask=0x000001E0
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=0 DEF=13
+  name-word=0x000000CC description-word=0x000000CC
+  row: 00 00 00 CC 00 00 00 CC 00 04 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 0D 00 0A 00 BF 00 00 2F A8 00 00 00 03 00 00 00 AF
+[4/8] BASE index?=193 ordinal=193 file+0x3AE2 category=0x0002 mask=0x000003FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=1 MND=0 LCK=0 HP=0 MP=0 DEF=6
+  name-word=0x000000D3 description-word=0x000000D3
+  row: 00 00 00 D3 00 00 00 D3 00 08 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 06 00 0A 00 C6 00 00 0E D8 00 00 00 02 00 00 00 94
+[4/8] BASE index?=200 ordinal=200 file+0x3D04 category=0x0002 mask=0x000003FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=0 MP=0 DEF=5
+  name-word=0x000000DA description-word=0x000000DA
+  row: 00 00 00 DA 00 00 00 DA 00 09 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 CD 00 00 08 FC 00 00 00 01 00 00 00 90
+[4/8] BASE index?=201 ordinal=201 file+0x3D52 category=0x0002 mask=0x000003FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=1 MND=0 LCK=0 HP=0 MP=0 DEF=2
+  name-word=0x000000DB description-word=0x000000DB
+  row: 00 00 00 DB 00 00 00 DB 00 09 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 02 00 0A 00 CE 00 00 05 DC 00 00 00 01 00 00 00 8C
+[4/8] BASE index?=220 ordinal=220 file+0x431C category=0x0003 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=0 CON=0 INT=0 MND=0 LCK=0 HP=5 MP=3 DEF=4
+  name-word=0x000000F3 description-word=0x000000F3
+  row: 00 00 00 F3 00 00 00 F3 00 06 00 01 00 03 00 00 00 00 07 FF 00 05 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 03 00 04 00 0A 00 E1 00 00 07 D0 00 00 00 02 00 01 00 E3
+[4/8] BASE index?=221 ordinal=221 file+0x436A category=0x0003 mask=0x000007FF
+  Source: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+  STR=1 CON=0 INT=0 MND=0 LCK=0 HP=4 MP=4 DEF=4
+  name-word=0x000000F4 description-word=0x000000F4
+  row: 00 00 00 F4 00 00 00 F4 00 05 00 01 00 03 00 00 00 00 07 FF 00 00 00 05 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 04 00 04 00 04 00 0A 00 E2 00 00 0F A0 00 00 00 03 00 01 00 E5
+
+=== ALL VALID ROWS (raw bytes for subsequent comparison) ===
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=0 ordinal=0 offset=0x14 category=0x0004 mask=0x000001E0 score=1/8
+  00 00 00 00 00 00 00 00 00 00 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 02 00 02 00 05 00 00 00 05 00 09 00 0A 00 00 00 00 75 30 00 00 00 04 00 02 00 1F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=1 ordinal=1 offset=0x62 category=0x0004 mask=0x000007FF score=3/8
+  00 00 00 01 00 00 00 01 01 96 00 01 00 04 00 01 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 01 00 00 00 00 00 00 00 05 00 00 00 21
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=2 ordinal=2 offset=0xB0 category=0x0004 mask=0x000001E0 score=3/8
+  00 00 00 02 00 00 00 02 00 03 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 09 00 0A 00 02 00 00 1F 40 00 00 00 03 00 00 00 19
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=3 ordinal=3 offset=0xFE category=0x0004 mask=0x000007FF score=3/8
+  00 00 00 03 00 00 00 03 01 31 00 01 00 04 00 24 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 03 00 00 00 00 00 00 00 03 00 00 00 13
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=4 ordinal=4 offset=0x14C category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 04 00 00 00 04 00 01 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 09 00 0A 00 04 00 00 23 28 00 00 00 04 00 00 00 1B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=5 ordinal=5 offset=0x19A category=0x0004 mask=0x0000061F score=4/8
+  00 00 00 05 00 00 00 05 00 02 00 01 00 04 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 05 00 00 00 08 00 0A 00 05 00 00 1A 90 00 00 00 04 00 00 00 18
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=6 ordinal=6 offset=0x1E8 category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 06 00 00 00 06 00 04 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 0A 00 06 00 00 17 70 00 00 00 03 00 00 00 16
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=7 ordinal=7 offset=0x236 category=0x0004 mask=0x000007FF score=3/8
+  00 00 00 07 00 00 00 07 01 32 00 01 00 04 00 01 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 07 00 00 00 00 00 00 00 03 00 00 00 14
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=8 ordinal=8 offset=0x284 category=0x0004 mask=0x000007FD score=3/8
+  00 00 00 08 00 00 00 08 01 2F 00 01 00 04 00 02 00 00 07 FD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 08 00 00 00 00 00 00 00 03 00 00 00 12
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=9 ordinal=9 offset=0x2D2 category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 09 00 00 00 09 01 2D 00 01 00 04 00 03 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 09 00 00 00 00 00 00 00 03 00 00 00 11
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=10 ordinal=10 offset=0x320 category=0x0004 mask=0x000001E0 score=1/8
+  00 00 00 0A 00 00 00 0A 00 02 00 00 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 02 00 02 00 00 00 00 00 03 00 04 00 0A 00 0A 00 00 1E DC 00 00 00 04 00 00 00 1A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=11 ordinal=11 offset=0x36E category=0x0004 mask=0x000007FF score=3/8
+  00 00 00 0B 00 00 00 0B 00 05 00 01 00 04 00 00 00 00 07 FF 00 00 00 0A 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 0B 00 00 0A F0 00 00 00 03 00 00 00 0E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=12 ordinal=12 offset=0x3BC category=0x0004 mask=0x000007FF score=4/8
+  00 00 00 0C 00 00 00 0C 00 03 00 01 00 04 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 05 00 0A 00 0C 00 00 1A 90 00 00 00 03 00 00 00 17
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=13 ordinal=13 offset=0x40A category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 0D 00 00 00 0D 00 05 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 00 0A 00 0D 00 00 0E D8 00 00 00 03 00 00 00 0F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=14 ordinal=14 offset=0x458 category=0x0004 mask=0x0000063F score=4/8
+  00 00 00 0E 00 00 00 0E 00 09 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 0E 00 00 05 14 00 00 00 01 00 00 00 05
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=15 ordinal=15 offset=0x4A6 category=0x0004 mask=0x0000063F score=4/8
+  00 00 00 0F 00 00 00 0F 00 08 00 00 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 FF FB 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 01 00 00 00 02 00 0A 00 0F 00 00 04 4C 00 00 00 02 00 01 00 06
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=16 ordinal=16 offset=0x4F4 category=0x0004 mask=0x000001E0 score=2/8
+  00 00 00 10 00 00 00 10 00 05 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 02 00 03 00 0A 00 10 00 00 0E 10 00 00 00 03 00 00 00 10
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=17 ordinal=17 offset=0x542 category=0x0004 mask=0x000001E0 score=3/8
+  00 00 00 11 00 00 00 11 00 07 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 00 00 00 00 00 00 03 00 0A 00 11 00 00 08 FC 00 00 00 02 00 00 00 0B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=18 ordinal=18 offset=0x590 category=0x0004 mask=0x000001E0 score=3/8
+  00 00 00 12 00 00 00 12 00 08 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 12 00 00 07 08 00 00 00 02 00 00 00 08
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=19 ordinal=19 offset=0x5DE category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 13 00 00 00 13 00 0A 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 0A 00 13 00 00 03 20 00 00 00 01 00 00 00 01
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=20 ordinal=20 offset=0x62C category=0x0004 mask=0x0000063F score=4/8
+  00 00 00 14 00 00 00 14 00 06 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 14 00 00 0B B8 00 00 00 02 00 00 00 0D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=21 ordinal=21 offset=0x67A category=0x0004 mask=0x000001E0 score=3/8
+  00 00 00 15 00 00 00 15 00 07 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 03 00 0A 00 15 00 00 06 90 00 00 00 02 00 01 00 09
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=22 ordinal=22 offset=0x6C8 category=0x0004 mask=0x000001E0 score=2/8
+  00 00 00 16 00 00 00 16 00 06 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 03 00 0A 00 16 00 00 0A 14 00 00 00 02 00 00 00 0C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=23 ordinal=23 offset=0x716 category=0x0004 mask=0x000007FF score=3/8
+  00 00 00 17 00 00 00 17 00 08 00 01 00 04 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 17 00 00 05 DC 00 00 00 02 00 00 00 07
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=24 ordinal=24 offset=0x764 category=0x0004 mask=0x000007FF score=3/8
+  00 00 00 18 00 00 00 18 00 0A 00 01 00 04 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 18 00 00 01 F4 00 00 00 01 00 01 00 00
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=25 ordinal=25 offset=0x7B2 category=0x0004 mask=0x000001E0 score=3/8
+  00 00 00 19 00 00 00 19 00 0A 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 02 00 0A 00 19 00 00 04 B0 00 00 00 01 00 00 00 02
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=26 ordinal=26 offset=0x800 category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 1A 00 00 00 1A 00 09 00 01 00 04 00 00 00 00 06 3F 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 1A 00 00 03 20 00 00 00 01 00 00 00 03
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=27 ordinal=27 offset=0x84E category=0x0004 mask=0x0000021C score=2/8
+  00 00 00 1B 00 00 00 1B 00 00 00 01 00 04 00 00 00 00 02 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 03 00 00 00 08 00 00 00 09 00 0A 00 1B 00 00 4E 20 00 00 00 04 00 00 00 1E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=28 ordinal=28 offset=0x89C category=0x0004 mask=0x00000020 score=4/8
+  00 00 00 1C 00 00 00 1C 00 00 00 01 00 04 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 03 00 00 00 05 00 05 00 08 00 0A 00 1C 00 00 3A 98 00 00 00 04 00 00 00 1D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=29 ordinal=29 offset=0x8EA category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 1D 00 00 00 1D 01 91 00 01 00 04 00 04 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 0A 00 1D 00 00 00 00 00 00 00 04 00 00 00 20
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=30 ordinal=30 offset=0x938 category=0x0004 mask=0x00000020 score=3/8
+  00 00 00 1E 00 00 00 1E 00 01 00 01 00 04 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 01 00 00 00 00 00 02 00 00 00 03 00 03 00 07 00 0A 00 1E 00 00 2E E0 00 00 00 04 00 00 00 1C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=31 ordinal=31 offset=0x986 category=0x0004 mask=0x00000020 score=3/8
+  00 00 00 1F 00 00 00 1F 00 04 00 01 00 04 00 00 00 00 00 20 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 01 00 01 00 06 00 0A 00 1F 00 00 13 88 00 00 00 03 00 00 00 15
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=32 ordinal=32 offset=0x9D4 category=0x0004 mask=0x0000063F score=3/8
+  00 00 00 20 00 00 00 20 00 07 00 01 00 04 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 0A 00 20 00 00 06 40 00 00 00 02 00 01 00 0A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=33 ordinal=33 offset=0xA22 category=0x0004 mask=0x000001E0 score=3/8
+  00 00 00 21 00 00 00 21 00 09 00 01 00 04 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 21 00 00 03 E8 00 00 00 01 00 00 00 04
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=34 ordinal=34 offset=0xA70 category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 22 00 00 00 22 00 63 00 00 00 01 00 05 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 22 00 00 27 10 00 00 00 04 00 00 00 22
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=35 ordinal=35 offset=0xABE category=0x0001 mask=0x000007FF score=0/8
+  00 00 00 23 00 00 00 23 01 97 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 05 00 05 00 0F 00 0F 00 0A 00 0A 00 23 00 00 C3 50 00 00 00 05 00 00 00 4F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=36 ordinal=36 offset=0xB0C category=0x0001 mask=0x000001E0 score=1/8
+  00 00 00 24 00 00 00 24 00 02 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 02 00 00 00 0A 00 07 00 0A 00 24 00 00 4E 20 00 00 00 04 00 00 00 46
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=37 ordinal=37 offset=0xB5A category=0x0001 mask=0x0000061F score=3/8
+  00 00 00 25 00 00 00 25 00 01 00 01 00 01 00 00 00 00 06 1F 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 08 00 00 00 07 00 0A 00 25 00 00 46 50 00 00 00 04 00 00 00 47
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=38 ordinal=38 offset=0xBA8 category=0x0001 mask=0x000001C0 score=3/8
+  00 00 00 26 00 00 00 26 00 03 00 01 00 01 00 00 00 00 01 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 08 00 0A 00 26 00 00 27 10 00 00 00 03 00 00 00 3F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=39 ordinal=39 offset=0xBF6 category=0x0001 mask=0x000001E0 score=3/8
+  00 00 00 27 00 00 00 27 01 31 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 03 00 05 00 0A 00 27 00 00 00 00 00 00 00 04 00 00 00 4B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=40 ordinal=40 offset=0xC44 category=0x0001 mask=0x000001E0 score=3/8
+  00 00 00 28 00 00 00 28 00 01 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 05 00 07 00 0A 00 28 00 00 5D C0 00 00 00 04 00 00 00 49
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=41 ordinal=41 offset=0xC92 category=0x0001 mask=0x000001C0 score=2/8
+  00 00 00 29 00 00 00 29 00 00 00 01 00 01 00 00 00 00 01 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 05 00 00 00 00 00 00 00 07 00 00 00 00 00 00 00 00 00 0F 00 09 00 0A 00 29 00 00 84 D0 00 00 00 04 00 00 00 4C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=42 ordinal=42 offset=0xCE0 category=0x0001 mask=0x000001C0 score=3/8
+  00 00 00 2A 00 00 00 2A 00 02 00 01 00 01 00 00 00 00 01 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 07 00 00 00 07 00 05 00 0A 00 2A 00 00 2E E0 00 00 00 04 00 00 00 44
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=43 ordinal=43 offset=0xD2E category=0x0001 mask=0x0000061F score=3/8
+  00 00 00 2B 00 00 00 2B 00 02 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 03 00 00 00 00 00 03 00 00 00 08 00 0A 00 2B 00 00 2B C0 00 00 00 04 00 00 00 45
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=44 ordinal=44 offset=0xD7C category=0x0001 mask=0x0000061F score=3/8
+  00 00 00 2C 00 00 00 2C 00 03 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 FF FB FF FB 00 00 00 00 00 00 00 00 00 05 00 0A 00 2C 00 00 1F 40 00 00 00 03 00 00 00 40
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=45 ordinal=45 offset=0xDCA category=0x0001 mask=0x0000061F score=2/8
+  00 00 00 2D 00 00 00 2D 00 04 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 04 00 0A 00 2D 00 00 19 00 00 00 00 03 00 00 00 3D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=46 ordinal=46 offset=0xE18 category=0x0001 mask=0x000007FF score=1/8
+  00 00 00 2E 00 00 00 2E 00 07 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF F6 00 00 00 00 00 00 00 00 00 00 00 00 FF FD FF FD FF FD 00 00 00 00 00 06 00 0A 00 2E 00 00 0B B8 00 00 00 02 00 00 00 32
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=47 ordinal=47 offset=0xE66 category=0x0001 mask=0x000007FF score=2/8
+  00 00 00 2F 00 00 00 2F 00 02 00 00 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 03 00 00 00 00 00 00 00 06 00 0A 00 2F 00 00 1F 40 00 00 00 04 00 02 00 42
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=48 ordinal=48 offset=0xEB4 category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 30 00 00 00 30 00 6B 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 05 00 0A 00 30 00 00 2E E0 00 00 00 04 00 00 00 43
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=49 ordinal=49 offset=0xF02 category=0x0001 mask=0x0000061F score=4/8
+  00 00 00 31 00 00 00 31 00 05 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 05 00 00 00 04 00 0A 00 31 00 00 15 7C 00 00 00 03 00 00 00 3B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=50 ordinal=50 offset=0xF50 category=0x0001 mask=0x000001E0 score=3/8
+  00 00 00 32 00 00 00 32 00 05 00 00 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 00 00 00 00 00 00 05 00 03 00 0A 00 32 00 00 10 68 00 00 00 03 00 00 00 38
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=51 ordinal=51 offset=0xF9E category=0x0001 mask=0x000003FF score=4/8
+  00 00 00 33 00 00 00 33 00 08 00 01 00 01 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 03 00 0A 00 33 00 00 09 60 00 00 00 02 00 01 00 2E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=52 ordinal=52 offset=0xFEC category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 34 00 00 00 34 00 05 00 00 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 34 00 00 14 50 00 00 00 03 00 02 00 3A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=53 ordinal=53 offset=0x103A category=0x0001 mask=0x0000063F score=4/8
+  00 00 00 35 00 00 00 35 00 06 00 01 00 01 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 FF FB 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 35 00 00 0F A0 00 00 00 02 00 00 00 36
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=54 ordinal=54 offset=0x1088 category=0x0001 mask=0x0000021F score=3/8
+  00 00 00 36 00 00 00 36 00 08 00 01 00 01 00 00 00 00 02 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 00 00 00 00 00 00 02 00 0A 00 36 00 00 06 40 00 00 00 02 00 00 00 2C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=55 ordinal=55 offset=0x10D6 category=0x0001 mask=0x000001E0 score=2/8
+  00 00 00 37 00 00 00 37 00 04 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 00 00 00 00 00 00 03 00 0A 00 37 00 00 13 EC 00 00 00 03 00 00 00 3C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=56 ordinal=56 offset=0x1124 category=0x0001 mask=0x000001E0 score=3/8
+  00 00 00 38 00 00 00 38 00 03 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 03 00 00 00 00 00 00 00 03 00 04 00 0A 00 38 00 00 1F 40 00 00 00 03 00 00 00 41
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=57 ordinal=57 offset=0x1172 category=0x0001 mask=0x000003FF score=3/8
+  00 00 00 39 00 00 00 39 00 07 00 01 00 01 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 0A 00 39 00 00 0A 28 00 00 00 02 00 00 00 30
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=58 ordinal=58 offset=0x11C0 category=0x0001 mask=0x000007FF score=2/8
+  00 00 00 3A 00 00 00 3A 00 08 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 02 00 0A 00 3A 00 00 07 D0 00 00 00 02 00 00 00 2D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=59 ordinal=59 offset=0x120E category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 3B 00 00 00 3B 00 09 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 02 00 0A 00 3B 00 00 03 E8 00 00 00 01 00 00 00 29
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=60 ordinal=60 offset=0x125C category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 3C 00 00 00 3C 00 07 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 3C 00 00 07 D0 00 00 00 02 00 00 00 31
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=61 ordinal=61 offset=0x12AA category=0x0001 mask=0x000001E0 score=2/8
+  00 00 00 3D 00 00 00 3D 00 06 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 03 00 03 00 0A 00 3D 00 00 0E D8 00 00 00 02 00 00 00 37
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=62 ordinal=62 offset=0x12F8 category=0x0001 mask=0x000001E0 score=2/8
+  00 00 00 3E 00 00 00 3E 00 07 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 02 00 03 00 0A 00 3E 00 00 08 98 00 00 00 02 00 00 00 2F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=63 ordinal=63 offset=0x1346 category=0x0001 mask=0x0000061F score=3/8
+  00 00 00 3F 00 00 00 3F 00 07 00 01 00 01 00 00 00 00 06 1F 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 04 00 0A 00 3F 00 00 0C 80 00 00 00 02 00 00 00 33
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=64 ordinal=64 offset=0x1394 category=0x0001 mask=0x000001C0 score=3/8
+  00 00 00 40 00 00 00 40 00 06 00 01 00 01 00 00 00 00 01 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 04 00 0A 00 40 00 00 0C E4 00 00 00 02 00 00 00 34
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=65 ordinal=65 offset=0x13E2 category=0x0001 mask=0x000003FF score=3/8
+  00 00 00 41 00 00 00 41 00 06 00 00 00 01 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 41 00 00 0A F0 00 00 00 02 00 01 00 35
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=66 ordinal=66 offset=0x1430 category=0x0001 mask=0x000007FF score=2/8
+  00 00 00 42 00 00 00 42 00 09 00 00 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 01 00 02 00 0A 00 42 00 00 05 DC 00 00 00 01 00 01 00 2A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=67 ordinal=67 offset=0x147E category=0x0001 mask=0x0000061F score=4/8
+  00 00 00 43 00 00 00 43 00 0A 00 01 00 01 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 02 00 00 00 01 00 0A 00 43 00 00 03 E8 00 00 00 01 00 01 00 26
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=68 ordinal=68 offset=0x14CC category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 44 00 00 00 44 00 0A 00 00 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 44 00 00 01 F4 00 00 00 01 00 01 00 23
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=69 ordinal=69 offset=0x151A category=0x0001 mask=0x000001E0 score=2/8
+  00 00 00 45 00 00 00 45 00 09 00 01 00 01 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 01 00 0A 00 45 00 00 03 E8 00 00 00 01 00 00 00 27
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=70 ordinal=70 offset=0x1568 category=0x0001 mask=0x0000021C score=2/8
+  00 00 00 46 00 00 00 46 00 00 00 01 00 01 00 00 00 00 02 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 00 00 00 00 00 00 05 00 00 00 00 00 03 00 00 00 0A 00 00 00 0B 00 0A 00 46 00 00 88 B8 00 00 00 04 00 00 00 4D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=71 ordinal=71 offset=0x15B6 category=0x0001 mask=0x00000020 score=2/8
+  00 00 00 47 00 00 00 47 00 00 00 01 00 01 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 08 00 00 00 08 00 08 00 0B 00 0A 00 47 00 00 7D 00 00 00 00 04 00 00 00 4E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=72 ordinal=72 offset=0x1604 category=0x0001 mask=0x00000020 score=5/8
+  00 00 00 48 00 00 00 48 00 01 00 01 00 01 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 01 00 00 00 00 00 05 00 00 00 05 00 05 00 08 00 0A 00 48 00 00 55 F0 00 00 00 04 00 00 00 4A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=73 ordinal=73 offset=0x1652 category=0x0001 mask=0x00000020 score=3/8
+  00 00 00 49 00 00 00 49 00 04 00 01 00 01 00 00 00 00 00 20 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 03 00 03 00 06 00 0A 00 49 00 00 1A 90 00 00 00 03 00 00 00 3E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=74 ordinal=74 offset=0x16A0 category=0x0001 mask=0x00000403 score=3/8
+  00 00 00 4A 00 00 00 4A 00 01 00 01 00 01 00 29 00 00 04 03 00 00 00 00 00 00 00 00 00 00 00 00 FF FA 00 00 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 06 00 00 00 06 00 0A 00 4A 00 00 4D 58 00 00 00 04 00 00 00 48
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=75 ordinal=75 offset=0x16EE category=0x0001 mask=0x000001C0 score=4/8
+  00 00 00 4B 00 00 00 4B 00 05 00 01 00 01 00 00 00 00 01 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 01 00 00 00 00 00 00 00 05 00 03 00 0A 00 4B 00 00 11 30 00 00 00 03 00 00 00 39
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=76 ordinal=76 offset=0x173C category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 4C 00 00 00 4C 00 09 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 03 00 0A 00 4C 00 00 03 E8 00 00 00 01 00 00 00 28
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=77 ordinal=77 offset=0x178A category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 4D 00 00 00 4D 00 0A 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 02 00 0A 00 4D 00 00 03 20 00 00 00 01 00 00 00 25
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=78 ordinal=78 offset=0x17D8 category=0x0001 mask=0x000003FF score=2/8
+  00 00 00 4E 00 00 00 4E 00 08 00 01 00 01 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 01 00 02 00 0A 00 4E 00 00 07 08 00 00 00 02 00 00 00 2B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=79 ordinal=79 offset=0x1826 category=0x0001 mask=0x000007FF score=3/8
+  00 00 00 4F 00 00 00 4F 00 0A 00 01 00 01 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 0A 00 4F 00 00 01 F4 00 00 00 01 00 00 00 24
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=80 ordinal=80 offset=0x1874 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 59 00 00 00 59 01 93 00 01 00 05 00 06 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 50 00 00 00 00 00 00 00 04 00 00 00 81
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=81 ordinal=81 offset=0x18C2 category=0x0005 mask=0x00000001 score=1/8
+  00 00 00 5A 00 00 00 5A 01 32 00 01 00 05 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 FF FA 00 06 00 06 00 06 00 06 00 00 00 00 00 03 00 03 00 03 00 03 00 00 00 00 00 00 00 04 00 0A 00 51 00 00 00 00 00 00 00 03 00 00 00 6F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=82 ordinal=82 offset=0x1910 category=0x0005 mask=0x00000001 score=3/8
+  00 00 00 5B 00 00 00 5B 01 93 00 00 00 05 00 0A 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 52 00 03 0D 40 00 00 00 04 00 02 00 82
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=83 ordinal=83 offset=0x195E category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 5C 00 00 00 5C 00 00 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 53 00 00 75 30 00 00 00 04 00 00 00 7C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=84 ordinal=84 offset=0x19AC category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 5D 00 00 00 5D 00 00 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 54 00 00 4E 20 00 00 00 04 00 02 00 7B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=85 ordinal=85 offset=0x19FA category=0x0005 mask=0x000007FF score=5/8
+  00 00 00 5E 00 00 00 5E 00 04 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 02 00 0A 00 55 00 00 15 18 00 00 00 03 00 01 00 6D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=86 ordinal=86 offset=0x1A48 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 5F 00 00 00 5F 00 06 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 03 00 0A 00 56 00 00 0D 48 00 00 00 02 00 00 00 67
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=87 ordinal=87 offset=0x1A96 category=0x0005 mask=0x000007FC score=3/8
+  00 00 00 60 00 00 00 60 00 01 00 01 00 05 00 00 00 00 07 FC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 01 00 0A 00 57 00 00 3A 98 00 00 00 04 00 00 00 79
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=88 ordinal=88 offset=0x1AE4 category=0x0005 mask=0x00000001 score=4/8
+  00 00 00 61 00 00 00 61 00 01 00 01 00 05 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 01 00 00 00 00 00 04 00 04 00 04 00 0A 00 58 00 00 46 50 00 00 00 04 00 00 00 7A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=89 ordinal=89 offset=0x1B32 category=0x0005 mask=0x000007FF score=5/8
+  00 00 00 62 00 00 00 62 00 05 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 05 00 00 00 03 00 0A 00 59 00 00 0F A0 00 00 00 03 00 00 00 6A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=90 ordinal=90 offset=0x1B80 category=0x0005 mask=0x000007FF score=5/8
+  00 00 00 63 00 00 00 63 00 05 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 05 00 00 00 03 00 0A 00 5A 00 00 12 C0 00 00 00 03 00 01 00 69
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=91 ordinal=91 offset=0x1BCE category=0x0005 mask=0x000007FF score=1/8
+  00 00 00 64 00 00 00 64 00 04 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 02 00 00 00 04 00 04 00 03 00 0A 00 5B 00 00 14 50 00 00 00 03 00 00 00 6E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=92 ordinal=92 offset=0x1C1C category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 65 00 00 00 65 00 07 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 01 00 0A 00 5C 00 00 0E 10 00 00 00 02 00 00 00 64
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=93 ordinal=93 offset=0x1C6A category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 66 00 00 00 66 00 09 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 00 00 03 00 00 00 01 00 0A 00 5D 00 00 07 08 00 00 00 01 00 00 00 5C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=94 ordinal=94 offset=0x1CB8 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 67 00 00 00 67 00 08 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 01 00 0A 00 5E 00 00 06 40 00 00 00 02 00 00 00 5F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=95 ordinal=95 offset=0x1D06 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 68 00 00 00 68 00 09 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 5F 00 00 03 E8 00 00 00 01 00 00 00 59
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=96 ordinal=96 offset=0x1D54 category=0x0005 mask=0x000007FF score=2/8
+  00 00 00 69 00 00 00 69 00 07 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 FF FB 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF FF 00 02 00 02 00 03 00 0A 00 60 00 00 09 60 00 00 00 02 00 00 00 62
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=97 ordinal=97 offset=0x1DA2 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 6A 00 00 00 6A 00 0A 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 0A 00 61 00 00 01 2C 00 00 00 01 00 00 00 55
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=98 ordinal=98 offset=0x1DF0 category=0x0005 mask=0x000007FF score=2/8
+  00 00 00 6B 00 00 00 6B 00 0A 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 0A 00 62 00 00 03 E8 00 00 00 01 00 01 00 58
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=99 ordinal=99 offset=0x1E3E category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 6C 00 00 00 6C 00 0A 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 01 00 0A 00 63 00 00 01 F4 00 00 00 01 00 01 00 56
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=100 ordinal=100 offset=0x1E8C category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 6D 00 00 00 6D 00 08 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 0A 00 64 00 00 05 14 00 00 00 02 00 00 00 5D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=101 ordinal=101 offset=0x1EDA category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 6E 00 00 00 6E 01 30 00 01 00 05 00 0B 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 65 00 00 00 00 00 00 00 03 00 00 00 70
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=102 ordinal=102 offset=0x1F28 category=0x0005 mask=0x000007BC score=3/8
+  00 00 00 6F 00 00 00 6F 01 95 00 00 00 05 00 0C 00 00 07 BC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 66 00 03 0D 40 00 00 00 04 00 02 00 7F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=103 ordinal=103 offset=0x1F76 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 70 00 00 00 70 01 97 00 01 00 05 00 0D 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 67 00 00 00 00 00 00 00 05 00 00 00 80
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=104 ordinal=104 offset=0x1FC4 category=0x0005 mask=0x000007FF score=2/8
+  00 00 00 71 00 00 00 71 01 92 00 01 00 05 00 0E 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 0A 00 68 00 00 00 00 00 00 00 04 00 00 00 83
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=105 ordinal=105 offset=0x2012 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 72 00 00 00 72 00 02 00 01 00 05 00 0F 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 69 00 00 27 10 00 00 00 04 00 00 00 76
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=106 ordinal=106 offset=0x2060 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 73 00 00 00 73 00 68 00 01 00 05 00 25 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 6A 00 00 00 00 00 00 00 03 00 00 00 54
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=107 ordinal=107 offset=0x20AE category=0x0005 mask=0x000001E0 score=4/8
+  00 00 00 74 00 00 00 74 00 02 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 00 06 00 05 00 0A 00 6B 00 00 2E E0 00 00 00 04 00 00 00 75
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=108 ordinal=108 offset=0x20FC category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 75 00 00 00 75 00 6A 00 01 00 05 00 06 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 6C 00 00 00 00 00 00 00 03 00 00 00 50
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=109 ordinal=109 offset=0x214A category=0x0005 mask=0x000001E0 score=1/8
+  00 00 00 77 00 00 00 77 00 00 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 03 00 07 00 07 00 03 00 0A 00 6D 00 00 88 B8 00 00 00 04 00 00 00 7D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=110 ordinal=110 offset=0x2198 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 78 00 00 00 78 00 69 00 01 00 05 00 11 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 6E 00 00 00 00 00 00 00 03 00 00 00 51
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=111 ordinal=111 offset=0x21E6 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 79 00 00 00 79 00 05 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 04 00 00 00 0A 00 6F 00 00 10 68 00 00 00 03 00 00 00 6B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=112 ordinal=112 offset=0x2234 category=0x0005 mask=0x000007FF score=2/8
+  00 00 00 7A 00 00 00 7A 00 06 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00 03 00 02 00 0A 00 70 00 00 0E D8 00 00 00 02 00 01 00 65
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=113 ordinal=113 offset=0x2282 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 7B 00 00 00 7B 00 04 00 01 00 05 00 12 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 71 00 00 13 88 00 00 00 03 00 00 00 6C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=114 ordinal=114 offset=0x22D0 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 7C 00 00 00 7C 01 2D 00 01 00 05 00 13 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 0A 00 72 00 00 13 88 00 00 00 03 00 00 00 71
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=115 ordinal=115 offset=0x231E category=0x0005 mask=0x000001E0 score=3/8
+  00 00 00 7D 00 00 00 7D 00 02 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 01 00 05 00 05 00 04 00 0A 00 73 00 00 2A F8 00 00 00 04 00 00 00 77
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=116 ordinal=116 offset=0x236C category=0x0005 mask=0x000001E0 score=2/8
+  00 00 00 7E 00 00 00 7E 00 09 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 02 00 01 00 0A 00 74 00 00 04 B0 00 00 00 01 00 00 00 5A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=117 ordinal=117 offset=0x23BA category=0x0005 mask=0x000007FF score=1/8
+  00 00 00 7F 00 00 00 7F 00 06 00 01 00 05 00 15 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF 9C 00 00 00 00 00 00 FF F6 00 03 00 03 00 03 00 03 00 00 00 00 00 00 00 06 00 0A 00 75 00 00 0C E4 00 00 00 02 00 00 00 68
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=118 ordinal=118 offset=0x2408 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 80 00 00 00 80 01 91 00 01 00 05 00 17 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 0A 00 76 00 00 27 10 00 00 00 04 00 00 00 84
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=119 ordinal=119 offset=0x2456 category=0x0005 mask=0x000001E0 score=2/8
+  00 00 00 81 00 00 00 81 00 08 00 00 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 02 00 02 00 01 00 0A 00 77 00 00 07 08 00 00 00 02 00 01 00 60
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=120 ordinal=120 offset=0x24A4 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 82 00 00 00 82 00 03 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 19 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 78 00 00 17 70 00 00 00 03 00 02 00 72
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=121 ordinal=121 offset=0x24F2 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 83 00 00 00 83 00 03 00 00 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 19 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 79 00 00 17 70 00 00 00 03 00 02 00 73
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=122 ordinal=122 offset=0x2540 category=0x0005 mask=0x000007FF score=5/8
+  00 00 00 84 00 00 00 84 00 03 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 03 00 0A 00 7A 00 00 1F 40 00 00 00 03 00 00 00 74
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=123 ordinal=123 offset=0x258E category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 85 00 00 00 85 00 07 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 02 00 0A 00 7B 00 00 09 C4 00 00 00 02 00 00 00 61
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=124 ordinal=124 offset=0x25DC category=0x0005 mask=0x000001E0 score=2/8
+  00 00 00 86 00 00 00 86 00 07 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 02 00 02 00 01 00 0A 00 7C 00 00 0A F0 00 00 00 02 00 00 00 63
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=125 ordinal=125 offset=0x262A category=0x0005 mask=0x000001E0 score=2/8
+  00 00 00 87 00 00 00 87 00 09 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 02 00 02 00 01 00 0A 00 7D 00 00 03 E8 00 00 00 01 00 00 00 5B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=126 ordinal=126 offset=0x2678 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 88 00 00 00 88 00 08 00 01 00 05 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 01 00 0A 00 7E 00 00 05 DC 00 00 00 02 00 01 00 5E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=127 ordinal=127 offset=0x26C6 category=0x0005 mask=0x000001E0 score=2/8
+  00 00 00 89 00 00 00 89 00 06 00 00 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 04 00 02 00 0A 00 7F 00 00 0C 80 00 00 00 02 00 01 00 66
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=128 ordinal=128 offset=0x2714 category=0x0005 mask=0x000001E0 score=2/8
+  00 00 00 8A 00 00 00 8A 00 0A 00 01 00 05 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 01 00 01 00 0A 00 80 00 00 01 F4 00 00 00 01 00 00 00 57
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=129 ordinal=129 offset=0x2762 category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 8E 00 00 00 8E 00 69 00 01 00 05 00 18 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 81 00 00 00 00 00 00 00 03 00 00 00 52
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=130 ordinal=130 offset=0x27B0 category=0x0005 mask=0x00000002 score=3/8
+  00 00 00 8F 00 00 00 8F 00 01 00 01 00 05 00 2A 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 82 00 00 2B C0 00 00 00 04 00 00 00 78
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=131 ordinal=131 offset=0x27FE category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 90 00 00 00 90 00 69 00 01 00 05 00 19 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 83 00 00 00 00 00 00 00 03 00 00 00 53
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=132 ordinal=132 offset=0x284C category=0x0005 mask=0x0000061C score=3/8
+  00 00 00 91 00 00 00 91 00 C9 00 01 00 05 00 1A 00 00 06 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 84 00 00 00 00 00 00 00 04 00 00 00 7E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=133 ordinal=133 offset=0x289A category=0x0002 mask=0x000007FF score=0/8
+  00 00 00 92 00 00 00 92 01 95 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 FF F3 00 0D 00 0D 00 0D 00 0D 00 00 00 00 00 04 00 04 00 04 00 04 00 04 00 00 00 2C 00 1A 00 0A 00 85 00 00 AB E0 00 00 00 05 00 00 00 D8
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=134 ordinal=134 offset=0x28E8 category=0x0002 mask=0x00000003 score=1/8
+  00 00 00 93 00 00 00 93 01 96 00 01 00 02 00 00 00 00 00 03 00 00 00 00 00 00 00 0D 00 0D 00 0D FF F3 00 0D 00 00 00 00 00 00 00 00 00 00 00 06 00 06 00 06 00 06 00 00 00 0D 00 0D 00 1A 00 0A 00 86 00 00 00 00 00 00 00 05 00 00 00 D6
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=135 ordinal=135 offset=0x2936 category=0x0002 mask=0x00000001 score=2/8
+  00 00 00 94 00 00 00 94 00 CD 00 01 00 02 00 00 00 00 00 01 00 00 00 0F 00 00 00 00 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 14 00 00 00 1B 00 0A 00 87 00 00 00 00 00 00 00 04 00 00 00 D1
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=136 ordinal=136 offset=0x2984 category=0x0002 mask=0x00000423 score=3/8
+  00 00 00 95 00 00 00 95 00 00 00 01 00 02 00 00 00 00 04 23 00 00 00 00 00 00 FF F3 FF F3 FF F3 FF F3 00 0D 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 04 00 00 00 00 00 0D 00 00 00 1D 00 0A 00 88 00 00 61 A8 00 00 00 04 00 00 00 CC
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=137 ordinal=137 offset=0x29D2 category=0x0002 mask=0x000001E1 score=4/8
+  00 00 00 96 00 00 00 96 00 02 00 01 00 02 00 00 00 00 01 E1 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 11 00 0A 00 89 00 00 4E 20 00 00 00 04 00 00 00 C1
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=138 ordinal=138 offset=0x2A20 category=0x0002 mask=0x00000407 score=3/8
+  00 00 00 97 00 00 00 97 00 02 00 01 00 02 00 00 00 00 04 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 00 0A 00 8A 00 00 43 94 00 00 00 04 00 00 00 BF
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=139 ordinal=139 offset=0x2A6E category=0x0002 mask=0x000001E1 score=2/8
+  00 00 00 98 00 00 00 98 00 01 00 01 00 02 00 00 00 00 01 E1 00 00 00 00 00 00 00 08 00 08 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 05 00 00 00 07 00 12 00 0A 00 8B 00 00 4E 20 00 00 00 04 00 00 00 C5
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=140 ordinal=140 offset=0x2ABC category=0x0002 mask=0x000007FF score=2/8
+  00 00 00 99 00 00 00 99 00 CB 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 07 00 07 00 07 00 07 00 0A 00 8C 00 00 00 00 00 00 00 04 00 00 00 D2
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=141 ordinal=141 offset=0x2B0A category=0x0002 mask=0x000001E0 score=4/8
+  00 00 00 9A 00 00 00 9A 00 02 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 11 00 0A 00 8D 00 00 4E 20 00 00 00 04 00 00 00 C2
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=142 ordinal=142 offset=0x2B58 category=0x0002 mask=0x0000061C score=3/8
+  00 00 00 9B 00 00 00 9B 00 06 00 01 00 02 00 00 00 00 06 1C 00 0A 00 00 FF F6 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0C 00 0A 00 8E 00 00 1F 40 00 00 00 02 00 02 00 A3
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=143 ordinal=143 offset=0x2BA6 category=0x0002 mask=0x0000061C score=3/8
+  00 00 00 9C 00 00 00 9C 00 04 00 01 00 02 00 00 00 00 06 1C 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 10 00 0A 00 8F 00 00 35 E8 00 00 00 03 00 00 00 B3
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=144 ordinal=144 offset=0x2BF4 category=0x0002 mask=0x0000061C score=4/8
+  00 00 00 9D 00 00 00 9D 00 04 00 01 00 02 00 00 00 00 06 1C 00 05 00 00 FF FB 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 0E 00 0A 00 90 00 00 2E E0 00 00 00 03 00 00 00 AD
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=145 ordinal=145 offset=0x2C42 category=0x0002 mask=0x0000061F score=3/8
+  00 00 00 9E 00 00 00 9E 00 05 00 01 00 02 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0C 00 0A 00 91 00 00 37 78 00 00 00 03 00 02 00 A8
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=146 ordinal=146 offset=0x2C90 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 9F 00 00 00 9F 00 07 00 01 00 02 00 00 00 00 06 3F 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 0A 00 92 00 00 17 70 00 00 00 02 00 00 00 97
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=147 ordinal=147 offset=0x2CDE category=0x0002 mask=0x0000061C score=3/8
+  00 00 00 A0 00 00 00 A0 00 06 00 01 00 02 00 00 00 00 06 1C 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0B 00 0A 00 93 00 00 20 D0 00 00 00 02 00 00 00 A0
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=148 ordinal=148 offset=0x2D2C category=0x0002 mask=0x0000061C score=5/8
+  00 00 00 A1 00 00 00 A1 00 05 00 01 00 02 00 00 00 00 06 1C 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 05 00 00 00 0C 00 0A 00 94 00 00 2E 18 00 00 00 03 00 00 00 AB
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=149 ordinal=149 offset=0x2D7A category=0x0002 mask=0x000001E0 score=1/8
+  00 00 00 A2 00 00 00 A2 00 05 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 02 00 00 00 00 00 03 00 09 00 0A 00 95 00 00 26 48 00 00 00 03 00 00 00 A5
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=150 ordinal=150 offset=0x2DC8 category=0x0002 mask=0x00000003 score=2/8
+  00 00 00 A3 00 00 00 A3 01 30 00 01 00 02 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 04 00 00 00 04 00 04 00 0B 00 0A 00 96 00 00 00 00 00 00 00 03 00 00 00 9C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=151 ordinal=151 offset=0x2E16 category=0x0002 mask=0x0000063C score=3/8
+  00 00 00 A4 00 00 00 A4 00 05 00 01 00 02 00 00 00 00 06 3C 00 05 00 05 FF F6 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0D 00 0A 00 97 00 00 27 10 00 00 00 03 00 00 00 A6
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=152 ordinal=152 offset=0x2E64 category=0x0002 mask=0x0000061F score=3/8
+  00 00 00 A5 00 00 00 A5 00 07 00 01 00 02 00 00 00 00 06 1F 00 00 00 05 00 00 00 00 00 00 FF EC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0C 00 0A 00 98 00 00 1A 90 00 00 00 02 00 00 00 9B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=153 ordinal=153 offset=0x2EB2 category=0x0002 mask=0x0000061F score=3/8
+  00 00 00 A6 00 00 00 A6 00 09 00 01 00 02 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 0A 00 99 00 00 07 D0 00 00 00 01 00 01 00 8D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=154 ordinal=154 offset=0x2F00 category=0x0002 mask=0x000001E0 score=1/8
+  00 00 00 A7 00 00 00 A7 00 05 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 02 00 00 00 00 00 02 00 0A 00 0A 00 9A 00 00 2B 5C 00 00 00 03 00 00 00 AA
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=155 ordinal=155 offset=0x2F4E category=0x0002 mask=0x0000061F score=3/8
+  00 00 00 A8 00 00 00 A8 00 08 00 01 00 02 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 FF E7 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 00 0A 00 9B 00 00 0B B8 00 00 00 02 00 00 00 91
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=156 ordinal=156 offset=0x2F9C category=0x0002 mask=0x000007FC score=3/8
+  00 00 00 A9 00 00 00 A9 00 07 00 01 00 02 00 00 00 00 07 FC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 00 00 02 00 00 00 0A 00 0A 00 9C 00 00 19 64 00 00 00 02 00 00 00 9A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=157 ordinal=157 offset=0x2FEA category=0x0002 mask=0x00000003 score=3/8
+  00 00 00 AA 00 00 00 AA 00 07 00 01 00 02 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00 06 00 0A 00 9D 00 00 19 C8 00 00 00 02 00 00 00 96
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=158 ordinal=158 offset=0x3038 category=0x0002 mask=0x0000061C score=3/8
+  00 00 00 AB 00 00 00 AB 00 08 00 01 00 02 00 00 00 00 06 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 07 00 0A 00 9E 00 00 10 CC 00 00 00 02 00 00 00 92
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=159 ordinal=159 offset=0x3086 category=0x0002 mask=0x000001E0 score=3/8
+  00 00 00 AC 00 00 00 AC 00 08 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 01 00 08 00 0A 00 9F 00 00 13 88 00 00 00 02 00 00 00 95
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=160 ordinal=160 offset=0x30D4 category=0x0002 mask=0x000007FF score=2/8
+  00 00 00 AD 00 00 00 AD 00 06 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 03 00 00 00 0A 00 0A 00 A0 00 00 20 6C 00 00 00 02 00 00 00 9E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=161 ordinal=161 offset=0x3122 category=0x0002 mask=0x000007FF score=3/8
+  00 00 00 AE 00 00 00 AE 00 0A 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 A1 00 00 01 90 00 00 00 01 00 00 00 85
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=162 ordinal=162 offset=0x3170 category=0x0002 mask=0x000007FF score=4/8
+  00 00 00 AF 00 00 00 AF 00 09 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 01 00 00 00 03 00 0A 00 A2 00 00 09 60 00 00 00 01 00 00 00 8E
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=163 ordinal=163 offset=0x31BE category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 B0 00 00 00 B0 00 09 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 0A 00 A3 00 00 03 E8 00 00 00 01 00 01 00 8A
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=164 ordinal=164 offset=0x320C category=0x0002 mask=0x0000063F score=2/8
+  00 00 00 B1 00 00 00 B1 01 95 00 01 00 02 00 2B 00 00 06 3F FF CE FF CE FF CE FF CE FF CE FF CE FF CE FF CE 00 00 00 00 00 00 00 00 00 32 00 0A 00 00 FF EC FF EC 00 00 FF EC 00 00 00 00 00 0A 00 A4 00 00 AF C8 00 00 00 05 00 00 00 D9
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=165 ordinal=165 offset=0x325A category=0x0002 mask=0x000007FF score=3/8
+  00 00 00 B2 00 00 00 B2 01 94 00 01 00 02 00 1B 00 00 07 FF 00 0F 00 0F 00 0F 00 0F 00 0F 00 0F 00 0F 00 0F 00 00 00 00 00 00 00 00 FF EC 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 00 0A 00 A5 00 00 A4 10 00 00 00 05 00 00 00 DB
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=166 ordinal=166 offset=0x32A8 category=0x0002 mask=0x0000063C score=3/8
+  00 00 00 B3 00 00 00 B3 01 92 00 01 00 02 00 09 00 00 06 3C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0C 00 0A 00 A6 00 00 98 58 00 00 00 05 00 00 00 DC
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=167 ordinal=167 offset=0x32F6 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 B4 00 00 00 B4 01 96 00 01 00 02 00 1C 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 0A 00 A7 00 01 04 28 00 00 00 05 00 00 00 D5
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=168 ordinal=168 offset=0x3344 category=0x0002 mask=0x000001E0 score=1/8
+  00 00 00 B5 00 00 00 B5 01 97 00 01 00 02 00 06 00 00 01 E0 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 0A 00 0A 00 0F 00 0F 00 0F 00 00 00 02 00 04 00 04 00 08 00 08 00 00 00 14 00 14 00 19 00 0A 00 A8 00 00 C3 50 00 00 00 05 00 00 00 DA
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=169 ordinal=169 offset=0x3392 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 B6 00 00 00 B6 01 95 00 01 00 02 00 1D 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 A9 00 00 00 00 00 00 00 05 00 00 00 D7
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=170 ordinal=170 offset=0x33E0 category=0x0002 mask=0x00000140 score=0/8
+  00 00 00 B7 00 00 00 B7 00 00 00 01 00 02 00 00 00 00 01 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 03 00 03 00 03 00 0A 00 0A 00 15 00 0A 00 AA 00 00 8B D8 00 00 00 04 00 00 00 CE
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=171 ordinal=171 offset=0x342E category=0x0002 mask=0x0000063F score=2/8
+  00 00 00 B8 00 00 00 B8 00 00 00 01 00 02 00 1E 00 00 06 3F 00 0A 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF EC 00 00 00 00 00 05 00 05 00 00 00 14 00 00 00 21 00 0A 00 AB 00 00 61 A8 00 00 00 04 00 00 00 CD
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=172 ordinal=172 offset=0x347C category=0x0002 mask=0x0000061C score=2/8
+  00 00 00 B9 00 00 00 B9 00 01 00 01 00 02 00 00 00 00 06 1C 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 05 00 00 00 0A 00 00 00 14 00 0A 00 AC 00 00 52 08 00 00 00 04 00 00 00 C8
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=173 ordinal=173 offset=0x34CA category=0x0002 mask=0x000001E0 score=3/8
+  00 00 00 BB 00 00 00 BB 00 01 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 05 00 12 00 0A 00 AE 00 00 55 F0 00 00 00 04 00 00 00 C6
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=174 ordinal=174 offset=0x3518 category=0x0002 mask=0x000001E0 score=2/8
+  00 00 00 BD 00 00 00 BD 00 04 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 0E 00 0A 00 B0 00 00 33 F4 00 00 00 03 00 00 00 B1
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=175 ordinal=175 offset=0x3566 category=0x0002 mask=0x000001E0 score=3/8
+  00 00 00 BE 00 00 00 BE 00 02 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 08 00 0F 00 0A 00 B1 00 00 3E 80 00 00 00 04 00 00 00 BD
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=176 ordinal=176 offset=0x35B4 category=0x0002 mask=0x000001E0 score=2/8
+  00 00 00 BF 00 00 00 BF 00 02 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 06 00 0F 00 0A 00 B2 00 00 3E 80 00 00 00 04 00 00 00 BE
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=177 ordinal=177 offset=0x3602 category=0x0002 mask=0x0000061F score=1/8
+  00 00 00 C0 00 00 00 C0 00 02 00 01 00 02 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 03 00 00 00 0C 00 00 00 10 00 0A 00 B3 00 00 42 68 00 00 00 04 00 00 00 C0
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=178 ordinal=178 offset=0x3650 category=0x0002 mask=0x000001E0 score=3/8
+  00 00 00 C1 00 00 00 C1 00 04 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 03 00 00 00 0E 00 0A 00 B4 00 00 36 B0 00 00 00 03 00 00 00 B4
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=179 ordinal=179 offset=0x369E category=0x0002 mask=0x000007FF score=0/8
+  00 00 00 C2 00 00 00 C2 00 6B 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 01 00 00 00 00 00 0E 00 0A 00 B5 00 00 39 08 00 00 00 04 00 00 00 B5
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=180 ordinal=180 offset=0x36EC category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 C3 00 00 00 C3 00 02 00 00 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 11 00 0A 00 B6 00 00 4E 20 00 00 00 04 00 02 00 C3
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=181 ordinal=181 offset=0x373A category=0x0002 mask=0x000001E0 score=3/8
+  00 00 00 C4 00 00 00 C4 00 03 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 0A 00 00 00 0F 00 0A 00 B7 00 00 3E 80 00 00 00 03 00 00 00 B7
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=182 ordinal=182 offset=0x3788 category=0x0002 mask=0x000001E0 score=2/8
+  00 00 00 C5 00 00 00 C5 00 05 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 0A 00 0A 00 B8 00 00 23 28 00 00 00 03 00 00 00 A7
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=183 ordinal=183 offset=0x37D6 category=0x0002 mask=0x000001E0 score=2/8
+  00 00 00 C7 00 00 00 C7 00 04 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 0E 00 0A 00 BA 00 00 32 C8 00 00 00 03 00 00 00 B0
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=184 ordinal=184 offset=0x3824 category=0x0002 mask=0x000000C0 score=2/8
+  00 00 00 C9 00 00 00 C9 00 05 00 01 00 02 00 00 00 00 00 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 05 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 02 00 0D 00 0A 00 BC 00 00 2C 24 00 00 00 03 00 00 00 AC
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=185 ordinal=185 offset=0x3872 category=0x0002 mask=0x00000060 score=2/8
+  00 00 00 CA 00 00 00 CA 00 06 00 00 00 02 00 00 00 00 00 60 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 02 00 0A 00 0A 00 BD 00 00 1E 78 00 00 00 02 00 02 00 9F
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=186 ordinal=186 offset=0x38C0 category=0x0002 mask=0x000000C0 score=3/8
+  00 00 00 CB 00 00 00 CB 00 06 00 01 00 02 00 00 00 00 00 C0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 BE 00 00 21 34 00 00 00 02 00 02 00 A2
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=187 ordinal=187 offset=0x390E category=0x0002 mask=0x000001E0 score=4/8
+  00 00 00 CC 00 00 00 CC 00 04 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 0D 00 0A 00 BF 00 00 2F A8 00 00 00 03 00 00 00 AF
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=188 ordinal=188 offset=0x395C category=0x0002 mask=0x0000061C score=3/8
+  00 00 00 CD 00 00 00 CD 01 91 00 01 00 02 00 20 00 00 06 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0F 00 0A 00 C0 00 00 88 B8 00 00 00 05 00 00 00 DD
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=189 ordinal=189 offset=0x39AA category=0x0002 mask=0x0000061F score=2/8
+  00 00 00 CE 00 00 00 CE 00 04 00 01 00 02 00 00 00 00 06 1F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 0D 00 0A 00 C1 00 00 30 70 00 00 00 03 00 00 00 AE
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=190 ordinal=190 offset=0x39F8 category=0x0002 mask=0x000007FF score=2/8
+  00 00 00 CF 00 00 00 CF 00 06 00 01 00 02 00 00 00 00 07 FF 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 00 00 00 00 00 00 03 00 00 00 0B 00 0A 00 C2 00 00 23 F0 00 00 00 02 00 00 00 A4
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=191 ordinal=191 offset=0x3A46 category=0x0002 mask=0x000001E0 score=2/8
+  00 00 00 D1 00 00 00 D1 00 07 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 08 00 0A 00 C4 00 00 14 B4 00 00 00 02 00 00 00 98
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=192 ordinal=192 offset=0x3A94 category=0x0002 mask=0x000003FF score=2/8
+  00 00 00 D2 00 00 00 D2 00 08 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 02 00 00 00 06 00 0A 00 C5 00 00 0F A0 00 00 00 02 00 01 00 93
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=193 ordinal=193 offset=0x3AE2 category=0x0002 mask=0x000003FF score=4/8
+  00 00 00 D3 00 00 00 D3 00 08 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 06 00 0A 00 C6 00 00 0E D8 00 00 00 02 00 00 00 94
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=194 ordinal=194 offset=0x3B30 category=0x0002 mask=0x000001E0 score=1/8
+  00 00 00 D4 00 00 00 D4 00 05 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 03 00 00 00 00 00 00 00 0B 00 0A 00 C7 00 00 2A F8 00 00 00 03 00 00 00 A9
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=195 ordinal=195 offset=0x3B7E category=0x0002 mask=0x000007FF score=3/8
+  00 00 00 D5 00 00 00 D5 00 07 00 01 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 02 00 09 00 0A 00 C8 00 00 18 38 00 00 00 02 00 01 00 99
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=196 ordinal=196 offset=0x3BCC category=0x0002 mask=0x000007FF score=3/8
+  00 00 00 D6 00 00 00 D6 00 0A 00 00 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 C9 00 00 01 90 00 00 00 01 00 01 00 86
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=197 ordinal=197 offset=0x3C1A category=0x0002 mask=0x000001E0 score=2/8
+  00 00 00 D7 00 00 00 D7 00 0A 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 01 00 02 00 0A 00 CA 00 00 03 20 00 00 00 01 00 00 00 88
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=198 ordinal=198 offset=0x3C68 category=0x0002 mask=0x000001E0 score=3/8
+  00 00 00 D8 00 00 00 D8 00 09 00 01 00 02 00 00 00 00 01 E0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 03 00 0A 00 CB 00 00 03 20 00 00 00 01 00 00 00 8B
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=199 ordinal=199 offset=0x3CB6 category=0x0002 mask=0x000007FF score=3/8
+  00 00 00 D9 00 00 00 D9 00 0A 00 00 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 0A 00 CC 00 00 01 2C 00 00 00 01 00 00 00 89
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=200 ordinal=200 offset=0x3D04 category=0x0002 mask=0x000003FF score=4/8
+  00 00 00 DA 00 00 00 DA 00 09 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 CD 00 00 08 FC 00 00 00 01 00 00 00 90
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=201 ordinal=201 offset=0x3D52 category=0x0002 mask=0x000003FF score=4/8
+  00 00 00 DB 00 00 00 DB 00 09 00 01 00 02 00 00 00 00 03 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 02 00 0A 00 CE 00 00 05 DC 00 00 00 01 00 00 00 8C
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=202 ordinal=202 offset=0x3DA0 category=0x0002 mask=0x00000001 score=3/8
+  00 00 00 DC 00 00 00 DC 00 0A 00 00 00 02 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 CF 00 00 01 F4 00 00 00 01 00 01 00 87
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=203 ordinal=203 offset=0x3DEE category=0x0002 mask=0x0000021C score=2/8
+  00 00 00 DE 00 00 00 DE 01 96 00 01 00 02 00 00 00 00 02 1C 00 0A 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 00 00 00 00 05 00 00 00 00 00 05 00 00 00 1E 00 00 00 1C 00 0A 00 D0 00 00 C3 50 00 00 00 05 00 00 00 D4
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=204 ordinal=204 offset=0x3E3C category=0x0002 mask=0x00000020 score=2/8
+  00 00 00 DF 00 00 00 DF 01 96 00 01 00 02 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 0C 00 00 00 0F 00 0F 00 1A 00 0A 00 D1 00 00 C3 50 00 00 00 05 00 00 00 D3
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=205 ordinal=205 offset=0x3E8A category=0x0002 mask=0x00000020 score=3/8
+  00 00 00 E0 00 00 00 E0 00 01 00 01 00 02 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 03 00 00 00 00 00 04 00 00 00 05 00 0A 00 12 00 0A 00 D2 00 00 59 D8 00 00 00 04 00 00 00 C7
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=206 ordinal=206 offset=0x3ED8 category=0x0002 mask=0x00000020 score=3/8
+  00 00 00 E1 00 00 00 E1 00 03 00 01 00 02 00 00 00 00 00 20 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 02 00 00 00 0A 00 05 00 0F 00 0A 00 D3 00 00 3F 48 00 00 00 03 00 00 00 BC
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=207 ordinal=207 offset=0x3F26 category=0x0002 mask=0x00000002 score=2/8
+  00 00 00 E2 00 00 00 E2 00 00 00 01 00 02 00 00 00 00 00 02 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 0C 00 0C 00 18 00 0A 00 D4 00 00 88 B8 00 00 00 04 00 00 00 D0
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=208 ordinal=208 offset=0x3F74 category=0x0002 mask=0x000007FF score=2/8
+  00 00 00 E3 00 00 00 E3 00 00 00 01 00 02 00 00 00 00 07 FF 00 08 00 08 00 08 00 08 00 08 00 08 00 08 00 08 00 08 00 08 00 08 00 00 00 00 00 00 00 00 00 05 00 05 00 00 00 0A 00 0A 00 17 00 0A 00 D5 00 00 88 B8 00 00 00 04 00 00 00 CF
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=209 ordinal=209 offset=0x3FC2 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 E4 00 00 00 E4 00 01 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 0A 00 D6 00 00 5D C0 00 00 00 04 00 00 00 CB
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=210 ordinal=210 offset=0x4010 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 E5 00 00 00 E5 00 01 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 16 00 0A 00 D7 00 00 4E 20 00 00 00 04 00 00 00 CA
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=211 ordinal=211 offset=0x405E category=0x0002 mask=0x0000063F score=2/8
+  00 00 00 E6 00 00 00 E6 00 02 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 00 00 00 00 00 00 00 00 12 00 0A 00 D8 00 00 4E 20 00 00 00 04 00 00 00 C4
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=212 ordinal=212 offset=0x40AC category=0x0002 mask=0x0000061C score=2/8
+  00 00 00 E7 00 00 00 E7 00 04 00 01 00 02 00 21 00 00 06 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 0F 00 0A 00 D9 00 00 35 E8 00 00 00 03 00 00 00 B2
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=213 ordinal=213 offset=0x40FA category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 EA 00 00 00 EA 00 03 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 00 0A 00 DA 00 00 3D B8 00 00 00 03 00 00 00 B8
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=214 ordinal=214 offset=0x4148 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 EB 00 00 00 EB 00 03 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 00 0A 00 DB 00 00 3D B8 00 00 00 03 00 00 00 B9
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=215 ordinal=215 offset=0x4196 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 EC 00 00 00 C8 00 03 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 00 0A 00 DC 00 00 3D B8 00 00 00 03 00 00 00 BA
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=216 ordinal=216 offset=0x41E4 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 ED 00 00 00 ED 00 03 00 01 00 02 00 00 00 00 06 3F 00 00 00 00 00 00 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 10 00 0A 00 DD 00 00 3D B8 00 00 00 03 00 00 00 BB
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=217 ordinal=217 offset=0x4232 category=0x0002 mask=0x0000063F score=3/8
+  00 00 00 EE 00 00 00 EE 00 06 00 01 00 02 00 22 00 00 06 3F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 0A 00 DE 00 00 23 28 00 00 00 02 00 00 00 9D
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=218 ordinal=218 offset=0x4280 category=0x0003 mask=0x00000003 score=3/8
+  00 00 00 F1 00 00 00 F1 00 00 00 01 00 03 00 00 00 00 00 03 00 00 00 00 00 00 00 0F 00 0F 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 0D 00 0D 00 06 00 0A 00 DF 00 00 4E 20 00 00 00 04 00 00 00 EB
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=219 ordinal=219 offset=0x42CE category=0x0003 mask=0x00000003 score=3/8
+  00 00 00 F2 00 00 00 F2 00 01 00 01 00 03 00 00 00 00 00 03 00 00 00 00 00 00 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 02 00 00 00 08 00 08 00 05 00 0A 00 E0 00 00 3A 98 00 00 00 04 00 00 00 E9
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=220 ordinal=220 offset=0x431C category=0x0003 mask=0x000007FF score=4/8
+  00 00 00 F3 00 00 00 F3 00 06 00 01 00 03 00 00 00 00 07 FF 00 05 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 03 00 04 00 0A 00 E1 00 00 07 D0 00 00 00 02 00 01 00 E3
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=221 ordinal=221 offset=0x436A category=0x0003 mask=0x000007FF score=4/8
+  00 00 00 F4 00 00 00 F4 00 05 00 01 00 03 00 00 00 00 07 FF 00 00 00 05 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 04 00 04 00 04 00 0A 00 E2 00 00 0F A0 00 00 00 03 00 01 00 E5
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=222 ordinal=222 offset=0x43B8 category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 F5 00 00 00 F5 00 02 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 05 00 05 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 04 00 06 00 05 00 0A 00 E3 00 00 27 10 00 00 00 04 00 02 00 E8
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=223 ordinal=223 offset=0x4406 category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 F6 00 00 00 F6 00 00 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 00 00 08 00 08 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 0A 00 0F 00 05 00 0A 00 E4 00 00 4E 20 00 00 00 04 00 00 00 EA
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=224 ordinal=224 offset=0x4454 category=0x0003 mask=0x000007FF score=4/8
+  00 00 00 F7 00 00 00 F7 00 66 00 01 00 03 00 23 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 02 00 05 00 05 00 04 00 0A 00 E5 00 00 0B B8 00 00 00 03 00 00 00 E4
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=225 ordinal=225 offset=0x44A2 category=0x0003 mask=0x000007FF score=2/8
+  00 00 00 F8 00 00 00 F8 00 03 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 00 00 03 00 08 00 03 00 0A 00 E6 00 00 1F 40 00 00 00 03 00 00 00 E7
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=226 ordinal=226 offset=0x44F0 category=0x0003 mask=0x000007FF score=2/8
+  00 00 00 F9 00 00 00 F9 00 07 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 03 00 03 00 03 00 0A 00 E7 00 00 05 DC 00 00 00 02 00 00 00 E2
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=227 ordinal=227 offset=0x453E category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 FA 00 00 00 FA 00 09 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 02 00 02 00 0A 00 E8 00 00 03 20 00 00 00 01 00 01 00 E0
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=228 ordinal=228 offset=0x458C category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 FB 00 00 00 FB 00 0A 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 E9 00 00 01 2C 00 00 00 01 00 01 00 DF
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=229 ordinal=229 offset=0x45DA category=0x0003 mask=0x000007FF score=4/8
+  00 00 00 FD 00 00 00 FD 00 08 00 01 00 03 00 00 00 00 07 FF 00 00 00 00 00 00 00 05 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 01 00 01 00 02 00 0A 00 EA 00 00 03 E8 00 00 00 02 00 01 00 E1
+BASE | D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat | index?=230 ordinal=230 offset=0x4628 category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 FF 00 00 00 FF 00 04 00 01 00 03 00 11 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 03 00 0A 00 EB 00 00 17 70 00 00 00 03 00 00 00 E6
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat | index?=236 ordinal=0 offset=0x14 category=0x0005 mask=0x000007FF score=2/8
+  00 00 00 00 00 00 00 00 00 6D 00 01 00 05 00 14 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 19 00 19 FF 9C 00 19 00 00 FF F6 00 06 00 06 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 F0 00 00 00 00 00 00 00 03 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat | index?=237 ordinal=1 offset=0x62 category=0x0004 mask=0x000007FF score=6/8
+  00 00 00 01 00 00 00 01 01 99 00 01 00 04 00 01 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3C 00 01 00 01 00 00 00 00 00 00 00 05 00 05 00 05 00 0A 00 01 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat | index?=238 ordinal=2 offset=0xB0 category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 02 00 00 00 02 01 35 00 01 00 03 00 0B 00 00 07 FF 00 0A 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0F 00 00 00 05 00 0A 00 F1 00 00 00 00 00 00 00 04 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat | index?=239 ordinal=3 offset=0xFE category=0x0003 mask=0x000007FF score=3/8
+  00 00 00 03 00 00 00 03 00 D1 00 01 00 03 00 1F 00 00 07 FF 00 0A 00 0A 00 0A 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 00 00 32 00 00 00 00 00 00 00 00 00 05 00 00 00 0F 00 05 00 0A 00 F2 00 00 00 00 00 00 00 03 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat | index?=231 ordinal=0 offset=0x14 category=0x0003 mask=0x0000021C score=2/8
+  00 00 00 00 00 00 00 00 01 98 00 01 00 03 00 00 00 00 02 1C 00 00 00 00 00 00 00 0F 00 0F 00 0F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 03 00 00 00 32 00 00 00 08 00 0A 00 EC 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat | index?=232 ordinal=1 offset=0x62 category=0x0001 mask=0x000007FF score=4/8
+  00 00 00 01 00 00 00 01 00 D0 00 01 00 01 00 1C 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 ED 00 00 00 00 00 00 00 04 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat | index?=233 ordinal=2 offset=0xB0 category=0x0004 mask=0x000007FF score=4/8
+  00 00 00 02 00 00 00 02 01 34 00 01 00 04 00 02 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 08 00 00 00 00 00 00 00 04 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat | index?=234 ordinal=3 offset=0xFE category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 03 00 00 00 03 00 6C 00 01 00 05 00 19 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 EE 00 00 00 00 00 00 00 03 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat | index?=235 ordinal=4 offset=0x14C category=0x0005 mask=0x000007FF score=3/8
+  00 00 00 04 00 00 00 04 00 6C 00 01 00 05 00 18 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 0A 00 EF 00 00 00 00 00 00 00 03 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat | index?=240 ordinal=0 offset=0x14 category=0x0002 mask=0x0000021C score=1/8
+  00 00 00 00 00 00 00 00 01 9A 00 01 00 02 00 21 00 00 02 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 08 00 04 00 00 00 00 00 05 00 1E 00 1E 00 1D 00 0A 00 F3 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat | index?=241 ordinal=1 offset=0x62 category=0x0001 mask=0x0000021C score=1/8
+  00 00 00 01 00 00 00 01 01 9A 00 01 00 01 00 21 00 00 02 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 06 00 03 00 00 00 00 00 05 00 0A 00 0A 00 0A 00 0A 00 F4 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat | index?=242 ordinal=2 offset=0xB0 category=0x0004 mask=0x0000021C score=1/8
+  00 00 00 02 00 00 00 02 01 9A 00 01 00 04 00 01 00 00 02 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 28 00 04 00 02 00 00 00 00 00 03 00 08 00 08 00 08 00 0A 00 F5 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat | index?=243 ordinal=3 offset=0xFE category=0x0003 mask=0x0000021C score=1/8
+  00 00 00 03 00 00 00 03 01 36 00 01 00 03 00 21 00 00 02 1C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 03 00 02 00 00 00 00 00 02 00 0C 00 0C 00 06 00 0A 00 F6 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat | index?=244 ordinal=4 offset=0x14C category=0x0004 mask=0x000007FF score=4/8
+  00 00 00 04 00 00 00 04 01 9A 00 01 00 04 00 24 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 0A 00 03 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat | index?=245 ordinal=0 offset=0x14 category=0x0002 mask=0x0000061C score=2/8
+  00 00 00 00 00 00 00 00 01 9B 00 01 00 02 00 06 00 00 06 1C 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0F 00 0F 00 0F 00 00 00 03 00 08 00 08 00 00 00 00 00 00 00 00 00 1E 00 19 00 0A 00 F7 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat | index?=246 ordinal=1 offset=0x62 category=0x0001 mask=0x0000061C score=2/8
+  00 00 00 01 00 00 00 01 01 9B 00 01 00 01 00 06 00 00 06 1C 00 00 00 0A 00 00 00 00 00 00 00 00 00 00 00 0A 00 0F 00 0F 00 0F 00 00 00 02 00 06 00 06 00 00 00 00 00 00 00 00 00 1E 00 0A 00 0A 00 F8 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat | index?=247 ordinal=2 offset=0xB0 category=0x0004 mask=0x0000061C score=2/8
+  00 00 00 02 00 00 00 02 01 9B 00 01 00 04 00 01 00 00 06 1C 00 00 00 00 00 0A 00 00 00 00 00 00 00 00 00 0A 00 0F 00 0F 00 0F 00 00 00 32 00 04 00 04 00 00 00 00 00 00 00 00 00 0A 00 08 00 0A 00 F9 00 00 00 00 00 00 00 05 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat | index?=248 ordinal=3 offset=0xFE category=0x0003 mask=0x000007FF score=2/8
+  00 00 00 03 00 00 00 03 01 37 00 01 00 03 00 0E 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 00 00 01 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 01 00 0A 00 FA 00 00 00 00 00 00 00 04 00 00 00 00
+OFFICIAL SOURCE DLC | D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat | index?=249 ordinal=4 offset=0x14C category=0x0003 mask=0x000007FF score=2/8
+  00 00 00 04 00 00 00 04 00 D3 00 01 00 03 00 06 00 00 07 FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0A 00 0A 00 00 00 03 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 01 00 0A 00 FB 00 00 00 00 00 00 00 05 00 00 00 00

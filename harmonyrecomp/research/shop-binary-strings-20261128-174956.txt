@@ -1,0 +1,12 @@
+﻿Read-only binary string search
+Offsets are file offsets, not runtime addresses.
+
+=== assets\default.xex ===
+File size: 3448832 bytes
+
+=== assets\default.xexp ===
+File size: 720896 bytes
+
+=== harmonyrecomp.exe ===
+File size: 48153600 bytes
+

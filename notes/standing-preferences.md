@@ -1,0 +1,12 @@
+# Standing preferences
+
+- The user is ALWAYS in the `Research` folder in PowerShell, without exception. Give commands that work from that directory; do not assume the session is in the game root or require changing directories unnecessarily.
+- The user clarified: "Research Folder is only for outputs of ps1 scripts and build results bundled with their reports in the same output folder, anything that is a single file like a normal report gets uniquely named in the root research folder, anything game related sits in the top level harmonyrecomp folder". The user also keeps her PowerShell scripts locally in the existing `Research` folder.
+- Put a single-file output, such as a normal report, directly in the existing `Research` root, with a unique filename. For builds and other multi-file outputs, use a dedicated output folder directly under `Research` and put the corresponding report in that same folder.
+- Game-related inputs are in the top-level `harmonyrecomp` installation, not in `Research`. Resolve the game root as the parent of the existing `Research` folder and preserve the installation's actual subfolder layout. Never create or target a nested `Research\Research` folder, or default to the desktop or arbitrary `C:\` paths.
+- The user automatically downloads project files into the Research folder with their original names: "no need to tell me what to save the file as and where"; omit redundant download, naming, and save-location instructions.
+- The user confirmed this project has a 200-file limit; plan consolidation and new project files around that limit.
+- For Harmony research, use the newly created subject files and their style; create a new research paper when necessary for research not covered by the other subject papers.
+- Always refer to `harmonyrecomp/HODMOD_REFERENCE_FOR_AI.md` when creating files for `.hodmod` packages. Verify loader policy and format against the installed version where possible.
+- She saves and keeps every PowerShell `.ps1` script locally and runs them locally. Separate project copies are not necessary if their contents and original filenames remain accessible in consolidated documents, so the assistant can identify which script she should run.
+- Do not routinely remind her to use offline conditions for Harmony recompilation tests. She says its multiplayer uses peer-to-peer matching and sessions are private unless explicitly opened; she is not concerned about anti-cheat or crashing servers. Continue to flag specific relevant test risks and independently backed-up disposable saves when applicable.

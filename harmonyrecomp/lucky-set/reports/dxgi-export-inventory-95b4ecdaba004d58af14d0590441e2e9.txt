@@ -1,0 +1,81 @@
+READ-ONLY PE EXPORT INVENTORY; neither DLL is loaded or executed.
+This compares export metadata, not signatures, actual calls or runtime forwarding.
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+64-bit Windows: True; 64-bit PowerShell: True
+
+=== Game-root proxy ===
+Path read: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll
+Bytes: 883712
+SHA-256 of bytes parsed: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Machine: 0x8664 (x64); PE32+
+Ordinal base: 1; function slots: 20; names: 20
+  ordinal 1: ApplyCompatResolutionQuirking; RVA 0x00001010; code/data RVA (dispatch not determined)
+  ordinal 2: CompatString; RVA 0x00001030; code/data RVA (dispatch not determined)
+  ordinal 3: CompatValue; RVA 0x00001050; code/data RVA (dispatch not determined)
+  ordinal 4: DXGIDumpJournal; RVA 0x00001190; code/data RVA (dispatch not determined)
+  ordinal 5: PIXBeginCapture; RVA 0x000011F0; code/data RVA (dispatch not determined)
+  ordinal 6: PIXEndCapture; RVA 0x00001210; code/data RVA (dispatch not determined)
+  ordinal 7: PIXGetCaptureState; RVA 0x00001230; code/data RVA (dispatch not determined)
+  ordinal 8: SetAppCompatStringPointer; RVA 0x00001250; code/data RVA (dispatch not determined)
+  ordinal 9: UpdateHMDEmulationStatus; RVA 0x00001270; code/data RVA (dispatch not determined)
+  ordinal 10: CreateDXGIFactory; RVA 0x00001070; code/data RVA (dispatch not determined)
+  ordinal 11: CreateDXGIFactory1; RVA 0x00001090; code/data RVA (dispatch not determined)
+  ordinal 12: CreateDXGIFactory2; RVA 0x000010B0; code/data RVA (dispatch not determined)
+  ordinal 13: DXGID3D10CreateDevice; RVA 0x000010D0; code/data RVA (dispatch not determined)
+  ordinal 14: DXGID3D10CreateLayeredDevice; RVA 0x000010F0; code/data RVA (dispatch not determined)
+  ordinal 15: DXGID3D10GetLayeredDeviceSize; RVA 0x00001110; code/data RVA (dispatch not determined)
+  ordinal 16: DXGID3D10RegisterLayers; RVA 0x00001130; code/data RVA (dispatch not determined)
+  ordinal 17: DXGIDeclareAdapterRemovalSupport; RVA 0x00001150; code/data RVA (dispatch not determined)
+  ordinal 18: DXGIDisableVBlankVirtualization; RVA 0x00001170; code/data RVA (dispatch not determined)
+  ordinal 19: DXGIGetDebugInterface1; RVA 0x000011B0; code/data RVA (dispatch not determined)
+  ordinal 20: DXGIReportAdapterConfiguration; RVA 0x000011D0; code/data RVA (dispatch not determined)
+
+=== 64-bit Windows DXGI ===
+Path read: C:\Windows\System32\dxgi.dll
+Bytes: 1013784
+SHA-256 of bytes parsed: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+Machine: 0x8664 (x64); PE32+
+Ordinal base: 1; function slots: 19; names: 19
+  ordinal 1: ApplyCompatResolutionQuirking; RVA 0x0001D9C0; code/data RVA (dispatch not determined)
+  ordinal 2: CompatString; RVA 0x0000B9C0; code/data RVA (dispatch not determined)
+  ordinal 3: CompatValue; RVA 0x0000B5E0; code/data RVA (dispatch not determined)
+  ordinal 4: DXGIDumpJournal; RVA 0x00059F50; code/data RVA (dispatch not determined)
+  ordinal 5: PIXBeginCapture; RVA 0x000207B0; code/data RVA (dispatch not determined)
+  ordinal 6: PIXEndCapture; RVA 0x000207B0; code/data RVA (dispatch not determined)
+  ordinal 7: PIXGetCaptureState; RVA 0x000207B0; code/data RVA (dispatch not determined)
+  ordinal 8: SetAppCompatStringPointer; RVA 0x0005B840; code/data RVA (dispatch not determined)
+  ordinal 9: UpdateHMDEmulationStatus; RVA 0x0005C740; code/data RVA (dispatch not determined)
+  ordinal 10: CreateDXGIFactory; RVA 0x0001DF20; code/data RVA (dispatch not determined)
+  ordinal 11: CreateDXGIFactory1; RVA 0x0001E0C0; code/data RVA (dispatch not determined)
+  ordinal 12: CreateDXGIFactory2; RVA 0x0001DFC0; code/data RVA (dispatch not determined)
+  ordinal 13: DXGID3D10CreateDevice; RVA 0x00020600; code/data RVA (dispatch not determined)
+  ordinal 14: DXGID3D10CreateLayeredDevice; RVA 0x00020600; code/data RVA (dispatch not determined)
+  ordinal 15: DXGID3D10GetLayeredDeviceSize; RVA 0x000207B0; code/data RVA (dispatch not determined)
+  ordinal 16: DXGID3D10RegisterLayers; RVA 0x00020600; code/data RVA (dispatch not determined)
+  ordinal 17: DXGIDeclareAdapterRemovalSupport; RVA 0x000082A0; code/data RVA (dispatch not determined)
+  ordinal 18: DXGIGetDebugInterface1; RVA 0x0005D640; code/data RVA (dispatch not determined)
+  ordinal 19: DXGIReportAdapterConfiguration; RVA 0x00002830; code/data RVA (dispatch not determined)
+
+=== Exact name comparison (ordinal values are reported, not assumed equivalent) ===
+  ApplyCompatResolutionQuirking: proxy=1; system=1; same ordinal
+  CompatString: proxy=2; system=2; same ordinal
+  CompatValue: proxy=3; system=3; same ordinal
+  CreateDXGIFactory: proxy=10; system=10; same ordinal
+  CreateDXGIFactory1: proxy=11; system=11; same ordinal
+  CreateDXGIFactory2: proxy=12; system=12; same ordinal
+  DXGID3D10CreateDevice: proxy=13; system=13; same ordinal
+  DXGID3D10CreateLayeredDevice: proxy=14; system=14; same ordinal
+  DXGID3D10GetLayeredDeviceSize: proxy=15; system=15; same ordinal
+  DXGID3D10RegisterLayers: proxy=16; system=16; same ordinal
+  DXGIDeclareAdapterRemovalSupport: proxy=17; system=17; same ordinal
+  DXGIDisableVBlankVirtualization: proxy only
+  DXGIDumpJournal: proxy=4; system=4; same ordinal
+  DXGIGetDebugInterface1: proxy=19; system=18; DIFFERENT ordinals
+  DXGIReportAdapterConfiguration: proxy=20; system=19; DIFFERENT ordinals
+  PIXBeginCapture: proxy=5; system=5; same ordinal
+  PIXEndCapture: proxy=6; system=6; same ordinal
+  PIXGetCaptureState: proxy=7; system=7; same ordinal
+  SetAppCompatStringPointer: proxy=8; system=8; same ordinal
+  UpdateHMDEmulationStatus: proxy=9; system=9; same ordinal
+
+INVENTORY COMPLETE. No runtime forwarding or compatibility conclusion follows from matching exports.

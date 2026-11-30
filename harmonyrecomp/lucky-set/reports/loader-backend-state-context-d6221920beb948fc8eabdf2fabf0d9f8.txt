@@ -1,0 +1,1027 @@
+READ-ONLY BACKEND CONTEXT: opens hodtools.exe as data; writes only this new Research report.
+No game, loader, DLL, package, loader-state or save contents are intentionally opened or executed.
+ASCII sequences are raw disk strings, not reconstructed source, bytecode interpretation or proof of control flow.
+Nearby strings may belong to unrelated structures; missing strings do not prove absence. Offsets are file offsets, not addresses.
+The report may contain paths or other strings embedded in the backend; review it before sharing.
+Hash checks are snapshots and do not authenticate the file or establish runtime behavior.
+UTC: 2026-11-30T16:45:36.5097262Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Backend path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Script SHA-256: C238C677A417841627ABA60C05794A4A9EC9D616BE400BAFCED13EF2C1BFBCE4
+No selected process names observed; this is not a comprehensive process check.
+Opened backend bytes: 70901760
+Backend SHA-256 before: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+--- State-file reference; hit=0x3E8CDAB; window=[0x3E8BDAB,0x3E8DDAB); bytes=8192 ---
+Printable ASCII runs of at least four bytes, in file order; maximum 250 runs and 300 characters per run.
+  0x3E8BDAB: es of one kind per level
+  0x3E8BDC4: aindex
+  0x3E8BDCD: aisalpha
+  0x3E8BDD6: u%s has too few letters for another custom copy
+  0x3E8BE06: aswapcase
+  0x3E8BE10: uThe game name of the j-th custom enemy made from `base` in package `pkg`: the base's name with the case of
+  0x3E8BE7C:     its letters after "DLL_" flipped by the bits of a number unique to (package, j). The runtime lower-cases the DLL's
+  0x3E8BEF3:     path, so it runs the base's code; the game hashes the name as it is, so it is a type of its own.
+  0x3E8BF5B: abasegame_name
+  0x3E8BF6E: abase
+  0x3E8BF74: apkg
+  0x3E8BF7C: aBASE_GAME
+  0x3E8BF87: u%s cannot be used as a base
+  0x3E8BFA4: uat most %d custom enemies per level
+  0x3E8BFC9: u%s.%02d%d
+  0x3E8BFD4: uThe game name of a custom enemy made from the base-game class `base`, k-th in package `pkg`'s records:
+  0x3E8C03C:     "<class>.<package, 2 digits><k>" (zombi.190). The package in the name keeps it unique across installed levels;
+  0x3E8C0AF:     the HoD proxy reads the class back from the text before the dot and checks the rest against the record's index.
+  0x3E8C126: abasegame_parts
+  0x3E8C13A: aname
+  0x3E8C143: aBASE_GAME_NAME_RE
+  0x3E8C156: amatch
+  0x3E8C15D: agroup
+  0x3E8C170: u(class, package, k) of a base-game custom enemy's game name, or None when it does not have that shape.
+  0x3E8C1DB: abasegame_record
+  0x3E8C1F0: abase
+  0x3E8C1F6: agame_data
+  0x3E8C201: alibrary
+  0x3E8C20A: apath
+  0x3E8C210: arecs
+  0x3E8C219: uEnemyParam.dat
+  0x3E8C229: u%s needs the game's own data/enemy/EnemyParam.dat, which was not found
+  0x3E8C271: aread_records
+  0x3E8C27F: arecord_name
+  0x3E8C28C: u%s is not where expected in the game's EnemyParam.dat
+  0x3E8C2C3: u(record of the base-game class `base`, its index in the game's EnemyParam.dat = its bestiary picture number).
+  0x3E8C332:     game_data: the game's own data folder (default: the one the tools found; the Mod Loader passes its own).
+  0x3E8C3A2: abasegame_portrait
+  0x3E8C3B9: aindex
+  0x3E8C3C0: agame_data
+  0x3E8C3CB: alibrary
+  0x3E8C3D5: adictionary
+  0x3E8C3E1: uenemy_%03d.dds
+  0x3E8C3F1: uThe game's own bestiary picture of base record `index` (in the game data, not in a package; game_data: the
+  0x3E8C45D:     game's own data folder, default the one the tools found).
+  0x3E8C49E: aread_records
+  0x3E8C4B0: apath
+  0x3E8C4B6: wbwn
+  0x3E8C4BF: ncENEM
+  0x3E8C4C6: u%s is not an enemy table
+  0x3E8C4E0: aunpack_from
+  0x3E8C4F5: aRECORD
+  0x3E8C500: awrite_records
+  0x3E8C513: apath
+  0x3E8C519: arecords
+  0x3E8C525: amakedirs
+  0x3E8C534: aexist_ok
+  0x3E8C53E: apack
+  0x3E8C544: u>4sII
+  0x3E8C556: wruwrite_records.<locals>
+  0x3E8C570: uwrite_records.<locals>.<genexpr>
+  0x3E8C595: arecord_name
+  0x3E8C5A9: :lPl`nT
+  0x3E8C5B3: adecode
+  0x3E8C5BD: aascii
+  0x3E8C5C4: areplace
+  0x3E8C5D0: arecord_values
+  0x3E8C5E3: wrwv
+  0x3E8C5E8: aFIELDS
+  0x3E8C5F0: u>%dh
+  0x3E8C5F6: aRESIST
+  0x3E8C5FE: aresist
+  0x3E8C60A: lLabestiary
+  0x3E8C616: uThe editor's view of a record.
+  0x3E8C639: apackage_folders
+  0x3E8C64E: acontent_dir
+  0x3E8C65B: aout
+  0x3E8C660: anames
+  0x3E8C667: aname
+  0x3E8C66D: ainfo
+  0x3E8C673: wfwm
+  0x3E8C67C: u000info
+  0x3E8C685: aendswith
+  0x3E8C693: u.old
+  0x3E8C699: u.tmp
+  0x3E8C6A3: upackage(\d\d)\.dat$
+  0x3E8C6B8: wIasetdefault
+  0x3E8C6C6: u{package number: folder} of every content package in content_dir (the 000info/packageNN.dat it carries).
+  0x3E8C733: abase_record
+  0x3E8C744: abase
+  0x3E8C74A: afolders
+  0x3E8C753: wrafolder
+  0x3E8C760: abase_record_at
+  0x3E8C770: u(record of the base enemy, its DLC folder); raises when the DLC is not installed.
+  0x3E8C7C6: abase_record_at
+  0x3E8C7DA: abase
+  0x3E8C7E0: afolders
+  0x3E8C7E9: apkg
+  0x3E8C7EE: afolder
+  0x3E8C7F6: apath
+  0x3E8C7FC: aOFFICIAL_NAMES
+  0x3E8C80C: wkwr
+  0x3E8C811: aBASES
+  0x3E8C818: u%s cannot be used as a base (only the DLC's own enemy types can)
+  0x3E8C85A: uEnemyParam%02d.dat
+  0x3E8C86E: agamepaths
+  0x3E8C87B: aOFFICIAL_NAMES
+  0x3E8C88B: aOFFICIAL_NAMES
+  0x3E8C89B: u%s needs the %s DLC, which is not installed
+  0x3E8C8C8: upackage %d
+  0x3E8C8D4: aglobal_index
+  0x3E8C8E2: u%s is not in %s
+  0x3E8C8F3: u(record, DLC folder, its global index = the number of its bestiary picture, enemy_<index>.dds).
+  0x3E8C957: abases
+  0x3E8C962: acontent_dir
+  0x3E8C96F: abasegame
+  0x3E8C979: aOFFICIAL_NAMES
+  0x3E8C989: afolders
+  0x3E8C992: aout
+  0x3E8C99B: aname
+  0x3E8C9A1: wewrwiapkg
+  0x3E8C9AC: aart
+  0x3E8C9B1: adlc
+  0x3E8C9BB: apackage_folders
+  0x3E8C9D0: papackage
+  0x3E8C9DA: adlc
+  0x3E8C9DF: uBase game
+  0x3E8C9EA: aart
+  0x3E8C9EF: aboss
+  0x3E8C9F5: ainstalled
+  0x3E8CA00: abasegame
+  0x3E8CA0A: aproxy
+  0x3E8CA11: abasegame_record
+  0x3E8CA22: arecord_values
+  0x3E8CA31: apicture
+  0x3E8CA3A: abasegame_portrait
+  0x3E8CA4D: aappend
+  0x3E8CA55: aBOSSES
+  0x3E8CA5D: uEvery base for the editor: name, DLC, installed or not, the base's own values, its sprite folder. With
+  0x3E8CAC5:     basegame=True also the base-game classes (BASE_GAME: "basegame" and "proxy" set, package 0, dlc "Base game").
+  0x3E8CB3A: amod_base_parts
+  0x3E8CB4E: abase
+  0x3E8CB57: aMOD_BASE_RE
+  0x3E8CB64: u(mod id, module name) of a mod enemy's base "mod:<mod id>/<module name>", or None.
+  0x3E8CBBB: ais_mod_base
+  0x3E8CBCC: abase
+  0x3E8CBD3: amod_base_parts
+  0x3E8CBE6: amod_store
+  0x3E8CBF5: astore
+  0x3E8CBFC: alibrary
+  0x3E8CC06: aMOD_ENEMY_STORE
+  0x3E8CC17: aROOT
+  0x3E8CC1D: awork
+  0x3E8CC23: amod_enemies
+  0x3E8CC33: abuiltin_mod_ids
+  0x3E8CC48: abuiltin_dir
+  0x3E8CC55: alibrary
+  0x3E8CC61: aBUILTIN_MODS_DIR
+  0x3E8CC73: atools
+  0x3E8CC7A: amodloader
+  0x3E8CC85: amods
+  0x3E8CC8B: uIds of the game mods that come with the tools (their .hodmod files' names).
+  0x3E8CCE3: wfwdubuiltin_mod_ids.<locals>
+  0x3E8CD03: u.hodmod
+  0x3E8CD0C: afullmatch
+  0x3E8CD17: u[a-z0-9][a-z0-9-]{0,39}
+  0x3E8CD34: nubuiltin_mod_ids.<locals>.<genexpr>
+  0x3E8CD5C: amod_turned_on
+  0x3E8CD6F: amod_id
+  0x3E8CD77: alibrary
+  0x3E8CD80: apath
+  0x3E8CD86: wfwswv
+  0x3E8CD8D: aMOD_STATE_FILE
+  0x3E8CD9D: aloader_data
+  0x3E8CDAA: uhodmods.json
+  0x3E8CDB8: uutf-8
+  0x3E8CDBF: asafejson
+  0x3E8CDC9: aload
+  0x3E8CDD1: EOSError
+  0x3E8CDDA: EValueError
+  0x3E8CDE6: ERecursionError
+  0x3E8CDF8: aenabled
+  0x3E8CE01: uWhether the game mod is on in the Mod Loader's Game mods: True, False (off, or never turned on), or None when the
+  0x3E8CE74:     Mod Loader's state can't be read (no claim is made then).
+  0x3E8CEB5: amod_kit_dir
+  0x3E8CEC6: amod_id
+  0x3E8CECE: aname
+  0x3E8CED4: astore
+  0x3E8CEDC: amod_store
+  0x3E8CEEA: amod_ids
+  0x3E8CEF7: aenemies
+  0x3E8CF00: aout
+  0x3E8CF05: wewp
+  0x3E8CF0C: abase
+  0x3E8CF12: uThe game mods a list of custom enemies (a project's or a recipe's) needs, sorted (for needs_hodmods).
+  0x3E8CF7C: a_kit_stats
+  0x3E8CF8C: alabel
+  0x3E8CF93: wsaout
+  0x3E8CF9A: wkwvalo
+  0x3E8CFA7: aLIMITS
+  0x3E8CFB1: aresist
+  0x3E8CFB9: u%s: its stats are {%s, resist}
+  0x3E8CFD9: u%s: resist is %d whole numbers from -100 to 100
+  0x3E8D00A: u%s: %s must be %d-%d
+  0x3E8D022: acommon
+  0x3E8D02A: arare
+  0x3E8D030: asoul
+  0x3E8D036: a_item_ok
+  0x3E8D040: u%s: %s is not an item the game has (0x%x)
+  0x3E8D06B: uA kit's stats checked as a level's are (LIMITS, resist) -> {key: value}.
+  0x3E8D0C0: wxu_kit_stats.<locals>
+  0x3E8D0D7: qdldu_kit_stats.<locals>.<genexpr>
+  0x3E8D0FD: a_kit_profiles
+  0x3E8D110: wdaname
+  0x3E8D118: aimage_base
+  0x3E8D124: aLAYOUT
+  0x3E8D12C: aout
+  0x3E8D131: aprof
+  0x3E8D13F: alib
+  0x3E8D144: wfainfo
+  0x3E8D151: aenemyclone
+  0x3E8D15F: aLAYOUT
+  0x3E8D167: aLAYOUT
+  0x3E8D16F: aKIT_PROFILES
+  0x3E8D17D: ahodmods
+  0x3E8D186: u%s.%s.json
+  0x3E8D192: uharmonyrecomp_%s.dll
+  0x3E8D1AA: aname
+  0x3E8D1B2: alayout
+  0x3E8D1BC: aimage_base
+  0x3E8D1CD: EOSError
+  0x3E8D1D6: EValueError
+  0x3E8D1E2: ETypeError
+  0x3E8D1ED: ERecursionError
+  0x3E8D1FD: u{profile: folder} of a kit's host libraries built for its module (its description fits: name, address, layout).
+  0x3E8D271: aread_mod_enemy
+  0x3E8D283: T$abase
+  0x3E8D28B: astore
+  0x3E8D292: abuiltin_dir
+  0x3E8D29F: aneed_module
+  0x3E8D2AC: aneed_on
+  0x3E8D2B5: aSLOT_FIRST
+  0x3E8D2C1: aSLOT_LAST
+  0x3E8D2CC: aSLOT_SIZE
+  0x3E8D2D7: axex_base
+  0x3E8D2E1: alayout_ok
+  0x3E8D2EC: aparts
+  0x3E8D2F3: amod
+  0x3E8D2F8: aname
+  0x3E8D2FE: wdajp
+Runs shown: 250; runs in this window: 364
+--- State and package candidate; hit=0x3FCCF6E; window=[0x3FCBF6E,0x3FCDF6E); bytes=8192 ---
+Printable ASCII runs of at least four bytes, in file order; maximum 250 runs and 300 characters per run.
+  0x3FCBF6E: cation
+  0x3FCBF79: asys
+  0x3FCBF7E: aHERE
+  0x3FCBF84: aTOOLS
+  0x3FCBF8B: ainsert
+  0x3FCBF93: ahodlib
+  0x3FCBF9D: aenemyproxy
+  0x3FCBFA9: ahodmod
+  0x3FCBFB1: amodloader
+  0x3FCBFBE: ahodmods
+  0x3FCBFCC: aglyph_index
+  0x3FCBFD9: aticks
+  0x3FCBFE0: atick_seconds
+  0x3FCBFFD: aglyph_index
+  0x3FCC00A: aseconds
+  0x3FCC013: astr_level1
+  0x3FCC01F: astr_max
+  0x3FCC028: amissing_hp_bonus
+  0x3FCC03A: acustos_pair_multiplier
+  0x3FCC052: acustos_item_a
+  0x3FCC061: acustos_item_b
+  0x3FCC070: amastery_every_seconds
+  0x3FCC0AF: ?amain
+  0x3FCC0B6: uhodlib\test_hubfeatures.py
+  0x3FCC0D2: .hodlib.test_leak_message
+  0x3FCC0F5: acheck
+  0x3FCC103: awhat
+  0x3FCC10A: u%s  %s
+  0x3FCC112: uok  
+  0x3FCC118: aFAIL
+  0x3FCC11E: aFAILS
+  0x3FCC125: aappend
+  0x3FCC130: amain
+  0x3FCC139: ahome
+  0x3FCC13F: anames
+  0x3FCC146: aleak
+  0x3FCC14C: ablob
+  0x3FCC152: aleft
+  0x3FCC158: afound
+  0x3FCC15F: amsg
+  0x3FCC164: awide
+  0x3FCC16A: aother
+  0x3FCC175: aown
+  0x3FCC17A: amany
+  0x3FCC180: along_one
+  0x3FCC18B: aexpanduser
+  0x3FCC199: w~arstrip
+  0x3FCC1AD: auser_names
+  0x3FCC1B9: a_distinctive
+  0x3FCC1C7: u\AppData\Local\kit\include\rex\assert.h
+  0x3FCC1F6: junk
+  0x3FCC1FB: aencode
+  0x3FCC205: uutf-8
+  0x3FCC20F: more
+  0x3FCC214: aprivate_hits
+  0x3FCC222: aprivate_found
+  0x3FCC231: acheck
+  0x3FCC238: u%USERPROFILE%\AppData\Local\kit\include\rex\assert.h
+  0x3FCC26E: ua path in the user folder: shown whole, the folder as %%USERPROFILE%% (%s)
+  0x3FCC2BA: aleak_message
+  0x3FCC2C8: ufound in: %USERPROFILE%\AppData\Local\kit\include\rex\assert.h
+  0x3FCC308: uthe message names the path and not the user name (%s)
+  0x3FCC343: u/x/y.cpp
+  0x3FCC34F: uutf-16-le
+  0x3FCC35A: u%USERPROFILE%/x/y.cpp
+  0x3FCC371: ua UTF-16 path with / (%s)
+  0x3FCC38F: D:\Builds\b
+  0x3FCC39B: \src\a.h
+  0x3FCC3A4: uD:\Builds\<user name>\src\a.h
+  0x3FCC3C3: uthe user name as a folder elsewhere: <user name> (%s)
+  0x3FCC3FA: uskip  the user name case (this PC's user name is too short to look for)
+  0x3FCC448: work\enemy_modules\wrexxial\DLL_PWorm\hodmod_init.h
+  0x3FCC47C: .\tools\x.h
+  0x3FCC490: clean
+  0x3FCC496: uthe tools' own paths and a clean file: nothing
+  0x3FCC4CF: uat most 3 paths
+  0x3FCC4E0: addddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd [run truncated]
+  0x3FCC672: u\f.h
+  0x3FCC678: ua very long path is cut
+  0x3FCC696: uall passed
+  0x3FCC6A2: u%d FAILED
+  0x3FCC6B7: wnamsg
+  0x3FCC6BE: umain.<locals>
+  0x3FCC6CD: umain.<locals>.<genexpr>
+  0x3FCC6F0: wkahome
+  0x3FCC6F8: umain.<locals>
+  0x3FCC707: u\p%d\f.h
+  0x3FCC71B: wfumain.<locals>
+  0x3FCC72C: aFOUND_MAX
+  0x3FCC739: uThe build error for a module that still holds this PC's paths says where (hodlib/enemymodule.py private_found,
+  0x3FCC7A9: leak_message; the player-module and enemy-module builds raise it).
+  0x3FCC7ED:   .venv/Scripts/python.exe -I tools/hodlib/test_leak_message.py
+  0x3FCC82D: Fake module bytes with a path in the user folder (as ASCII and as UTF-16LE) and the user name as a folder elsewhere:
+  0x3FCC8A2: the message shows each whole path with the user folder as %USERPROFILE% and the user name as <user name>, never the
+  0x3FCC916: name itself; the tools' own paths and a clean file give nothing.
+  0x3FCC95A: aorigin
+  0x3FCC962: ahas_location
+  0x3FCC974: asys
+  0x3FCC979: aHERE
+  0x3FCC97F: ainsert
+  0x3FCC987: ahodlib
+  0x3FCC991: aenemymodule
+  0x3FCC99E: aenemymodule
+  0x3FCC9AB: amain
+  0x3FCC9B1: uhodlib\test_leak_message.py
+  0x3FCC9CE: .hodlib.test_mod_enemies
+  0x3FCC9F0: acheck
+  0x3FCC9FA: acond
+  0x3FCCA00: awhat
+  0x3FCCA07: uok   
+  0x3FCCA0E: uFAIL 
+  0x3FCCA15: aFAILS
+  0x3FCCA1C: aappend
+  0x3FCCA27: araises
+  0x3FCCA36: aexc
+  0x3FCCA3B: awhat
+  0x3FCCA41: acontains
+  0x3FCCA4E: acheck
+  0x3FCCA55: u%s (%s)
+  0x3FCCA5E: u%s: raised %s: %s
+  0x3FCCA71: u: did not raise
+  0x3FCCA85: afake_xex
+  0x3FCCA92: abase
+  0x3FCCAA2: aenemyclone
+  0x3FCCAAE: aAI_OFFSET
+  0x3FCCAB9: aAI_SIZE
+  0x3FCCAC2: cXEX2
+  0x3FCCACD: nastruct
+  0x3FCCAD6: apack_into
+  0x3FCCAE1: u>IIII
+  0x3FCCAEA: l@u>II
+  0x3FCCAF7: uA clone-layout XEX at `base` as far as layout_ok / image_base read it.
+  0x3FCCB42: arecord
+  0x3FCCB4D: aname
+  0x3FCCB5E: aRECORD
+  0x3FCCB6C: aencode
+  0x3FCCB74: aljust
+  0x3FCCB81: :lPl`nC
+  0x3FCCB8A: awrite
+  0x3FCCB94: apath
+  0x3FCCB9A: adata
+  0x3FCCBA3: amakedirs
+  0x3FCCBB2: aexist_ok
+  0x3FCCBC0: awrite
+  0x3FCCBC9: nnnC
+  0x3FCCBCF: amake_kit
+  0x3FCCBDC: astore
+  0x3FCCBE3: aname
+  0x3FCCBE9: aimage_base
+  0x3FCCBF5: atitle
+  0x3FCCBFC: atemplate
+  0x3FCCC06: avoice
+  0x3FCCC0D: ahost
+  0x3FCCC13: astats
+  0x3FCCC1A: wdwkapre
+  0x3FCCC23: aext
+  0x3FCCC28: aImage
+  0x3FCCC34: amod_kit_dir
+  0x3FCCC41: aMOD
+  0x3FCCC46: amod
+  0x3FCCC4B: atitle
+  0x3FCCC52: adesc
+  0x3FCCC58: u from Circle of the Moon
+  0x3FCCC72: aboss
+  0x3FCCC78: aDLL_Region
+  0x3FCCC84: atemplate
+  0x3FCCC8E: aimage_base
+  0x3FCCC9A: u0x%08X
+  0x3FCCCA2: astats
+  0x3FCCCAF: aattack
+  0x3FCCCB7: asoul
+  0x3FCCCBD: asoul_chance
+  0x3FCCCD2: l(asprites
+  0x3FCCCDD: aportrait
+  0x3FCCCE7: uportrait.png
+  0x3FCCCF5: akit_shots
+  0x3FCCD00: adllshotPWorm
+  0x3FCCD0E: avoice
+  0x3FCCD17: aVX_
+  0x3FCCD1C: aVXJ_
+  0x3FCCD24: u.xsb
+  0x3FCCD2A: u.xwb
+  0x3FCCD34: ajoin
+  0x3FCCD3A: asound
+  0x3FCCD41: cbank 
+  0x3FCCD48: aKIT_FILE
+  0x3FCCD52: ajson
+  0x3FCCD58: adumps
+  0x3FCCD5F: amodule
+  0x3FCCD67: u.dll
+  0x3FCCD6D: afake_xex
+  0x3FCCD77: up_%s.opd
+  0x3FCCD84: nncopd
+  0x3FCCD8B: aPIL
+  0x3FCCD92: aImage
+  0x3FCCD99: aImage
+  0x3FCCDA0: anew
+  0x3FCCDA7: aRGBA
+  0x3FCCDAF: l`lDT
+  0x3FCCDB8: l(pl
+  0x3FCCDBE: asave
+  0x3FCCDC4: ahodmods
+  0x3FCCDCD: awrexxial
+  0x3FCCDD7: uharmonyrecomp_%s.dll
+  0x3FCCDED: cMZ host library
+  0x3FCCDFE: u%s.wrexxial.json
+  0x3FCCE10: aprofile
+  0x3FCCE19: aguest_path
+  0x3FCCE25: udll/enemy/%s.dll
+  0x3FCCE37: ape_name
+  0x3FCCE40: alibrary
+  0x3FCCE49: alayout
+  0x3FCCE51: aLAYOUT
+  0x3FCCE59: aruntime_imports
+  0x3FCCE6C: urexruntime.dll
+  0x3FCCE7E: waaengine
+  0x3FCCE8D: amain
+  0x3FCCE96: atmp
+  0x3FCCE9B: asaved
+  0x3FCCEA3: atempfile
+  0x3FCCEAD: amkdtemp
+  0x3FCCEB8: ahodmodenemy_
+  0x3FCCEC8: aprefix
+  0x3FCCED0: aMOD_ENEMY_STORE
+  0x3FCCEE1: aBUILTIN_MODS_DIR
+  0x3FCCEF3: aMOD_STATE_FILE
+  0x3FCCF03: arun
+  0x3FCCF08: ashutil
+  0x3FCCF10: armtree
+  0x3FCCF1A: aignore_errors
+  0x3FCCF29: u%d failed
+  0x3FCCF34: uall passed
+  0x3FCCF43: arun
+  0x3FCCF4B: atmp
+  0x3FCCF50: astore
+  0x3FCCF57: abuiltin
+  0x3FCCF61: akits
+  0x3FCCF67: amods
+  0x3FCCF6D: uhodmods.json
+  0x3FCCF7D: aenabled
+  0x3FCCF86: aorder
+  0x3FCCF90: u.hodmod
+  0x3FCCF99: czip
+  0x3FCCFAA: aslots
+  0x3FCCFBB: atmp
+  0x3FCCFC0: aenemies
+  0x3FCCFC9: w_amany
+  0x3FCCFD1: amixed
+  0x3FCCFD8: akey
+  0x3FCCFDD: aval
+Runs shown: 250; runs in this window: 471
+--- Saved state description; hit=0x4047544; window=[0x4046544,0x4048544); bytes=8192 ---
+Printable ASCII runs of at least four bytes, in file order; maximum 250 runs and 300 characters per run.
+  0x4046549: ger mit
+  0x4046551: der J
+  0x4046558: gerpeitsche.
+  0x4046565: aNathan
+  0x404656F: uNathan Graves
+  0x4046584: ve de Morris Baldwin,
+  0x404659A: chasseur de vampires arm
+  0x40465B5: du Fouet du chasseur.
+  0x40465CB: aNathan
+  0x40465D5: uNathan Graves
+  0x40465E4: uDisc
+  0x40465EB: pulo de Morris Baldwin,
+  0x4046603: cazavampiros armado con
+  0x404661B: el L
+  0x4046621: tigo del cazador.
+  0x4046633: aNathan
+  0x404663D: uNathan Graves
+  0x404664C: uAllievo di Morris Baldwin,
+  0x4046668: cacciatore di vampiri
+  0x404667E: con la Frusta del cacciatore.
+  0x404669C: aNathan
+  0x4046766: uHunter Whip
+  0x4046773: uA sturdy leather whip, the
+  0x404678F: weapon of a trained vampire
+  0x40467AB: hunter.
+  0x40467B9: gerpeitsche
+  0x40467C5: uEine robuste Lederpeitsche,
+  0x40467E2: die Waffe eines ge
+  0x40467F6: bten
+  0x40467FB: Vampirj
+  0x4046804: gers.
+  0x404680C: uFouet du chasseur
+  0x404681F: uUn solide fouet de cuir,
+  0x4046839: arme d'un chasseur de
+  0x404684F: vampires aguerri.
+  0x4046867: tigo del cazador
+  0x4046878: uUn s
+  0x404687F: lido l
+  0x4046887: tigo de cuero,
+  0x4046896: el arma de un cazador de
+  0x40468AF: vampiros experto.
+  0x40468C3: uFrusta del cacciatore
+  0x40468DA: uUna robusta frusta di cuoio,
+  0x40468F8: arma di un esperto
+  0x404690B: cacciatore di vampiri.
+  0x404698E: uCard Swap
+  0x4046999: uHold Y to show equipped cards.
+  0x40469B9: Left/Right: Action Card.
+  0x40469D2: Up/Down: Attribute Card.
+  0x40469EB: ufiles/nathan/graves_down_spike.png
+  0x4046A0F: adive_kick
+  0x4046A1A: ugraves_down_spike.png
+  0x4046A31: ufiles/nathan/graves_diagonal_spike.png
+  0x4046A59: ugraves_diagonal_spike.png
+  0x4046A74: ufiles/nathan/nathan_menu_art.png
+  0x4046A96: amenu
+  0x4046A9C: unathan_menu_art.png
+  0x4046AB3: afiles
+  0x4046ABC: ugraves_down_spike.png
+  0x4046AD3: ugraves_diagonal_spike.png
+  0x4046AEE: ufiles/nathan/graves_down_spike.png
+  0x4046B12: ufiles/nathan/graves_diagonal_spike.png
+  0x4046B3C: afiles
+  0x4046B45: unathan_menu_art.png
+  0x4046B5A: ufiles/nathan/nathan_menu_art.png
+  0x4046B7E: adll
+  0x4046B83: aguest
+  0x4046B8A: acode
+  0x4046B90: udata/player/dllTest12.dll
+  0x4046BAB: udata/player/dlltest12.dll
+  0x4046BC6: anathan
+  0x4046BCE: u_RomBytes.__init__
+  0x4046BE2: aread_range
+  0x4046BEE: u_RomBytes.read_range
+  0x4046C04: u_RomBytes.read_file
+  0x4046C19: amake_hodmods
+  0x4046C27: uA whole ROM in memory, for resrecipes.RomFiles (the author's side).
+  0x4046C6C: a__firstlineno__
+  0x4046C80: a__static_attributes__
+  0x4046C99: arom
+  0x4046C9E: amain
+  0x4046CA4: umake_hodmods.py
+  0x4046CB5: .modloader
+  0x4046CC6: uThe Mod Loader (modloader.py) and its page (static/).
+  0x4046D01: aNUITKA_PACKAGE_modloader
+  0x4046D1B: u\not_existing
+  0x4046D2A: aorigin
+  0x4046D32: ahas_location
+  0x4046D40: asubmodule_search_locations
+  0x4046D5C: umodloader\__init__.py
+  0x4046D73: .modloader.hodmods
+  0x4046D8F: a__init__
+  0x4046D9C: aself
+  0x4046DA2: abuiltin_dir
+  0x4046DAF: adata_dir
+  0x4046DB9: aload
+  0x4046DBF: astore
+  0x4046DC6: agame_data_dir
+  0x4046DD5: apackages_dir
+  0x4046DE3: asaves
+  0x4046DEB: aMods
+  0x4046DF1: abuiltin_dir
+  0x4046DFE: ajoin
+  0x4046E04: ahodmods
+  0x4046E0D: auser_dir
+  0x4046E17: ahodmod_backups
+  0x4046E27: abackups
+  0x4046E30: asave_backups
+  0x4046E40: a_load
+  0x4046E47: a_store
+  0x4046E4F: a_game_data
+  0x4046E5B: a_packages
+  0x4046E66: a_saves
+  0x4046E6E: asession
+  0x4046E77: aresources
+  0x4046E82: aJobs
+  0x4046E88: ajobs
+  0x4046E8E: abuilt
+  0x4046E95: astart_redirects
+  0x4046EA6: a_swept
+  0x4046EB1: aallowed
+  0x4046EBD: aself
+  0x4046EC3: acfg
+  0x4046EC8: abuiltin
+  0x4046ED1: acaps
+  0x4046ED8: aMods
+  0x4046EDE: ahodmod
+  0x4046EE6: aCAPABILITIES
+  0x4046EF4: aCODE
+  0x4046EFA: uThe loader functions a mod may use: each mod says what it needs, and it is off until the player turns it
+  0x4046F64:         on. Changing the game's program code is only for the mods that come with the tools.
+  0x4046FC3: apaths
+  0x4046FCD: aself
+  0x4046FD3: aout
+  0x4046FD8: afolder
+  0x4046FE0: abuiltin
+  0x4046FEC: aMods
+  0x4046FF6: aendswith
+  0x4047000: aEXT
+  0x4047005: aappend
+  0x4047010: aloose_id
+  0x404701D: apath
+  0x4047023: ajson
+  0x4047029: azipfile
+  0x4047032: wzwfwv
+  0x4047039: aMods
+  0x404703F: ajson
+  0x4047045: azipfile
+  0x404704E: aZipFile
+  0x4047059: uhodmod.json
+  0x4047066: aloads
+  0x4047072: @adecode
+  0x404707D: uutf-8
+  0x404708C: nnnaID_RE
+  0x4047096: amatch
+  0x404709D: asplitext
+  0x40470A7: uThe id a .hodmod names, read without checking the rest (for one that can't be read as a whole), else its
+  0x4047111:         file name.
+  0x4047127: aid_still_there
+  0x404713A: aself
+  0x4047140: amod_id
+  0x4047149: aMods
+  0x404714F: apaths
+  0x4047156: uWhether some mod file still there names this id (readable or not).
+  0x40471A4: apath
+  0x40471AE: amod_id
+  0x40471B6: aself
+  0x40471BC: uMods.id_still_there.<locals>
+  0x40471DA: aloose_id
+  0x40471E4: uMods.id_still_there.<locals>.<genexpr>
+  0x404720F: apatch_of
+  0x404721C: aself
+  0x4047222: amod_id
+  0x404722A: apath
+  0x4047230: a_builtin
+  0x404723D: aMods
+  0x4047243: a_patch
+  0x404724B: aPatchError
+  0x404725B: uThe mod with this id (the tools' own wins over an added copy), or None. (Read once per file version: the
+  0x40472C5:         page asks every 400 ms while files are being taken out.)
+  0x4047309: a_patch
+  0x4047314: aself
+  0x404731A: apath
+  0x4047320: acache
+  0x404732B: akey
+  0x4047333: aMods
+  0x4047339: asetdefault
+  0x4047345: a_patches
+  0x404734F: ast_size
+  0x4047358: ast_mtime_ns
+  0x4047365: aPatch
+  0x404736C: uThe mod file read once per file version (a broken one raises as hodmod.Patch does).
+  0x40473C4: apatches
+  0x40473D0: aself
+  0x40473D6: aout
+  0x40473DB: apath
+  0x40473E1: a_builtin
+  0x40473EC: aMods
+  0x40473F2: uEvery readable mod file (cached by file version).
+  0x4047428: aresources_of
+  0x4047439: aself
+  0x4047442: aMods
+  0x404744C: aresources
+  0x4047457: aResources
+  0x4047462: uA mod's resources (hodlib/resources.py: files from the player's own dumps), in the added mods' folder (the
+  0x40474CE:         tools' own mods too: never in the tools' folder), or None for a mod without any.
+  0x404752A: asaved
+  0x4047534: aself
+  0x404753D: aMods
+  0x4047543: uhodmods.json
+  0x4047551: aitems
+  0x4047558: u{mod id: {"enabled", "options", "order"}} as the player left them.
+  0x404759F: agame_files
+  0x40475AE: aself
+  0x40475B4: acfg
+  0x40475B9: asaved
+  0x40475C4: aknown
+  0x40475CB: apath
+  0x40475D1: a_builtin
+  0x40475DB: wpwo
+  0x40475E0: aMods
+  0x40475E6: asaved
+  0x40475EF: aenabled
+  0x40475F8: aoverlays
+  0x4047602: asha256
+  0x404760A: aexpect_sha256
+  0x4047619: asplit_dlc
+  0x4047624: atarget
+  0x404762E: anew
+  0x4047633: aadd
+  0x4047638: aFiles
+  0x404763F: uThe game files mods change, for the configured game (its own records), knowing the versions of them that the
+  0x40476AD:         mods that are on make (from the game's own file), so that one is never taken for the game's own. (A mod that is
+  0x4047725:         off makes no file: a game file that happens to equal its version, a player's own copy of the original mod's
+  0x4047799:         file, is left alone and named in no note; turned on, the mod refuses to build on it.) saved: a planned state.
+  0x4047812: ascan
+  0x404781A: T$aself
+  0x4047822: acfg
+  0x4047827: asaved
+  0x404782E: apreparing
+  0x4047839: afound
+  0x4047840: aids
+  0x4047845: akeep
+  0x404784B: wkapath
+  0x4047853: abuiltin
+  0x404785C: wpwewoarank
+  0x404786C: apackages
+  0x4047876: astack
+  0x404787D: aout
+  0x4047882: w_abroken
+Runs shown: 250; runs in this window: 407
+--- Manifest validation reference; hit=0x3ED9494; window=[0x3ED8494,0x3EDA494); bytes=8192 ---
+Printable ASCII runs of at least four bytes, in file order; maximum 250 runs and 300 characters per run.
+  0x3ED8494:  change game files)
+  0x3ED84AA: upackages: files added from resources need a resources block
+  0x3ED84E7: upackage %s add %s: res:%s is not one of the mod's resources
+  0x3ED8526: uneeds packages, but has no packages block
+  0x3ED8551: ufeatures: a list of up to %d
+  0x3ED856F: ufeatures: {id: one of %s, families}
+  0x3ED8594: ufeature %s: name it in needs
+  0x3ED85B4: afamilies
+  0x3ED85BE: ufeature %s: families from %s
+  0x3ED85DC: ufeature %s: named twice
+  0x3ED85F5: ahub_settings
+  0x3ED8603: a_feature_data
+  0x3ED8612: afamilies
+  0x3ED861C: uoverlay %s: enabled_if names %s, which is not one of the mod's optional resource sources
+  0x3ED8676: ufeature %s %s
+  0x3ED8685: upackage %s make %s
+  0x3ED8699: acarried
+  0x3ED86A2: u%s: %s reads the mod's %s (%s), which the mod does not carry
+  0x3ED86E0: aVALUES_FILES
+  0x3ED86EE: u%s: %s gives feature %s's settings: name that feature too
+  0x3ED8729: ais_game
+  0x3ED8732: u%s: a resource recipe needs a resources block
+  0x3ED8761: a_disc_source
+  0x3ED876F: arom
+  0x3ED8774: u%s: %s reads %s from the %s ROM (game code %s), which the resources block doesn't take (all from one %s source)
+  0x3ED87E5: adisc
+  0x3ED87EB: u%s: %s reads %s from the disc, which the resources block doesn't take (all from one required ps1-disc source)
+  0x3ED885E: ufeature 
+  0x3ED8868: upackage 
+  0x3ED8872: u%s: %s reads the optional source %s: a feature's data or a package's file comes from a required source
+  0x3ED88DA: uoverlay %s: %s reads the optional source %s: its enabled_if names res.%s=ready or res.%s=absent
+  0x3ED893B: a_glyph_layouts
+  0x3ED894B: agroups
+  0x3ED8955: ugroups: a list of 1 to 64 (none for a mod that only changes game files, names features, takes resources or brings packages)
+  0x3ED89D4: ugroups: objects
+  0x3ED89E5: ugroup id
+  0x3ED89F1: awhen
+  0x3ED89F7: aearly
+  0x3ED8A00: umodule:
+  0x3ED8A0C: nnugroup %s: when is early or module:<one of %s>
+  0x3ED8A3D: ugroup %s: families from %s
+  0x3ED8A59: awrites
+  0x3ED8A61: ugroup %s: 1 to 256 writes
+  0x3ED8A7C: ugroup %s: writes are objects
+  0x3ED8A9A: u%s/%s
+  0x3ED8AA1: uwrite id
+  0x3ED8AAD: avalue_kind
+  0x3ED8ABB: nau32be
+  0x3ED8AC3: u%s: value_kind is u32be
+  0x3ED8ADC: a_hexbytes
+  0x3ED8AE9: aexpect
+  0x3ED8AF1: u expect
+  0x3ED8AFC: awrite
+  0x3ED8B03: uparse_manifest.<locals>.value
+  0x3ED8B25: avalue
+  0x3ED8B30: wvwoavk
+  0x3ED8B38: awid
+  0x3ED8B40: uparse_manifest.<locals>
+  0x3ED8B5B: wpavk
+  0x3ED8B61: awid
+  0x3ED8B66: anew_anim
+  0x3ED8B70: u%s: 1 to 8 option values
+  0x3ED8B8A: a_write_conds
+  0x3ED8B98: u condition
+  0x3ED8BA4: u%s: write and expect must be the same length
+  0x3ED8BD2: a_target
+  0x3ED8BDB: u%s: code writes go in early (when: early)
+  0x3ED8C06: u%s: a code write takes plain numbers
+  0x3ED8C2E: uhost-func
+  0x3ED8C39: uhost-module-func
+  0x3ED8C4B: aFUNC_SPAN
+  0x3ED8C56: aHOST_SPAN
+  0x3ED8C61: a_changed_span
+  0x3ED8C70: u%s: a code write changes 1 to %d consecutive bytes%s
+  0x3ED8CA6: u (one number in an instruction)
+  0x3ED8CC7: umodule:
+  0x3ED8CD0: u%s: a %s write belongs in a group with when: module:%s
+  0x3ED8D08: aexpect
+  0x3ED8D10: awhat
+  0x3ED8D18: awhat
+  0x3ED8D1E: su what
+  0x3ED8D26: ugroup %s: listed twice
+  0x3ED8D3E: ucode-patch
+  0x3ED8D4A: umemory-patch
+  0x3ED8D58: ugroup %s: uses %s without naming it in needs
+  0x3ED8D88: alate_if_set
+  0x3ED8D97: awhat
+  0x3ED8D9D: aequals
+  0x3ED8DA5: aguest
+  0x3ED8DAC: asize
+  0x3ED8DB2: athen_nonzero
+  0x3ED8DC0: afail
+  0x3ED8DC6: ugroup %s: late_if_set is {%s}, for an early group
+  0x3ED8DF9: ugroup %s late_if_set
+  0x3ED8E0F: aguest
+  0x3ED8E18: aguest
+  0x3ED8E1F: u guest
+  0x3ED8E30: asize
+  0x3ED8E38: u size
+  0x3ED8E41: lxaequals
+  0x3ED8E4D: aequals
+  0x3ED8E55: athen_nonzero
+  0x3ED8E65: athen_nonzero
+  0x3ED8E73: u then_nonzero
+  0x3ED8E89: afail
+  0x3ED8E91: afail
+  0x3ED8E97: su fail
+  0x3ED8E9F: u%s: for a group that changes the exe's code (its library writes go in later)
+  0x3ED8EED: u%s equals: one of this group's write ids, %d bytes long
+  0x3ED8F26: awhen
+  0x3ED8F2C: a_group_conds
+  0x3ED8F3A: ugroup %s enabled_if
+  0x3ED8F4F: aall_or_nothing
+  0x3ED8F61: aall_or_nothing
+  0x3ED8F71: talate_if_set
+  0x3ED8F7F: uThe manifest checked and normalised (bytes as bytes, numbers as ints); raises PatchError.
+  0x3ED8FE5: wxuparse_manifest.<locals>
+  0x3ED9000: uparse_manifest.<locals>.<genexpr>
+  0x3ED902E: wxuparse_manifest.<locals>
+  0x3ED9054: wvuparse_manifest.<locals>
+  0x3ED907E: a_rel
+  0x3ED9084: asha
+  0x3ED9089: uparse_manifest.<locals>
+  0x3ED90AD: wsuparse_manifest.<locals>
+  0x3ED90C8: aCHARACTER_PACKAGES
+  0x3ED90E7: wsuparse_manifest.<locals>
+  0x3ED910D: wxuparse_manifest.<locals>
+  0x3ED9133: wxwfuparse_manifest.<locals>
+  0x3ED915B: wfafid
+  0x3ED9162: uparse_manifest.<locals>
+  0x3ED9186: wxawhat
+  0x3ED918E: uparse_manifest.<locals>
+  0x3ED91B2: wka_v
+  0x3ED91B8: asid
+  0x3ED91BD: uparse_manifest.<locals>
+  0x3ED91D8: anew_anim
+  0x3ED91E2: aoverlay
+  0x3ED91EB: u%s: a value from a recipe is {overlay: one of this mod's recipes, new_anim: n}, with value_kind u32be
+  0x3ED9252: aoverlay
+  0x3ED925B: u new_anim
+  0x3ED9266: u write
+  0x3ED9279: wowvuparse_manifest.<locals>.value.<locals>
+  0x3ED92A7: wpavk
+  0x3ED92AD: awid
+  0x3ED92B4: aoverlay
+  0x3ED92BD: uopd-append
+  0x3ED92C9: uparse_manifest.<locals>.value.<locals>.<genexpr>
+  0x3ED9306: w_wvaexpect
+  0x3ED9312: uparse_manifest.<locals>
+  0x3ED9338: w_wvuparse_manifest.<locals>
+  0x3ED9360: wwuparse_manifest.<locals>
+  0x3ED937D: uhost-rva
+  0x3ED9387: uhost-func
+  0x3ED9392: uhost-aob
+  0x3ED93A7: wwalate
+  0x3ED93AF: agid
+  0x3ED93B4: uparse_manifest.<locals>
+  0x3ED93D0: a__init__
+  0x3ED93DE: aself
+  0x3ED93E4: asource
+  0x3ED93EC: adata
+  0x3ED93F2: wzainfos
+  0x3ED93FB: anames
+  0x3ED9402: wnamanifest
+  0x3ED940E: wewo
+  0x3ED9413: aPatch
+  0x3ED941A: aMAX_ZIP
+  0x3ED9423: upatch file too large (%d MB max)
+  0x3ED9447: azipfile
+  0x3ED9450: aZipFile
+  0x3ED9459: aBytesIO
+  0x3ED9462: aBadZipFile
+  0x3ED9470: unot a .hodmod (it is a zip holding hodmod.json)
+  0x3ED94A1: ainfolist
+  0x3ED94AB: aMAX_ENTRIES
+  0x3ED94B8: aMAX_UNPACKED
+  0x3ED94C8: upatch holds too much
+  0x3ED94DE: ais_dir
+  0x3ED94E6: afilename
+  0x3ED94F0: uhodmod.json
+  0x3ED94FF: unot a .hodmod (no hodmod.json inside)
+  0x3ED9526: upatch holds a file outside files/: %s
+  0x3ED954D: ajson
+  0x3ED9553: aloads
+  0x3ED955C: uhodmod.json
+  0x3ED9569: adecode
+  0x3ED9573: uutf-8
+  0x3ED957C: EValueError
+  0x3ED9588: EUnicodeDecodeError
+  0x3ED959C: uhodmod.json is damaged (%s)
+  0x3ED95B9: aparse_manifest
+  0x3ED95C9: ahashlib
+  0x3ED95D2: ahexdigest
+  0x3ED95DD: uoverlay %s: its file does not match its sha256
+  0x3ED9618: wiuPatch.__init__.<locals>
+  0x3ED9633: afile_size
+  0x3ED963E: uPatch.__init__.<locals>.<genexpr>
+  0x3ED966C: aself
+  0x3ED9673: aPatch
+  0x3ED967D: aoption_values
+  0x3ED9690: aself
+  0x3ED9696: achosen
+  0x3ED969E: aout
+  0x3ED96A3: wowv
+  0x3ED96A8: aPatch
+  0x3ED96AF: u{option: value}: the defaults, overridden by `chosen` where it names a real choice.
+  0x3ED9707: abuild_patch
+  0x3ED9718: amanifest
+  0x3ED9722: afiles
+  0x3ED9729: abuf
+  0x3ED972E: wzwnwbadata
+  0x3ED973B: aZIP_DEFLATED
+  0x3ED9749: awritestr
+  0x3ED9753: adumps
+  0x3ED975C: aindent
+  0x3ED9764: agetvalue
+  0x3ED976E: aPatch
+  0x3ED9775: uBytes of a .hodmod (a zip) from a manifest and {path under files/: bytes}; checked like a loaded one.
+  0x3ED97DF: a_holds
+  0x3ED97EB: aconds
+  0x3ED97F2: avalues
+  0x3ED9806: wkwvavalues
+  0x3ED9812: u_holds.<locals>
+  0x3ED9823: u_holds.<locals>.<genexpr>
+  0x3ED9841: a__new__
+  0x3ED984E: acls
+  0x3ED9853: apath
+  0x3ED985D: akey
+  0x3ED9862: aself
+  0x3ED9868: alib
+  0x3ED986D: wka__class__
+  0x3ED987B: aExe
+  0x3ED9882: a__class__
+  0x3ED988D: anormcase
+  0x3ED9897: ast_size
+  0x3ED98A0: ast_mtime_ns
+  0x3ED98AD: a_cache
+  0x3ED98B5: a__new__
+  0x3ED98BE: a_load
+  0x3ED98C7: aharmonyrecomp_
+  0x3ED98DA: a_load
+  0x3ED98E5: aself
+  0x3ED98EB: apath
+  0x3ED98F1: apefile
+  0x3ED98FD: aexc
+  0x3ED9902: aknown
+  0x3ED9909: atags
+  0x3ED990F: adata
+  0x3ED9916: aExe
+  0x3ED991B: apefile
+Runs shown: 250; runs in this window: 411
+Backend SHA-256 after: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+CONTEXT INVENTORY COMPLETE: leads only; no loader behavior or package identity established.

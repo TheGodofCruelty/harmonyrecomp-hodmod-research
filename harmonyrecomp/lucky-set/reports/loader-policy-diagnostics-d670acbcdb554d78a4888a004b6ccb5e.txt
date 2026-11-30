@@ -1,0 +1,115 @@
+BUILD ONLY: Creates two diagnostic .hodmod ZIPs. Does not launch or load the game, loader, proxy, or packages.
+NEVER ENABLE EITHER PACKAGE OR START THE GAME WITH ONE ENABLED. Addresses and bytes are placeholders.
+Equal expect/write values do not make it appropriate to enable a memory or code write.
+A later loader import changes loader state and requires separate user action; status alone is not native-code activation.
+UTC: 2026-11-30T11:55:59.6948932Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\loader-policy-diagnostics-d670acbcdb554d78a4888a004b6ccb5e
+
+=== Selected input fingerprints before ===
+Observed backend candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe; size=70901760; SHA256=2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+Front-end candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe; size=239616; SHA256=C522AF106CB40D5EDFE190FDDF5D8B768B056E43CACFD01BB09CF4BBC10AF2A7
+Game: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe; size=48153600; SHA256=93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root proxy: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll; size=883712; SHA256=0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+
+=== memory control ===
+Package: D:\Games\Retro\Recompiles\harmonyrecomp\Research\loader-policy-diagnostics-d670acbcdb554d78a4888a004b6ccb5e\policy-memory-control.hodmod; size=562; SHA256=489256804397BA4D8638E8A5538D8695BE8CFD05ECAA19842EB11F1E06BD713D
+Manifest:
+{
+    "format":  "hodmod",
+    "format_version":  1,
+    "id":  "policy-memory-d670acbcdb55",
+    "version":  1,
+    "title":  "Policy diagnostic - memory control",
+    "summary":  "Diagnostic only. Never enable or use in the game.",
+    "warning":  "Diagnostic placeholder. Do not enable or start the game with this mod.",
+    "needs":  [
+                  "memory-patch"
+              ],
+    "builds":  [
+                   {
+                       "tested":  false,
+                       "family":  "wrexxial",
+                       "name":  "wrexxial-v0.6.0"
+                   }
+               ],
+    "groups":  [
+                   {
+                       "when":  "module:dllalucard.dll",
+                       "id":  "diagnostic",
+                       "families":  [
+                                        "wrexxial"
+                                    ],
+                       "writes":  [
+                                      {
+                                          "id":  "placeholder",
+                                          "what":  "Placeholder only; do not enable.",
+                                          "write":  10,
+                                          "value_kind":  "u32be",
+                                          "target":  {
+                                                         "module":  "dllalucard.dll",
+                                                         "rva":  "0x40000",
+                                                         "kind":  "guest-module"
+                                                     },
+                                          "expect":  10
+                                      }
+                                  ]
+                   }
+               ]
+}
+
+=== code capability ===
+Package: D:\Games\Retro\Recompiles\harmonyrecomp\Research\loader-policy-diagnostics-d670acbcdb554d78a4888a004b6ccb5e\policy-code-capability.hodmod; size=544; SHA256=56BF4E5FAF1111BC0809D05EC0BC7AE52742598E77B955A69EAA43E1FAD46420
+Manifest:
+{
+    "format":  "hodmod",
+    "format_version":  1,
+    "id":  "policy-code-d670acbcdb55",
+    "version":  1,
+    "title":  "Policy diagnostic - code capability",
+    "summary":  "Diagnostic only. Never enable or use in the game.",
+    "warning":  "Diagnostic placeholder. Do not enable or start the game with this mod.",
+    "needs":  [
+                  "code-patch"
+              ],
+    "builds":  [
+                   {
+                       "tested":  false,
+                       "family":  "wrexxial",
+                       "name":  "wrexxial-v0.6.0"
+                   }
+               ],
+    "groups":  [
+                   {
+                       "when":  "early",
+                       "id":  "diagnostic",
+                       "families":  [
+                                        "wrexxial"
+                                    ],
+                       "writes":  [
+                                      {
+                                          "what":  "Placeholder only; do not enable.",
+                                          "target":  {
+                                                         "kind":  "host-rva",
+                                                         "rva":  {
+                                                                     "wrexxial-v0.6.0":  "0x1000"
+                                                                 }
+                                                     },
+                                          "expect":  "FF",
+                                          "id":  "placeholder",
+                                          "write":  "FF"
+                                      }
+                                  ]
+                   }
+               ]
+}
+
+=== Selected input fingerprints after ===
+Observed backend candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe; size=70901760; SHA256=2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+Front-end candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe; size=239616; SHA256=C522AF106CB40D5EDFE190FDDF5D8B768B056E43CACFD01BB09CF4BBC10AF2A7
+Game: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe; size=48153600; SHA256=93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root proxy: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll; size=883712; SHA256=0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+
+DONE. These are unvalidated diagnostic manifests based on the 0.5.0-SUPERALPHA reference; installed parser behavior may differ.
+No package has been imported, enabled, or tested by this builder. No status or loader policy is established.
+The selected before/after fingerprints are disk checks only, not a complete system-state audit.

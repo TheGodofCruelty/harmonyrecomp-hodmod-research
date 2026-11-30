@@ -1,0 +1,53 @@
+V2: retained child process handle and asynchronous output capture.
+ISOLATED PACKAGE OBSERVER FIXTURES; not a game, loader, native plugin, or authorization test.
+Synthetic .hodmod-shaped ZIP files and reports are created only inside this new Research output folder.
+Each child runs the unchanged inspection/reporting body of the hash-checked observer with a fixture-only setup preamble.
+The original location/path setup is NOT exercised. Child report script hashes identify the generated harness, not the original observer.
+No real package, loader state, save, game executable or plugin is read, modified, installed or launched.
+UTC: 2026-11-30T17:48:19.0906259Z
+Output: D:\Games\Retro\Recompiles\harmonyrecomp\Research\package-observer-fixtures-573d23bf35e740eaa0483e0e27808f04
+Observer SHA-256 before: DCCE62B73CC2F813C04A25F818390D7BB98665EA01F146212A2577212624B3B3
+Control script SHA-256: F2DE26C7C6607875CED5DD79E38B736300AB7F61FB83F4396A5019925AA76803
+Generated harness SHA-256: 506B90B2BC345DA3D31A14DE1E4D8CF4676ACE7A633C76DB1B5F23172B48B153
+The generated harness ends with the exact source text starting at the unique observer-body marker.
+PASS single: expected child exit 0, actual 0
+PASS single: observer report exists
+PASS single: ID=fixture-alpha; count=1; SINGLE OBSERVED CANDIDATE ONLY
+PASS single: Candidates encountered: 1; inspections with matching hashes: 1; bounded inventory complete: True
+PASS single: no loader selection or authorization claimed
+PASS duplicate: expected child exit 0, actual 0
+PASS duplicate: observer report exists
+PASS duplicate: ID=fixture-alpha; count=2; AMBIGUOUS: multiple observed candidates
+PASS duplicate: Candidates encountered: 2; inspections with matching hashes: 2; bounded inventory complete: True
+PASS duplicate: no loader selection or authorization claimed
+PASS malformed-json: expected child exit 1, actual 1
+PASS malformed-json: observer report exists
+PASS malformed-json: INSPECTION INCOMPLETE:
+PASS malformed-json: ID=fixture-alpha; count=1; SINGLE OBSERVED CANDIDATE ONLY
+PASS malformed-json: Candidates encountered: 2; inspections with matching hashes: 1; bounded inventory complete: False
+PASS malformed-json: no loader selection or authorization claimed
+PASS corrupt-zip: expected child exit 1, actual 1
+PASS corrupt-zip: observer report exists
+PASS corrupt-zip: INSPECTION INCOMPLETE:
+PASS corrupt-zip: Candidates encountered: 2; inspections with matching hashes: 1; bounded inventory complete: False
+PASS corrupt-zip: no loader selection or authorization claimed
+PASS missing-directory: expected child exit 1, actual 1
+PASS missing-directory: observer report exists
+PASS missing-directory: DIRECTORY INCOMPLETE:
+PASS missing-directory: Candidates encountered: 1; inspections with matching hashes: 1; bounded inventory complete: False
+PASS missing-directory: no loader selection or authorization claimed
+PASS missing-manifest: expected child exit 1, actual 1
+PASS missing-manifest: observer report exists
+PASS missing-manifest: INSPECTION INCOMPLETE:
+PASS missing-manifest: Candidates encountered: 1; inspections with matching hashes: 0; bounded inventory complete: False
+PASS missing-manifest: no loader selection or authorization claimed
+PASS manifest-collision: expected child exit 1, actual 1
+PASS manifest-collision: observer report exists
+PASS manifest-collision: INSPECTION INCOMPLETE:
+PASS manifest-collision: Candidates encountered: 1; inspections with matching hashes: 0; bounded inventory complete: False
+PASS manifest-collision: no loader selection or authorization claimed
+Observer SHA-256 after: DCCE62B73CC2F813C04A25F818390D7BB98665EA01F146212A2577212624B3B3
+PASS Observer file hash unchanged
+Checks passed: 37; checks failed: 0
+ALL REPORTED FIXTURE CHECKS PASSED.
+These results do not prove installed loader behavior, global uniqueness, atomicity, session freshness, native safety or plugin authorization.

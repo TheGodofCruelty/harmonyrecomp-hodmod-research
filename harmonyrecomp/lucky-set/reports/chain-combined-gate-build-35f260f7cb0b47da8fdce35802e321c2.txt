@@ -1,0 +1,108 @@
+BUILD ONLY. Compiler and linker execute; generated host and fixtures do not.
+No game, loader, proxy, chain, generated binary or plugin is launched or loaded.
+All registration states, consent, build IDs, byte buffers, claims and callbacks are synthetic.
+No real loader state, .hodmod, game memory, patching or save is accessed.
+Not an installable framework, production ABI, game test or security sandbox.
+UTC: 2026-11-30T14:43:33.9059995Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-combined-gate-build-35f260f7cb0b47da8fdce35802e321c2
+Builder SHA-256: 0DD020F493CB4FE6806231430CDA04F9D5FC5103135AF01096A9F4928DB0BF2D
+game path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll
+proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+rex path: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll
+rex SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+compiler path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+compiler SHA-256 before: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+linker path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+linker SHA-256 before: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+Only named inputs are fingerprinted; the loader executable and other files are not checked.
+Game-root dxgi.chain.dll exists before: False
+
+=== compile-good ===
+Exit code: 0
+--- compile-good.stdout.txt ---
+
+--- compile-good.stderr.txt ---
+
+
+=== link-good ===
+Exit code: 0
+--- link-good.stdout.txt ---
+
+--- link-good.stderr.txt ---
+
+SHA-256 mock-plugin-good.c: 97D8FE93F3439B70B3635AC079E475C78DF420C383BA4277B85AC2F26BBEBB8D
+SHA-256 mock-plugin-good.obj: 5B01B14E3F6157D49CDAA510F300EFD98D10A89D33AAE4EACBA16F8F3B7B1EFF
+SHA-256 mock-plugin-good.dll: 753C91CBE549AD45142F3222D087DCDB005798660579A734788AAC47F354BA4D
+SHA-256 mock-plugin-good.lib: 078F019223D0C28B3D0872B5C1E87D6948774786BE9F9847C79B4E31CBC73A9C
+
+=== compile-bad-abi ===
+Exit code: 0
+--- compile-bad-abi.stdout.txt ---
+
+--- compile-bad-abi.stderr.txt ---
+
+
+=== link-bad-abi ===
+Exit code: 0
+--- link-bad-abi.stdout.txt ---
+
+--- link-bad-abi.stderr.txt ---
+
+SHA-256 mock-plugin-bad-abi.c: 71DCD4EF4B14AD62F55FA9C37E7029DF871FB31D98EBA42B4A89C4EB491AD9D5
+SHA-256 mock-plugin-bad-abi.obj: 5DB5E3A9AD8228C3560F571B3A1CFD77F034AF7A819EE5A57B2168925E6F7E83
+SHA-256 mock-plugin-bad-abi.dll: D2EABB8E1CCADCA0BFF3D49F177E839F96282D03D48B6E96E6383EB421185B32
+SHA-256 mock-plugin-bad-abi.lib: 6560CFD3C38D00EAB2331106F72F6A951A6D2A609A572F2E5327AB87AF9882C3
+
+=== compile-bad-id ===
+Exit code: 0
+--- compile-bad-id.stdout.txt ---
+
+--- compile-bad-id.stderr.txt ---
+
+
+=== link-bad-id ===
+Exit code: 0
+--- link-bad-id.stdout.txt ---
+
+--- link-bad-id.stderr.txt ---
+
+SHA-256 mock-plugin-bad-id.c: E8746EA505B10E4B9D3F34D773725DCF71627B01E67515396C98E839AD55EEB9
+SHA-256 mock-plugin-bad-id.obj: F4051AB5743CC21FE9A3914A4F37D03DE06D1AACE9F5632D9B4C9BB75A27B062
+SHA-256 mock-plugin-bad-id.dll: FC93ED930EC9DF0F16EE66704918E516DC5ACED27A926CFB971500D8598DEBBB
+SHA-256 mock-plugin-bad-id.lib: 1395FC9B0D04143D322E65D8AEA137FC51B9DD4BF5B0D4E204A4AF161F54DE74
+
+=== compile-host ===
+Exit code: 0
+--- compile-host.stdout.txt ---
+
+--- compile-host.stderr.txt ---
+
+
+=== link-host ===
+Exit code: 0
+--- link-host.stdout.txt ---
+
+--- link-host.stderr.txt ---
+
+SHA-256 mock-api.h: E1E797AE5B1F8FB74EF429D75B391D0E87C061166EB0F74A4C3578FAD5C346C9
+SHA-256 mock-combined-host.c: 02C80477016A3D1F0A2105239F3BBDC05CDDC09C6FED9933CA22B960490D133D
+SHA-256 mock-combined-host.obj: F64F962FA52FEC615EA18A8591A6348A016CA0C0A431C0336CD90DD295242256
+SHA-256 mock-combined-host.exe: 3BE7B3AD20C3888DB048D14BEBFDBB03A92A40F70A770340053A90EC2D335087
+Compile and link completed. No generated code was run.
+Do not run or install these artifacts; a separate reviewed runner is required.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game unchanged: True
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy unchanged: True
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex unchanged: True
+compiler SHA-256 after: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+compiler unchanged: True
+linker SHA-256 after: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+linker unchanged: True
+Game-root dxgi.chain.dll exists after: False
+BUILD CHECKS PASSED: compile/link only; runtime checks have not run.

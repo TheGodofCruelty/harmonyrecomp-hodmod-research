@@ -1,0 +1,208 @@
+READ-ONLY CODE BUILD AVAILABILITY INVENTORY
+Only this report is written. No build tools run and no game files, saves, packages or settings are changed.
+Paths may reveal your Windows username. Findings do not prove build support or source/executable correspondence.
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+
+=== DIRECTORY . ===
+Entries: 132; showing at most 200, no recursive listing
+DIR  .setup
+DIR  assets
+DIR  dlc
+FILE dlc_packages.txt (780 bytes)
+FILE dss_strings.txt (11692 bytes)
+FILE dxgi.dll (883712 bytes)
+FILE harmonyrecomp.exe (48153600 bytes)
+FILE harmonyrecomp.map (9103773 bytes)
+FILE harmonyrecomp.toml (402 bytes)
+FILE harmonyrecomp_DLL_FCaltair.dll (843264 bytes)
+FILE harmonyrecomp_DLL_FCaxe.dll (857600 bytes)
+FILE harmonyrecomp_DLL_FCbat.dll (877056 bytes)
+FILE harmonyrecomp_DLL_FCbigbat.dll (892416 bytes)
+FILE harmonyrecomp_DLL_FCbonep.dll (856576 bytes)
+FILE harmonyrecomp_DLL_FCcrow.dll (872960 bytes)
+FILE harmonyrecomp_DLL_FCdeath.dll (918016 bytes)
+FILE harmonyrecomp_DLL_FcDracula.dll (992768 bytes)
+FILE harmonyrecomp_DLL_FcDraPet.dll (830976 bytes)
+FILE harmonyrecomp_DLL_FCfishman.dll (885760 bytes)
+FILE harmonyrecomp_DLL_FCfranc.dll (872960 bytes)
+FILE harmonyrecomp_DLL_FCghost.dll (849408 bytes)
+FILE harmonyrecomp_DLL_FcGuillotine.dll (835072 bytes)
+FILE harmonyrecomp_DLL_FClance.dll (848384 bytes)
+FILE harmonyrecomp_DLL_FCmeduhead.dll (852992 bytes)
+FILE harmonyrecomp_DLL_FCmedusa.dll (887296 bytes)
+FILE harmonyrecomp_DLL_FCmummy.dll (879104 bytes)
+FILE harmonyrecomp_DLL_FCnomi.dll (918016 bytes)
+FILE harmonyrecomp_DLL_FCpanther.dll (849920 bytes)
+FILE harmonyrecomp_DLL_FCredskl.dll (849408 bytes)
+FILE harmonyrecomp_DLL_FCskl.dll (865280 bytes)
+FILE harmonyrecomp_DLL_FCwhitedra.dll (900608 bytes)
+FILE harmonyrecomp_DLL_FCzombi.dll (850944 bytes)
+FILE harmonyrecomp_DLL_FuDokugan.dll (963584 bytes)
+FILE harmonyrecomp_DLL_FuFugubara.dll (857088 bytes)
+FILE harmonyrecomp_DLL_FuHannya.dll (856064 bytes)
+FILE harmonyrecomp_DLL_FuHbsr.dll (849408 bytes)
+FILE harmonyrecomp_DLL_FuHiguruma.dll (856576 bytes)
+FILE harmonyrecomp_DLL_FuHisyouka.dll (871424 bytes)
+FILE harmonyrecomp_DLL_FuKetsugan.dll (906752 bytes)
+FILE harmonyrecomp_DLL_FuKyokotsu.dll (951808 bytes)
+FILE harmonyrecomp_DLL_FuRyukibi.dll (963584 bytes)
+FILE harmonyrecomp_DLL_FuSimon.dll (860672 bytes)
+FILE harmonyrecomp_DLL_PSanfauglir.dll (894464 bytes)
+FILE harmonyrecomp_DLL_PsBeel.dll (973312 bytes)
+FILE harmonyrecomp_DLL_PSberrigan.dll (913408 bytes)
+FILE harmonyrecomp_DLL_PSfishh.dll (882688 bytes)
+FILE harmonyrecomp_DLL_PSgaibon.dll (886272 bytes)
+FILE harmonyrecomp_DLL_PSkillerf.dll (878592 bytes)
+FILE harmonyrecomp_DLL_PSukobach.dll (876032 bytes)
+FILE harmonyrecomp_DLL_Region.dll (988672 bytes)
+FILE harmonyrecomp_DLL_Ryukotsu.dll (984064 bytes)
+FILE harmonyrecomp_dllAlucard.dll (1257984 bytes)
+FILE harmonyrecomp_dllAxeArmor.dll (1132032 bytes)
+FILE harmonyrecomp_dllCharlotte.dll (1159680 bytes)
+FILE harmonyrecomp_dllFuma.dll (1136128 bytes)
+FILE harmonyrecomp_dllJonathan.dll (1199104 bytes)
+FILE harmonyrecomp_dllJulius.dll (1219584 bytes)
+FILE harmonyrecomp_dllMaria.dll (1164288 bytes)
+FILE harmonyrecomp_dllRichter.dll (1204736 bytes)
+FILE harmonyrecomp_dllShanoa.dll (1211904 bytes)
+FILE harmonyrecomp_dllshotFCaxe.dll (905728 bytes)
+FILE harmonyrecomp_dllshotFCbone.dll (908800 bytes)
+FILE harmonyrecomp_dllshotFCcurseexpl.dll (907776 bytes)
+FILE harmonyrecomp_dllshotFcDraFire.dll (903680 bytes)
+FILE harmonyrecomp_dllshotFcDraMaku.dll (900608 bytes)
+FILE harmonyrecomp_dllshotFCfireball.dll (905216 bytes)
+FILE harmonyrecomp_dllshotFCgshuriken.dll (901120 bytes)
+FILE harmonyrecomp_dllshotFChadouken.dll (900608 bytes)
+FILE harmonyrecomp_dllshotFCmdaiko.dll (898048 bytes)
+FILE harmonyrecomp_dllshotFCvkshot.dll (900608 bytes)
+FILE harmonyrecomp_dllshotFumaRyukotsushot.dll (916992 bytes)
+FILE harmonyrecomp_dllshotFumaRyukotsusoul.dll (900608 bytes)
+FILE harmonyrecomp_dllshotGlyphAcerbatus.dll (918016 bytes)
+FILE harmonyrecomp_dllshotGlyphDextroCustos.dll (903168 bytes)
+FILE harmonyrecomp_dllshotGlyphGlobus.dll (942080 bytes)
+FILE harmonyrecomp_dllshotGlyphLuminatio.dll (945152 bytes)
+FILE harmonyrecomp_dllshotGlyphSinestroCustos.dll (903168 bytes)
+FILE harmonyrecomp_dllshotLearningFCdeath.dll (912384 bytes)
+FILE harmonyrecomp_dllshotPSanfsoul.dll (900096 bytes)
+FILE harmonyrecomp_dllshotPsBeelShot.dll (930816 bytes)
+FILE harmonyrecomp_dllshotPsBeelSoul.dll (911872 bytes)
+FILE harmonyrecomp_dllshotPSberriganshot.dll (900096 bytes)
+FILE harmonyrecomp_dllshotPSberrigansoul.dll (907776 bytes)
+FILE harmonyrecomp_dllshotPSfishhshot.dll (901632 bytes)
+FILE harmonyrecomp_dllshotPSfishhsoul.dll (903680 bytes)
+FILE harmonyrecomp_dllshotPSgaibonshot.dll (905728 bytes)
+FILE harmonyrecomp_dllshotPSgaibonsoul.dll (948224 bytes)
+FILE harmonyrecomp_dllshotPSkillerfsoul.dll (925696 bytes)
+FILE harmonyrecomp_dllshotPSukobachfire.dll (900608 bytes)
+FILE harmonyrecomp_dllshotRegionFire.dll (901120 bytes)
+FILE harmonyrecomp_dllshotRegionHuman.dll (927744 bytes)
+FILE harmonyrecomp_dllshotRegionLaser.dll (938496 bytes)
+FILE harmonyrecomp_dllshotSoulFCaltair.dll (904704 bytes)
+FILE harmonyrecomp_dllshotSoulFCbat.dll (948224 bytes)
+FILE harmonyrecomp_dllshotSoulFCbigbat.dll (905216 bytes)
+FILE harmonyrecomp_dllshotSoulFCbone.dll (905728 bytes)
+FILE harmonyrecomp_dllshotSoulFCcrow.dll (948224 bytes)
+FILE harmonyrecomp_dllshotSoulFCdeath.dll (935936 bytes)
+FILE harmonyrecomp_dllshotSoulFCdracula.dll (903680 bytes)
+FILE harmonyrecomp_dllshotSoulFCfishman.dll (909312 bytes)
+FILE harmonyrecomp_dllshotSoulFCghost.dll (950784 bytes)
+FILE harmonyrecomp_dllshotSoulFClance.dll (904192 bytes)
+FILE harmonyrecomp_dllshotSoulFCmedusa.dll (911360 bytes)
+FILE harmonyrecomp_dllshotSoulFCmummy.dll (912384 bytes)
+FILE harmonyrecomp_dllshotSoulFCnomi.dll (908800 bytes)
+FILE harmonyrecomp_dllshotSoulFCpanther.dll (907776 bytes)
+FILE harmonyrecomp_dllshotSoulFCwhitedra.dll (944640 bytes)
+FILE harmonyrecomp_dllshotSoulFCzombi.dll (905216 bytes)
+FILE harmonyrecomp_dllshotSoulFumaDokugan.dll (962560 bytes)
+FILE harmonyrecomp_dllshotSoulFumaFugubara.dll (903680 bytes)
+FILE harmonyrecomp_dllshotSoulFumaHannya.dll (909312 bytes)
+FILE harmonyrecomp_dllshotSoulFumaHiguruma.dll (908800 bytes)
+FILE harmonyrecomp_dllshotSoulFumaHisyouka.dll (905728 bytes)
+FILE harmonyrecomp_dllshotSoulFumaKetsugan.dll (904704 bytes)
+FILE harmonyrecomp_dllshotSoulFumaKyokotsu.dll (927232 bytes)
+FILE harmonyrecomp_dllshotSoulFumaRyukibi.dll (962048 bytes)
+FILE harmonyrecomp_dllshotSoulFumaSimon.dll (913408 bytes)
+FILE harmonyrecomp_dllshotSubFCaxe.dll (903168 bytes)
+FILE harmonyrecomp_dllshotSubFCcross.dll (903168 bytes)
+FILE harmonyrecomp_dllshotSubFCholywater.dll (911872 bytes)
+FILE harmonyrecomp_dllshotSubFCknife.dll (903168 bytes)
+FILE harmonyrecomp_dllshotSubJavelin.dll (905216 bytes)
+FILE harmonyrecomp_dllSimon.dll (1135616 bytes)
+FILE harmonyrecomp_dllSoma.dll (1193472 bytes)
+FILE harmonyrecomp_dllYoko.dll (1135616 bytes)
+DIR  HoD Editor
+DIR  hodmods
+DIR  logs
+DIR  Research
+FILE rexruntime.dll (12534784 bytes)
+FILE setup.log (118392 bytes)
+FILE TracyClient.dll (246784 bytes)
+
+=== DIRECTORY .setup ===
+Entries: 3; showing at most 200, no recursive listing
+DIR  downloads
+DIR  package
+DIR  toolchain
+
+=== DIRECTORY .setup/package ===
+Entries: 5; showing at most 200, no recursive listing
+FILE .unpacked (27 bytes)
+DIR  python
+FILE release.txt (7 bytes)
+DIR  sdk
+DIR  src
+
+=== DIRECTORY .setup/package/src ===
+Entries: 25; showing at most 200, no recursive listing
+DIR  .github
+FILE .gitignore (548 bytes)
+DIR  assets
+FILE CMakeLists.txt (5238 bytes)
+FILE CMakePresets.json (5713 bytes)
+DIR  generated
+FILE harmonyrecomp.toml (1095 bytes)
+FILE harmonyrecomp_config.toml (4784 bytes)
+FILE harmonyrecomp_config_tu2.toml (5695 bytes)
+FILE harmonyrecomp_dllalucard.toml (387 bytes)
+FILE harmonyrecomp_dllaxearmor.toml (390 bytes)
+FILE harmonyrecomp_dllcharlotte.toml (391 bytes)
+FILE harmonyrecomp_dlljonathan.toml (389 bytes)
+FILE harmonyrecomp_dllshanoa.toml (422 bytes)
+FILE harmonyrecomp_dllsoma.toml (563 bytes)
+FILE harmonyrecomp_manifest.local.toml (24096 bytes)
+FILE harmonyrecomp_manifest.toml (1527 bytes)
+DIR  installer
+FILE LICENSE (2101 bytes)
+DIR  out
+FILE README.md (21104 bytes)
+DIR  scripts
+FILE sdk-pin.txt (96 bytes)
+DIR  server
+DIR  src
+
+=== DIRECTORY .setup/package/build ===
+(not present)
+
+=== DIRECTORY .setup/build ===
+(not present)
+
+=== DIRECTORY build ===
+(not present)
+
+=== DIRECTORY src ===
+(not present)
+
+=== SELECTED FILES AND SHA-256 ===
+harmonyrecomp.exe : size=48153600 SHA256=93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+.setup/package/src/generated/default/harmonyrecomp_recomp.21.cpp : size=2042140 SHA256=8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD
+.setup/package/CMakeLists.txt : not present
+.setup/package/CMakePresets.json : not present
+.setup/package/build/CMakeCache.txt : not present
+.setup/build/CMakeCache.txt : not present
+CMakeLists.txt : not present
+CMakePresets.json : not present
+build/CMakeCache.txt : not present
+
+=== LIMITATIONS ===
+Only selected directories and files were checked. Missing entries do not establish that build files or other installation copies are absent.
+No attempt was made to check loader version, compiler availability, dependencies, source history, or whether rebuilding is supported.

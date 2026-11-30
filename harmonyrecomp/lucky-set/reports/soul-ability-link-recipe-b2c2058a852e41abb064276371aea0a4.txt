@@ -1,0 +1,97 @@
+READ-ONLY SOUL ABILITY EXECUTABLE LINK RECIPE
+No Ninja invocation, compilation, linking, game launch, or intentional installation changes.
+Paths and environment variables can contain personal information.
+UTC: 2026-11-29T20:31:32.7700526Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release
+
+=== INPUT FINGERPRINTS ===
+build.ninja: 1057628 bytes; SHA-256 C4819CC11C034455232258A07B6C7BF42EDF7A1A41FC8E980251302CB4BB7089; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\build.ninja
+rules.ninja: 326057 bytes; SHA-256 0689B09769A90B31E5DB71902146F9DF8EB74989C8EE128BB7FE1632013E9C7B; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\rules.ninja
+CMakeCache.txt: 17365 bytes; SHA-256 F1A96AF7D30E86B45BA05F91C2872EAF9BCD0CB0EB72D581435828A0D7F0F6AC; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeCache.txt
+Installed executable: 48153600 bytes; SHA-256 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B; D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+Existing release executable: 48153600 bytes; SHA-256 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\harmonyrecomp.exe
+Existing dispatcher object: 848845 bytes; SHA-256 EBC1589F0273E79AE575587FA76B953C3093B7B6034184F129A196FA44D03024; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.21.cpp.obj
+Clang++: 101879296 bytes; SHA-256 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+lld-link: 67509760 bytes; SHA-256 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+
+=== COMPLETE HARMONYRECOMP.EXE LINK BLOCKS FROM build.ninja ===
+--- BEGIN LINK BLOCK ---
+build harmonyrecomp.exe: CXX_EXECUTABLE_LINKER__harmonyrecomp_Release CMakeFiles/harmonyrecomp.dir/src/main.cpp.obj CMakeFiles/harmonyrecomp.dir/src/graphics_menu.cpp.obj CMakeFiles/harmonyrecomp.dir/src/notice.cpp.obj CMakeFiles/harmonyrecomp.dir/src/update_check.cpp.obj CMakeFiles/harmonyrecomp.dir/src/saves.cpp.obj CMakeFiles/harmonyrecomp.dir/src/widescreen.cpp.obj CMakeFiles/harmonyrecomp.dir/src/controller_remap.cpp.obj CMakeFiles/harmonyrecomp.dir/src/controls_menu.cpp.obj CMakeFiles/harmonyrecomp.dir/src/online_menu.cpp.obj CMakeFiles/harmonyrecomp.dir/src/crash_log.cpp.obj CMakeFiles/harmonyrecomp.dir/src/dlc.cpp.obj CMakeFiles/harmonyrecomp.dir/src/framerate_fixes.cpp.obj CMakeFiles/harmonyrecomp.dir/src/game_fixes.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/gamesock.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/hooks.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/lobby.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/netplay.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/online.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/sessions.cpp.obj CMakeFiles/harmonyrecomp.dir/src/netplay/udp.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_init.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_register.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/module_registry.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.0.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.1.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.2.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.3.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.4.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.5.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.6.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.7.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.8.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.9.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.10.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.11.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.12.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.13.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.14.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.15.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.16.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.17.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.18.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.19.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.20.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.21.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.22.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.23.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.24.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.25.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.26.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.27.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.28.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.29.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.30.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.31.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.32.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.33.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.34.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.35.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.36.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.37.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.38.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.39.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.40.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.41.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.42.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.43.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.44.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.45.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.46.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.47.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.48.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.49.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.50.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.51.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.52.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.53.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.54.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.55.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.56.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.57.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.58.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.59.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.60.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.61.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.62.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.63.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.64.cpp.obj CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.65.cpp.obj CMakeFiles/harmonyrecomp.dir/D_/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/share/rexglue/windowed_app_main_win.cpp.obj CMakeFiles/harmonyrecomp.dir/D_/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/share/rexglue/rex_app.cpp.obj | D$:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/rexruntime.lib D$:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/spdlog.lib D$:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/fmt.lib D$:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/SDL3-static.lib D$:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/TracyClient.lib || harmonyrecomp_DLL_FCaltair.dll harmonyrecomp_DLL_FCaxe.dll harmonyrecomp_DLL_FCbat.dll harmonyrecomp_DLL_FCbigbat.dll harmonyrecomp_DLL_FCbonep.dll harmonyrecomp_DLL_FCcrow.dll harmonyrecomp_DLL_FCdeath.dll harmonyrecomp_DLL_FCfishman.dll harmonyrecomp_DLL_FCfranc.dll harmonyrecomp_DLL_FCghost.dll harmonyrecomp_DLL_FClance.dll harmonyrecomp_DLL_FCmeduhead.dll harmonyrecomp_DLL_FCmedusa.dll harmonyrecomp_DLL_FCmummy.dll harmonyrecomp_DLL_FCnomi.dll harmonyrecomp_DLL_FCpanther.dll harmonyrecomp_DLL_FCredskl.dll harmonyrecomp_DLL_FCskl.dll harmonyrecomp_DLL_FCwhitedra.dll harmonyrecomp_DLL_FCzombi.dll harmonyrecomp_DLL_FcDraPet.dll harmonyrecomp_DLL_FcDracula.dll harmonyrecomp_DLL_FcGuillotine.dll harmonyrecomp_DLL_FuDokugan.dll harmonyrecomp_DLL_FuFugubara.dll harmonyrecomp_DLL_FuHannya.dll harmonyrecomp_DLL_FuHbsr.dll harmonyrecomp_DLL_FuHiguruma.dll harmonyrecomp_DLL_FuHisyouka.dll harmonyrecomp_DLL_FuKetsugan.dll harmonyrecomp_DLL_FuKyokotsu.dll harmonyrecomp_DLL_FuRyukibi.dll harmonyrecomp_DLL_FuSimon.dll harmonyrecomp_DLL_PSanfauglir.dll harmonyrecomp_DLL_PSberrigan.dll harmonyrecomp_DLL_PSfishh.dll harmonyrecomp_DLL_PSgaibon.dll harmonyrecomp_DLL_PSkillerf.dll harmonyrecomp_DLL_PSukobach.dll harmonyrecomp_DLL_PsBeel.dll harmonyrecomp_DLL_Region.dll harmonyrecomp_DLL_Ryukotsu.dll harmonyrecomp_dllAlucard.dll harmonyrecomp_dllAxeArmor.dll harmonyrecomp_dllCharlotte.dll harmonyrecomp_dllFuma.dll harmonyrecomp_dllJonathan.dll harmonyrecomp_dllJulius.dll harmonyrecomp_dllMaria.dll harmonyrecomp_dllRichter.dll harmonyrecomp_dllShanoa.dll harmonyrecomp_dllSimon.dll harmonyrecomp_dllSoma.dll harmonyrecomp_dllYoko.dll harmonyrecomp_dllshotFCaxe.dll harmonyrecomp_dllshotFCbone.dll harmonyrecomp_dllshotFCcurseexpl.dll harmonyrecomp_dllshotFCfireball.dll harmonyrecomp_dllshotFCgshuriken.dll harmonyrecomp_dllshotFChadouken.dll harmonyrecomp_dllshotFCmdaiko.dll harmonyrecomp_dllshotFCvkshot.dll harmonyrecomp_dllshotFcDraFire.dll harmonyrecomp_dllshotFcDraMaku.dll harmonyrecomp_dllshotFumaRyukotsushot.dll harmonyrecomp_dllshotFumaRyukotsusoul.dll harmonyrecomp_dllshotGlyphAcerbatus.dll harmonyrecomp_dllshotGlyphDextroCustos.dll harmonyrecomp_dllshotGlyphGlobus.dll harmonyrecomp_dllshotGlyphLuminatio.dll harmonyrecomp_dllshotGlyphSinestroCustos.dll harmonyrecomp_dllshotLearningFCdeath.dll harmonyrecomp_dllshotPSanfsoul.dll harmonyrecomp_dllshotPSberriganshot.dll harmonyrecomp_dllshotPSberrigansoul.dll harmonyrecomp_dllshotPSfishhshot.dll harmonyrecomp_dllshotPSfishhsoul.dll harmonyrecomp_dllshotPSgaibonshot.dll harmonyrecomp_dllshotPSgaibonsoul.dll harmonyrecomp_dllshotPSkillerfsoul.dll harmonyrecomp_dllshotPSukobachfire.dll harmonyrecomp_dllshotPsBeelShot.dll harmonyrecomp_dllshotPsBeelSoul.dll harmonyrecomp_dllshotRegionFire.dll harmonyrecomp_dllshotRegionHuman.dll harmonyrecomp_dllshotRegionLaser.dll harmonyrecomp_dllshotSoulFCaltair.dll harmonyrecomp_dllshotSoulFCbat.dll harmonyrecomp_dllshotSoulFCbigbat.dll harmonyrecomp_dllshotSoulFCbone.dll harmonyrecomp_dllshotSoulFCcrow.dll harmonyrecomp_dllshotSoulFCdeath.dll harmonyrecomp_dllshotSoulFCdracula.dll harmonyrecomp_dllshotSoulFCfishman.dll harmonyrecomp_dllshotSoulFCghost.dll harmonyrecomp_dllshotSoulFClance.dll harmonyrecomp_dllshotSoulFCmedusa.dll harmonyrecomp_dllshotSoulFCmummy.dll harmonyrecomp_dllshotSoulFCnomi.dll harmonyrecomp_dllshotSoulFCpanther.dll harmonyrecomp_dllshotSoulFCwhitedra.dll harmonyrecomp_dllshotSoulFCzombi.dll harmonyrecomp_dllshotSoulFumaDokugan.dll harmonyrecomp_dllshotSoulFumaFugubara.dll harmonyrecomp_dllshotSoulFumaHannya.dll harmonyrecomp_dllshotSoulFumaHiguruma.dll harmonyrecomp_dllshotSoulFumaHisyouka.dll harmonyrecomp_dllshotSoulFumaKetsugan.dll harmonyrecomp_dllshotSoulFumaKyokotsu.dll harmonyrecomp_dllshotSoulFumaRyukibi.dll harmonyrecomp_dllshotSoulFumaSimon.dll harmonyrecomp_dllshotSubFCaxe.dll harmonyrecomp_dllshotSubFCcross.dll harmonyrecomp_dllshotSubFCholywater.dll harmonyrecomp_dllshotSubFCknife.dll harmonyrecomp_dllshotSubJavelin.dll
+  FLAGS = -O3 -DNDEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrt
+  LINK_FLAGS = -Xlinker /subsystem:windows  -Xlinker /MAP:harmonyrecomp.map -fuse-ld=lld-link
+  LINK_LIBRARIES = D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/rexruntime.lib  -lws2_32.lib  -liphlpapi.lib  -lwinmm.lib  -lwinhttp.lib  -lshell32.lib  D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/spdlog.lib  D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/fmt.lib  D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/SDL3-static.lib  -lkernel32.lib  -luser32.lib  -lgdi32.lib  -limm32.lib  -lole32.lib  -loleaut32.lib  -lversion.lib  -luuid.lib  -ladvapi32.lib  -lsetupapi.lib  -lhid.lib  -ldinput8.lib  D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/TracyClient.lib  -lws2_32.lib  -ldbghelp.lib  -ldxgi.lib  -ldxguid.lib  -lwinmm.lib  -lshell32.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -loldnames
+  OBJECT_DIR = CMakeFiles\harmonyrecomp.dir
+  POST_BUILD = C:\Windows\system32\cmd.exe /C "cd /D D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release && D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\cmake\bin\cmake.exe -E copy_if_different D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/bin/rexruntime.dll D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/bin/TracyClient.dll D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release"
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\harmonyrecomp.dir\
+  TARGET_FILE = harmonyrecomp.exe
+  TARGET_IMPLIB = harmonyrecomp.lib
+  TARGET_PDB = harmonyrecomp.pdb
+  RSP_FILE = CMakeFiles\harmonyrecomp.rsp
+--- END LINK BLOCK ---
+Link blocks found: 1
+
+=== CORRESPONDING RULE DEFINITIONS FROM rules.ninja ===
+--- BEGIN RULE CXX_EXECUTABLE_LINKER__harmonyrecomp_Release ---
+rule CXX_EXECUTABLE_LINKER__harmonyrecomp_Release
+  command = C:\Windows\system32\cmd.exe /C "$PRE_LINK && D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe -nostartfiles -nostdlib $FLAGS $LINK_FLAGS @$RSP_FILE -o $TARGET_FILE -Xlinker /MANIFEST:EMBED -Xlinker /implib:$TARGET_IMPLIB -Xlinker /pdb:$TARGET_PDB -Xlinker /version:0.0  $MANIFESTS && $POST_BUILD"
+  description = Linking CXX executable $TARGET_FILE
+  rspfile = $RSP_FILE
+  rspfile_content = $in $LINK_PATH $LINK_LIBRARIES
+  restat = $RESTAT
+--- END RULE ---
+Rule CXX_EXECUTABLE_LINKER__harmonyrecomp_Release: 1 definition(s)
+
+=== SELECTED CMAKE CACHE ENTRIES ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:STRING=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/toolchain/llvm/bin/clang++.exe
+CMAKE_CXX_COMPILER_AR:FILEPATH=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/toolchain/llvm/bin/llvm-ar.exe
+CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS:FILEPATH=CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND
+CMAKE_CXX_COMPILER_RANLIB:FILEPATH=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/toolchain/llvm/bin/llvm-ranlib.exe
+CMAKE_CXX_STANDARD_LIBRARIES:STRING=-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 -loldnames
+CMAKE_EXE_LINKER_FLAGS:STRING=
+CMAKE_EXE_LINKER_FLAGS_DEBUG:STRING=
+CMAKE_EXE_LINKER_FLAGS_MINSIZEREL:STRING=
+CMAKE_EXE_LINKER_FLAGS_RELEASE:STRING=
+CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+CMAKE_LINKER:FILEPATH=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/toolchain/llvm/bin/lld-link.exe
+CMAKE_MAKE_PROGRAM:FILEPATH=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/toolchain/ninja/ninja.exe
+CMAKE_PREFIX_PATH:UNINITIALIZED=D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk
+CMAKE_RC_COMPILER:FILEPATH=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/toolchain/llvm/bin/llvm-rc.exe
+CMAKE_RC_FLAGS:STRING=
+CMAKE_RC_FLAGS_DEBUG:STRING=
+CMAKE_RC_FLAGS_MINSIZEREL:STRING=
+CMAKE_RC_FLAGS_RELEASE:STRING=
+CMAKE_RC_FLAGS_RELWITHDEBINFO:STRING=
+REXSDK_DIR:PATH=
+REXSDK_VERSION:STRING=
+rexglue_DIR:PATH=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/cmake/rexglue
+CMAKE_CXX_COMPILER-ADVANCED:INTERNAL=1
+CMAKE_CXX_COMPILER_AR-ADVANCED:INTERNAL=1
+CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-ADVANCED:INTERNAL=1
+CMAKE_CXX_COMPILER_RANLIB-ADVANCED:INTERNAL=1
+CMAKE_CXX_STANDARD_LIBRARIES-ADVANCED:INTERNAL=1
+CMAKE_EXE_LINKER_FLAGS-ADVANCED:INTERNAL=1
+CMAKE_EXE_LINKER_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+CMAKE_EXE_LINKER_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+CMAKE_EXE_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+CMAKE_HOME_DIRECTORY:INTERNAL=D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src
+CMAKE_LINKER-ADVANCED:INTERNAL=1
+CMAKE_MAKE_PROGRAM-ADVANCED:INTERNAL=1
+CMAKE_RC_COMPILER-ADVANCED:INTERNAL=1
+CMAKE_RC_COMPILER_WORKS:INTERNAL=1
+CMAKE_RC_FLAGS-ADVANCED:INTERNAL=1
+CMAKE_RC_FLAGS_DEBUG-ADVANCED:INTERNAL=1
+CMAKE_RC_FLAGS_MINSIZEREL-ADVANCED:INTERNAL=1
+CMAKE_RC_FLAGS_RELEASE-ADVANCED:INTERNAL=1
+CMAKE_RC_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
+
+=== CURRENT SHELL LIBRARY ENVIRONMENT (not proof of original build environment) ===
+LIB=(unset)
+LIBPATH=(unset)
+INCLUDE=(unset)
+VCToolsInstallDir=(unset)
+WindowsSdkDir=(unset)
+WindowsSDKVersion=(unset)

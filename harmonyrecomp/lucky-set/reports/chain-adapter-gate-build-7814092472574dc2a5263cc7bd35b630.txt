@@ -1,0 +1,53 @@
+BUILD ONLY. Compiler and linker execute; generated test executable does not.
+No game, loader, proxy, chain, generated test binary or plugin is launched or loaded.
+All IDs, target ranges, expected bytes, conflict claims and callbacks are synthetic.
+No real loader state, mod package, game memory, patching or save is accessed.
+This is not an installable framework, game test, production API or security sandbox.
+UTC: 2026-11-30T14:30:04.6182381Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-adapter-gate-build-7814092472574dc2a5263cc7bd35b630
+Builder SHA-256: 86BEC8C570686AAFFF58517AF9DA3D13915BC3AEBCC642ECC9C103EE7E46D9BD
+game path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll
+proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+rex path: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll
+rex SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+compiler path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+compiler SHA-256 before: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+linker path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+linker SHA-256 before: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+Only the named inputs are fingerprinted; the loader executable and other files are not checked.
+Game-root dxgi.chain.dll exists before: False
+
+=== compile-adapter-gate ===
+Exit code: 0
+--- compile-adapter-gate.stdout.txt ---
+
+--- compile-adapter-gate.stderr.txt ---
+
+
+=== link-adapter-gate ===
+Exit code: 0
+--- link-adapter-gate.stdout.txt ---
+
+--- link-adapter-gate.stderr.txt ---
+
+SHA-256 mock-adapter-gate.c: 3D5C783169E905FEABF2D7361323E17A59112E29A560E71FFBF6DDD385731CC7
+SHA-256 mock-adapter-gate.obj: 69C1AFC6372698F3F3C0F8629779FB284A094059A69BB2827A5EF46410587E70
+SHA-256 mock-adapter-gate.exe: C154957ED7AA33BFB3B1A592146AF3701612FCCFA6F626D1831FE59FACE41E2B
+Compile and link completed. No generated code was run.
+Do not run the executable directly or install it; a separate reviewed runner is required.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game unchanged: True
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy unchanged: True
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex unchanged: True
+compiler SHA-256 after: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+compiler unchanged: True
+linker SHA-256 after: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+linker unchanged: True
+Game-root dxgi.chain.dll exists after: False
+BUILD CHECKS PASSED: compile/link only; runtime checks have not run.

@@ -1,0 +1,37 @@
+MP Selector 6 Test: static output inspection; NOT runtime or save-safety validation
+Selected package folder: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61
+Package number inferred from folder and filenames: 61
+Clean base SHA-256: E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Selection is manual: files could be stale or from another mod. Verify active loader entry separately.
+Expected file +0x22 selector: 0006; +0x24 mask: 00000FFF; +0x40 magnitude: 0003. Matched variants should differ only at selector byte +0x23.
+
+Table: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\item\guardset_dlc61.dat
+Table bytes: 98; SHA-256: FE507DBF04BBE346E65BF6197F43CD564CDFDFC27D696CF5125D5031DBDC40FD
+Exact expected table: True; differing common bytes: 0; expected length: 98
+0000: 47 55 52 44 00 00 00 01 00 00 00 01 00 00 00 FA
+0010: 00 00 00 00 00 00 00 00 00 00 00 00 00 CB 00 01
+0020: 00 02 00 06 00 00 0F FF 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0040: 00 03 00 00 00 00 00 00 00 00 00 63 00 07 00 07
+0050: 00 07 00 0A 00 8C 00 00 04 D2 00 00 00 04 00 01
+0060: 00 D2
+
+English bank: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\text\textres61_en.txrc
+Bank bytes: 144; SHA-256: 689E3640DA93321FC670EDD731BF6B07E3D4AD69762A42975DAF577CA740F668
+Matches earlier clone-probe bank hash: False
+Bank magic: TXRC
+Hex prefix (up to 128 bytes); this does not decode or validate strings:
+0000: 54 58 52 43 CD CF 71 3D 00 00 00 01 00 00 00 20
+0010: 00 00 00 30 00 00 00 40 00 00 00 50 00 00 00 00
+0020: 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 01
+0040: 03 80 00 00 09 00 00 0E 00 00 00 00 00 00 00 00
+0050: EE 6C 1E B4 1C 08 69 96 FD 3C 95 90 F4 44 77 AC
+0060: 1D 0A 63 C3 C1 2B 89 9D EA 48 06 85 31 43 77 FB
+0070: C3 2D AD B8 0D 61 3A DF 3A 3A 89 F3 E6 5F BC BE
+
+Manifest requests group 2 index 0: MP Test Effect
+Manifest requests group 3 index 0: Experimental MP recovery comparison.
+The bank was not decoded. Hash, existence and magic do not prove requested strings or runtime resolution.
+English only; no other language banks are included.
+No check here proves package registration, conflict absence, shop behavior, character masks, or save safety.

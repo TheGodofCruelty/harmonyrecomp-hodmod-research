@@ -1,0 +1,37 @@
+{
+ "charlotte-triple-jump": {
+  "enabled": true,
+  "order": 0
+ },
+ "charlotte-jump-kick": {
+  "enabled": true,
+  "order": 1
+ },
+ "cotm-enemies": {
+  "enabled": true,
+  "order": 2
+ },
+ "familiars": {
+  "enabled": true,
+  "order": 3
+ },
+ "glyphs": {
+  "enabled": true,
+  "order": 4
+ },
+ "nathan": {
+  "enabled": true,
+  "order": 5
+ },
+ "shield-rod": {
+  "enabled": true,
+  "order": 6
+ },
+ "collision-shapes": {
+  "order": 8
+ },
+ "sound-heap": {
+  "order": 7,
+  "enabled": true
+ }
+}

@@ -1,0 +1,8 @@
+Lucky builder probe: read-only inspection of generated files
+Loader data: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data
+Search: guardset_dlc*.dat containing 11 22 33 44 55 66 77 88.
+A missing match can mean the loader has not generated output, or writes it elsewhere.
+This cannot establish item text lookup or in-game safety.
+
+Guard table candidates scanned: 4; probe marker matches: 0
+Current base guardset SHA-256: E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050

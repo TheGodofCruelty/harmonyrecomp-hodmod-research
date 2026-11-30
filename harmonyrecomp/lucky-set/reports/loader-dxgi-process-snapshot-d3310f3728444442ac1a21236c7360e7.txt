@@ -1,0 +1,28 @@
+READ-ONLY LOADER/GAME PROCESS AND MODULE SNAPSHOT.
+No process is launched; no target DLL is loaded or injected by this script.
+Results are point-in-time observations, not a launch trace or proof of who loaded a DLL.
+File hashes are of current disk files, not verified in-memory module bytes.
+Only selected process and module names are inspected; missing or inaccessible entries are not proof of absence.
+No command lines or environment variables are intentionally recorded.
+UTC: 2026-11-30T09:03:34.2146653Z
+Current directory: D:\Games\Retro\Recompiles\harmonyrecomp
+64-bit Windows: True; 64-bit PowerShell: True
+
+=== Selected game-root files ===
+  Game executable path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+  Disk size: 48153600 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+  Game-root proxy candidate path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll
+  Disk size: 883712 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+  Game-root chain candidate path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.chain.dll
+  Disk file not found or not a regular file; no hash.
+
+=== Selected process snapshot ===
+CIM process list and module lists are gathered at different times; processes can exit or change.
+Matching selected process count: 0; harmonyrecomp.exe count: 0
+No process named harmonyrecomp.exe was visible in this snapshot; no game module list was inspected.
+No selected loader or game process names were visible. Other loader process names are not searched.
+
+SNAPSHOT FINISHED. Review access errors, timing and individual process/module results.
+This does not trace DXGI exports, calls, loader initialization, mod activation, or all process names.

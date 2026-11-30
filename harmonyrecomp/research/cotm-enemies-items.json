@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "type": 6,
+   "index": 116,
+   "name": {
+    "de": "Poison Worm",
+    "en": "Poison Worm",
+    "es": "Poison Worm",
+    "fr": "Poison Worm",
+    "it": "Poison Worm",
+    "ja": "Poison Worm"
+   }
+  },
+  {
+   "type": 6,
+   "index": 117,
+   "name": {
+    "de": "Zerberus",
+    "en": "Cerberus",
+    "es": "Cerbero",
+    "fr": "Cerbère",
+    "it": "Cerbero",
+    "ja": "ケルベロス"
+   }
+  },
+  {
+   "type": 6,
+   "index": 118,
+   "name": {
+    "de": "Skelettbomber",
+    "en": "Skeleton Bomber",
+    "es": "Esqueleto bombardero",
+    "fr": "Squelette bombardier",
+    "it": "Scheletro bombarolo",
+    "ja": "スケルトンボマー"
+   }
+  },
+  {
+   "type": 8,
+   "index": 26,
+   "name": {
+    "de": "Blitzkugel",
+    "en": "Lightning Orb",
+    "es": "Orbe de rayos",
+    "fr": "Orbe de foudre",
+    "it": "Sfera fulminante",
+    "ja": "ライトニングオーブ"
+   }
+  }
+ ]
+}

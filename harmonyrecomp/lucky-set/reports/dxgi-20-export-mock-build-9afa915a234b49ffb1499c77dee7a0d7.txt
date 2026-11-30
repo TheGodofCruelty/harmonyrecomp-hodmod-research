@@ -1,0 +1,68 @@
+BUILD ONLY: compiler and linker run; no generated binary, proxy, game, system DXGI or loader is loaded or executed.
+DANGER: mock exports are not DXGI-compatible, even though their names and ordinals resemble DXGI.
+No loader/game test, real forwarding, signature/ABI verification, or .hodmod integration is performed.
+UTC: 2026-11-30T10:12:21.3568819Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-20-export-mock-build-9afa915a234b49ffb1499c77dee7a0d7
+Proxy disk SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game disk SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+RexRuntime disk SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Compiler path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Linker path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+Linker SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+
+=== compile-mock ===
+Exit code: 0
+--- compile-mock.stdout.txt ---
+
+--- compile-mock.stderr.txt ---
+
+
+=== link-mock ===
+Exit code: 0
+--- link-mock.stdout.txt ---
+
+--- link-mock.stderr.txt ---
+
+SHA-256 mock-chain.c: 406056AA14BAA070BD5C6546782A6B8A1A2418C81B9AB9C4D39872671D40456B
+SHA-256 mock-chain.def: 2822C8ED0D6ADEFE35940457B2CCD96007E4253CC0CC4C0A02D3108BD30781DA
+SHA-256 mock-chain.obj: B8483F1FCEDC0D331AA9E01D2DA9E22BC426B4316804A640B8C8E7A4E2AD11FB
+SHA-256 dxgi.chain.dll: CC5C3BD3C8C071A065CD8FBF0695EBA3150D822906D18AFFB7023FB57727FEDC
+SHA-256 mock-chain.lib: 59E28AAE4849414F52346A49E9A279A4074854635B3CF8813E5F9F7B0F625E57
+
+=== Offline generated mock PE inspection ===
+Mock parsed SHA-256: CC5C3BD3C8C071A065CD8FBF0695EBA3150D822906D18AFFB7023FB57727FEDC
+PE x64 DLL; entry RVA 0x0; ordinary import RVA 0x0, size 0
+Export ordinal base: 1; function slots: 20; named exports: 20
+  ordinal  1: ApplyCompatResolutionQuirking; RVA 0x00001000; source sentinel 0x484F4401
+  ordinal  2: CompatString; RVA 0x00001010; source sentinel 0x484F4402
+  ordinal  3: CompatValue; RVA 0x00001020; source sentinel 0x484F4403
+  ordinal  4: DXGIDumpJournal; RVA 0x00001030; source sentinel 0x484F4404
+  ordinal  5: PIXBeginCapture; RVA 0x00001040; source sentinel 0x484F4405
+  ordinal  6: PIXEndCapture; RVA 0x00001050; source sentinel 0x484F4406
+  ordinal  7: PIXGetCaptureState; RVA 0x00001060; source sentinel 0x484F4407
+  ordinal  8: SetAppCompatStringPointer; RVA 0x00001070; source sentinel 0x484F4408
+  ordinal  9: UpdateHMDEmulationStatus; RVA 0x00001080; source sentinel 0x484F4409
+  ordinal 10: CreateDXGIFactory; RVA 0x00001090; source sentinel 0x484F440A
+  ordinal 11: CreateDXGIFactory1; RVA 0x000010A0; source sentinel 0x484F440B
+  ordinal 12: CreateDXGIFactory2; RVA 0x000010B0; source sentinel 0x484F440C
+  ordinal 13: DXGID3D10CreateDevice; RVA 0x000010C0; source sentinel 0x484F440D
+  ordinal 14: DXGID3D10CreateLayeredDevice; RVA 0x000010D0; source sentinel 0x484F440E
+  ordinal 15: DXGID3D10GetLayeredDeviceSize; RVA 0x000010E0; source sentinel 0x484F440F
+  ordinal 16: DXGID3D10RegisterLayers; RVA 0x000010F0; source sentinel 0x484F4410
+  ordinal 17: DXGIDeclareAdapterRemovalSupport; RVA 0x00001100; source sentinel 0x484F4411
+  ordinal 18: DXGIDisableVBlankVirtualization; RVA 0x00001110; source sentinel 0x484F4412
+  ordinal 19: DXGIGetDebugInterface1; RVA 0x00001120; source sentinel 0x484F4413
+  ordinal 20: DXGIReportAdapterConfiguration; RVA 0x00001130; source sentinel 0x484F4414
+PASS: PE export metadata has the expected 20 case-sensitive name/ordinal pairs and distinct non-forwarded file-backed targets.
+Source sentinels are expectations only: machine code and runtime behavior were not validated.
+BUILD AND METADATA INSPECTION SUCCEEDED. No mock binary or game code was executed.
+Keep the mock in Research; a separate, reviewed test host/runner would be needed for dispatch tests.
+Proxy disk SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Proxy unchanged: True
+Game disk SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game unchanged: True
+RexRuntime disk SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+RexRuntime unchanged: True
+Game-root chain exists after: False

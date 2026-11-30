@@ -1,0 +1,25 @@
+WITH-CHAIN CONTROL: the game-named executable is a test host, not the game.
+This runs the copied REAL proxy and dummy DLL; it is not an OS security sandbox.
+Dummy chain does not forward DXGI. NEVER install it in the game root.
+Control directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-game-name-control-767bb134089a4a61ba71819f7ed9a0c3\with-chain
+Test host SHA-256: 7234A15C879B1D217FF9A9D94548895224B56AA5B4B3FF1ABE3944C9EF74A4E0
+Copied and game-root proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Dummy chain SHA-256: 848D578B00EA39333146E9CCB5B5B3AAF0D620BC59E959A9FAB9A64814295630
+Game-root executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+With-chain directory has only the checked host, proxy and dummy chain.
+Starting the test host. Timeout: 20 seconds.
+Timed out: False
+Exit code: 0
+--- stdout ---
+Sandbox host: loading copied proxy. This executes proxy initialization.
+Copied proxy loaded. Checking whether it loaded the dummy chain.
+PASS: proxy loaded the sandbox chain and ProbePing returned the expected value.
+This does NOT test DXGI forwarding, the game, hooks, or .hodmod activation.
+
+--- stderr ---
+
+Review output, exit code, timeout and crashes separately; this is not a game test.
+A marker pass does not test DXGI forwarding, game compatibility, hooks or mod activation.
+Game-root proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root chain exists after: False

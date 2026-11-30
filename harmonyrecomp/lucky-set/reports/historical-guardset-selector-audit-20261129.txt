@@ -1,0 +1,52 @@
+Historical guardset selector audit; read-only reconstruction, 2026-11-29
+Source: harmonyrecomp/BASE_ASSET_EXPORTS.md, guardset.dat.hex.txt section
+Source is a historical text export, not a live installation check.
+Each hex line offset was checked contiguous; reconstructed asset SHA-256 matched the archived expected hash.
+Reconstructed bytes=18038; lines=1128; SHA-256=E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Header magic=GURD version=1 count=231 first=0; length=20+78*count
+Interpretation: hypothetical row start 20+78*ordinal; selector is BE u16 at row+14, magnitude BE signed i16 at row+44.
+The 20-byte model and global index labels are candidates; source/runtime pointer mapping is not established.
+
+Selector histogram (selector: row count):
+0: 193
+1: 2
+2: 1
+3: 1
+4: 1
+5: 1
+6: 3
+9: 1
+10: 1
+11: 1
+12: 1
+13: 1
+14: 1
+15: 1
+17: 2
+18: 1
+19: 1
+21: 1
+23: 1
+24: 1
+25: 1
+26: 1
+27: 1
+28: 1
+29: 1
+30: 1
+32: 1
+33: 1
+34: 1
+35: 1
+36: 1
+37: 1
+41: 1
+42: 1
+43: 1
+
+Every row with selector 10 or 26 (ordinal, candidate index, file offset, selector, signed magnitude):
+82, 82, 0x1910, 10, 1
+132, 132, 0x284C, 26, 10
+
+No assertions about live assets, official DLC, DLC archives, enabled overlays, other mods, runtime behavior, unused selectors, or safety.
+Algorithm: verify contiguous hex offsets and hash; parse version/count/first BE at +4/+8/+12; for i in 0..count-1 read BE u16 at 20+78*i+14 and signed BE i16 at +44.

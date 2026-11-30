@@ -1,0 +1,98 @@
+BUILD ONLY. Compiler and linker execute; generated host and plugins do not.
+No game, loader, proxy, chain or generated binary is launched or loaded.
+Fixtures are hard-coded and synthetic; no real loader state or .hodmod is read.
+This is not a DXGI chain, production plugin API, game test or security sandbox.
+UTC: 2026-11-30T14:11:45.3849132Z
+Working root: D:\Games\Retro\Recompiles\harmonyrecomp
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-plugin-mock-build-6df8860619f343b081d6f6008103db57
+game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+rex SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Game-root dxgi.chain.dll exists before: False
+Only the selected game, proxy and Rex files are fingerprinted. The loader executable path is not checked.
+Compiler: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Linker: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+Linker SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+Builder SHA-256: A17971769E38D491D0F9B8C9BE68D0843BB302FD377FCEC92DBCB44AEF86B561
+
+=== compile-good ===
+Exit code: 0
+--- compile-good.stdout.txt ---
+
+--- compile-good.stderr.txt ---
+
+
+=== link-good ===
+Exit code: 0
+--- link-good.stdout.txt ---
+
+--- link-good.stderr.txt ---
+
+SHA-256 mock-plugin-good.c: 97D8FE93F3439B70B3635AC079E475C78DF420C383BA4277B85AC2F26BBEBB8D
+SHA-256 mock-plugin-good.obj: D1210DBED6E54F9FD46E7072F5AAE55A32C3E2DA57BEB2A561460D5A190AFDA5
+SHA-256 mock-plugin-good.dll: 03EFDA56930614E8DAFA8AF110171D0C9B666218C59EBAA1F6DA5EF4ACD0CF4B
+SHA-256 mock-plugin-good.lib: 078F019223D0C28B3D0872B5C1E87D6948774786BE9F9847C79B4E31CBC73A9C
+
+=== compile-bad-abi ===
+Exit code: 0
+--- compile-bad-abi.stdout.txt ---
+
+--- compile-bad-abi.stderr.txt ---
+
+
+=== link-bad-abi ===
+Exit code: 0
+--- link-bad-abi.stdout.txt ---
+
+--- link-bad-abi.stderr.txt ---
+
+SHA-256 mock-plugin-bad-abi.c: 71DCD4EF4B14AD62F55FA9C37E7029DF871FB31D98EBA42B4A89C4EB491AD9D5
+SHA-256 mock-plugin-bad-abi.obj: FB4A07F8D9CA68AB387608A2CA5C586F6A3EAC68D3BBCA55A329D748DFF7416E
+SHA-256 mock-plugin-bad-abi.dll: FE85B2B5E23028340E9DBDA522D145DCD69618E78B627CAD4C8C4B4EEDA67DEA
+SHA-256 mock-plugin-bad-abi.lib: 6560CFD3C38D00EAB2331106F72F6A951A6D2A609A572F2E5327AB87AF9882C3
+
+=== compile-bad-id ===
+Exit code: 0
+--- compile-bad-id.stdout.txt ---
+
+--- compile-bad-id.stderr.txt ---
+
+
+=== link-bad-id ===
+Exit code: 0
+--- link-bad-id.stdout.txt ---
+
+--- link-bad-id.stderr.txt ---
+
+SHA-256 mock-plugin-bad-id.c: E8746EA505B10E4B9D3F34D773725DCF71627B01E67515396C98E839AD55EEB9
+SHA-256 mock-plugin-bad-id.obj: 0F901D09E171A24F0BBCC9782F062880FAD851FAEB53020BDD9505A5EED856CA
+SHA-256 mock-plugin-bad-id.dll: 342B79DDF70212C8D0E7D75D4547FB0DF6CE43B432E6F3D1F5CDA75E2D37524B
+SHA-256 mock-plugin-bad-id.lib: 1395FC9B0D04143D322E65D8AEA137FC51B9DD4BF5B0D4E204A4AF161F54DE74
+
+=== compile-host ===
+Exit code: 0
+--- compile-host.stdout.txt ---
+
+--- compile-host.stderr.txt ---
+
+
+=== link-host ===
+Exit code: 0
+--- link-host.stdout.txt ---
+
+--- link-host.stderr.txt ---
+
+SHA-256 mock-api.h: 9FEF01CD2A3660B3477ADD7CBC896EE56FFD65C435BFB3912E7C528757414BBA
+SHA-256 mock-host.c: E4DD03BA22F6346039C795252C672679875329109A9CC587A97CDD8D107B849E
+SHA-256 mock-host.obj: 43E8E8D85907E2CDC4407254771CD1E3B7939C20F9E8A97068F3936D892A7524
+SHA-256 mock-plugin-host.exe: 13A01A0436B8F6868F28F77118B536E69F9F35A8C36E629EB7C2E7C71C2B8354
+BUILD SUCCEEDED. No generated code was run. No runtime or loader compatibility has been established.
+Keep these test artifacts out of the game installation. Do not run the host directly.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game unchanged: True
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy unchanged: True
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex unchanged: True
+Game-root dxgi.chain.dll exists after: False

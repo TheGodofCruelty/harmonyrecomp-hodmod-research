@@ -1,0 +1,87 @@
+﻿Map: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.map
+Search: shop, store, buy, sell, purchase, merchant
+
+=== First 25 lines: map format ===
+1:  harmonyrecomp
+2: 
+3:  Timestamp is 6b0aa572 (Sat Nov 28 10:57:06 2026)
+4: 
+5:  Preferred load address is 0000000140000000
+6: 
+7:  Start         Length     Name                   Class
+8:  0001:00000000 02c262a8H .text                   CODE
+9:  0001:02c262b0 0000000cH .text$di                CODE
+10:  0001:02c262c0 00004a42H .text$mn                CODE
+11:  0001:02c2ad10 00000036H .text$mn$00             CODE
+12:  0001:02c2ad50 0000003eH .text$x                 CODE
+13:  0001:02c2ad90 00000061H .text$yd                CODE
+14:  0002:00000000 0001b100H .rdata                  DATA
+15:  0002:0001b100 00000028H .rdata$T                DATA
+16:  0002:0001b128 00000074H .rdata$r                DATA
+17:  0002:00022a10 00000038H .00cfg                  DATA
+18:  0002:00022a48 00000008H .CRT$XCA                DATA
+19:  0002:00022a50 00000008H .CRT$XCAA               DATA
+20:  0002:00022a58 00000008H .CRT$XCL                DATA
+21:  0002:00022a60 00000058H .CRT$XCU                DATA
+22:  0002:00022ab8 00000008H .CRT$XCZ                DATA
+23:  0002:00022ac0 00000008H .CRT$XIA                DATA
+24:  0002:00022ac8 00000008H .CRT$XIAA               DATA
+25:  0002:00022ad0 00000008H .CRT$XIAC               DATA
+
+=== Matching lines ===
+1091:  0001:00047800       ?StorePeers@OnlineTab@harmony@@AEAAXXZ 0000000140048800     online_menu.cpp.obj
+71265:  0001:02c2afc0       ?CheckStore@MMIOHandler@runtime@rex@@QEAA_NII@Z 0000000142c2bfc0     rexruntime:rexruntime.dll
+71392:  0001:02c2b7b0       ?XamUserCheckPrivilege_entry@xam@kernel@rex@@YAIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@3@@Z 0000000142c2c7b0     rexruntime:rexruntime.dll
+71395:  0001:02c2b7e0       ?XamUserGetXUID_entry@xam@kernel@rex@@YAHIIV?$MappedPtr@U?$endian_store@_K$00@rex@@@3@@Z 0000000142c2c7e0     rexruntime:rexruntime.dll
+75365:  0002:00020976       ??_C@_0FO@MKMBNPAA@To?5restore?5a?5backup?0?5quit?5the?5ga@ 0000000142c4e976     graphics_menu.cpp.obj
+75659:  0002:00024230       __imp_?CheckStore@MMIOHandler@runtime@rex@@QEAA_NII@Z 0000000142c52230     rexruntime:rexruntime.dll
+75786:  0002:00024628       __imp_?XamUserCheckPrivilege_entry@xam@kernel@rex@@YAIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@3@@Z 0000000142c52628     rexruntime:rexruntime.dll
+75789:  0002:00024640       __imp_?XamUserGetXUID_entry@xam@kernel@rex@@YAHIIV?$MappedPtr@U?$endian_store@_K$00@rex@@@3@@Z 0000000142c52640     rexruntime:rexruntime.dll
+77552:  0001:000479d0       ?dtor$27@?0??StorePeers@OnlineTab@harmony@@AEAAXXZ@4HA 00000001400489d0     online_menu.cpp.obj
+77842:  0001:0005d1e0       ??$HostToGuestFunction@$MP6AHIIV?$MappedPtr@U?$endian_store@_K$00@rex@@@rex@@@Z1?XamUserGetXUID@?A0x40B6F4EE@netplay@harmony@@YAHII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 000000014005e1e0     hooks.cpp.obj
+77844:  0001:0005d3b0       ??$HostToGuestFunction@$MP6AIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XamUserCheckPrivilege@?A0x40B6F4EE@netplay@harmony@@YAIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 000000014005e3b0     hooks.cpp.obj
+77845:  0001:0005d440       ??$HostToGuestFunction@$MP6AIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XamSessionCreateHandle@?A0x40B6F4EE@netplay@harmony@@YAI0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 000000014005e440     hooks.cpp.obj
+77846:  0001:0005d4c0       ??$HostToGuestFunction@$MP6AIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XamSessionRefObjByHandle@?A0x40B6F4EE@netplay@harmony@@YAII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 000000014005e4c0     hooks.cpp.obj
+77853:  0001:0005dad0       ??$HostToGuestFunction@$MP6AIIV?$MappedPtr@UXNADDR@guest@netplay@harmony@@@rex@@V?$MappedPtr@UXNKID@guest@netplay@harmony@@@2@V?$MappedPtr@U?$endian_store@I$00@rex@@@2@@Z1?XNetXnAddrToInAddr@?A0x40B6F4EE@netplay@harmony@@YAII012@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 000000014005ead0     hooks.cpp.obj
+77854:  0001:0005dcd0       ?dtor$24@?0???$HostToGuestFunction@$MP6AIIV?$MappedPtr@UXNADDR@guest@netplay@harmony@@@rex@@V?$MappedPtr@UXNKID@guest@netplay@harmony@@@2@V?$MappedPtr@U?$endian_store@I$00@rex@@@2@@Z1?XNetXnAddrToInAddr@?A0x40B6F4EE@netplay@harmony@@YAII012@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 000000014005ecd0     hooks.cpp.obj
+77867:  0001:0005e590       ??$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 000000014005f590     hooks.cpp.obj
+77868:  0001:0005f220       ?dtor$191@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 0000000140060220     hooks.cpp.obj
+77869:  0001:0005f270       ?dtor$192@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 0000000140060270     hooks.cpp.obj
+77870:  0001:0005f2b0       ?dtor$193@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 00000001400602b0     hooks.cpp.obj
+77871:  0001:0005f300       ?dtor$194@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 0000000140060300     hooks.cpp.obj
+77872:  0001:0005f350       ?dtor$195@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 0000000140060350     hooks.cpp.obj
+77873:  0001:0005f3a0       ?dtor$198@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 00000001400603a0     hooks.cpp.obj
+77874:  0001:0005f3f0       ?dtor$199@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 00000001400603f0     hooks.cpp.obj
+77875:  0001:0005f430       ?dtor$200@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 0000000140060430     hooks.cpp.obj
+77876:  0001:0005f4a0       ?dtor$204@?0???$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z@4HA 00000001400604a0     hooks.cpp.obj
+77883:  0001:0005f970       ??1<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@QEAA@XZ 0000000140060970     hooks.cpp.obj
+77884:  0001:0005f9f0       ??1?$vector@UTarget@?1??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@V?$allocator@UTarget@?1??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@@std@@QEAA@XZ 00000001400609f0     hooks.cpp.obj
+77885:  0001:0005fa50       ?_Xlength@?$vector@UTarget@?1??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@V?$allocator@UTarget@?1??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@@std@@CAXXZ 0000000140060a50     hooks.cpp.obj
+77889:  0001:0005fb10       ??$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z 0000000140060b10     hooks.cpp.obj
+77890:  0001:00060420       ?dtor$60@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061420     hooks.cpp.obj
+77891:  0001:00060460       ?dtor$61@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061460     hooks.cpp.obj
+77892:  0001:000604a0       ?dtor$62@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 00000001400614a0     hooks.cpp.obj
+77893:  0001:000604e0       ?dtor$131@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 00000001400614e0     hooks.cpp.obj
+77894:  0001:00060510       ?dtor$132@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061510     hooks.cpp.obj
+77895:  0001:00060550       ?dtor$133@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061550     hooks.cpp.obj
+77896:  0001:00060590       ?dtor$135@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061590     hooks.cpp.obj
+77897:  0001:000605c0       ?dtor$136@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 00000001400615c0     hooks.cpp.obj
+77898:  0001:00060600       ?dtor$137@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061600     hooks.cpp.obj
+77899:  0001:00060640       ?dtor$138@?0???$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z@4HA 0000000140061640     hooks.cpp.obj
+77900:  0001:00060680       ??1?$unique_ptr@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@U?$default_delete@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@@2@@std@@QEAA@XZ 0000000140061680     hooks.cpp.obj
+80930:  0002:00034de0       $cppxdata$?StorePeers@OnlineTab@harmony@@AEAAXXZ 0000000142c62de0     online_menu.cpp.obj
+80931:  0002:00034e08       $stateUnwindMap$?StorePeers@OnlineTab@harmony@@AEAAXXZ 0000000142c62e08     online_menu.cpp.obj
+80932:  0002:00034e10       $ip2state$?StorePeers@OnlineTab@harmony@@AEAAXXZ 0000000142c62e10     online_menu.cpp.obj
+81140:  0002:00038acc       $cppxdata$??$HostToGuestFunction@$MP6AIIV?$MappedPtr@UXNADDR@guest@netplay@harmony@@@rex@@V?$MappedPtr@UXNKID@guest@netplay@harmony@@@2@V?$MappedPtr@U?$endian_store@I$00@rex@@@2@@Z1?XNetXnAddrToInAddr@?A0x40B6F4EE@netplay@harmony@@YAII012@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 0000000142c66acc     hooks.cpp.obj
+81141:  0002:00038af4       $stateUnwindMap$??$HostToGuestFunction@$MP6AIIV?$MappedPtr@UXNADDR@guest@netplay@harmony@@@rex@@V?$MappedPtr@UXNKID@guest@netplay@harmony@@@2@V?$MappedPtr@U?$endian_store@I$00@rex@@@2@@Z1?XNetXnAddrToInAddr@?A0x40B6F4EE@netplay@harmony@@YAII012@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 0000000142c66af4     hooks.cpp.obj
+81142:  0002:00038afc       $ip2state$??$HostToGuestFunction@$MP6AIIV?$MappedPtr@UXNADDR@guest@netplay@harmony@@@rex@@V?$MappedPtr@UXNKID@guest@netplay@harmony@@@2@V?$MappedPtr@U?$endian_store@I$00@rex@@@2@@Z1?XNetXnAddrToInAddr@?A0x40B6F4EE@netplay@harmony@@YAII012@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 0000000142c66afc     hooks.cpp.obj
+81146:  0002:00038d9c       $cppxdata$??$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 0000000142c66d9c     hooks.cpp.obj
+81147:  0002:00038dc4       $stateUnwindMap$??$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 0000000142c66dc4     hooks.cpp.obj
+81148:  0002:00038e0c       $ip2state$??$HostToGuestFunction@$MP6AIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z1?XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIII0@Z@ppc@rex@@YAXAEAUPPCContext@@PEAE@Z 0000000142c66e0c     hooks.cpp.obj
+81152:  0002:00039120       $cppxdata$??$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z 0000000142c67120     hooks.cpp.obj
+81153:  0002:00039148       $stateUnwindMap$??$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z 0000000142c67148     hooks.cpp.obj
+81154:  0002:00039198       $ip2state$??$_Invoke@V?$tuple@V<lambda_0>@?0??XNetQosLookup@?A0x40B6F4EE@netplay@harmony@@YAIIIIIIIIIIIIIV?$MappedPtr@U?$endian_store@I$00@rex@@@rex@@@Z@@std@@$0A@@thread@std@@CAIPEAX@Z 0000000142c67198     hooks.cpp.obj
+
+Total lines scanned: 82982
+Total matching lines: 52
+Matches included: 52

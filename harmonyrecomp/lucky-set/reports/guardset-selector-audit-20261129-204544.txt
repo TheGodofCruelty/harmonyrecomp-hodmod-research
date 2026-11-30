@@ -1,0 +1,145 @@
+READ-ONLY GUARDSET SELECTOR AUDIT
+UTC: 2026-11-29T20:45:44.4504821Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Only loose base and source DLC paths below are inspected; source DLC copies are not proof of installed or loaded DLC.
+Rows use candidate file offset 20 + 78 * ordinal; +14 is BE u16 selector, +44 is BE signed i16.
+This is a candidate interpretation, not proof of loaded pointers, effects, free selectors, compatibility, or runtime behavior.
+No live-process read, mod inventory, overlay inspection, archive inspection, build, or game launch.
+
+=== Loose base: D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat ===
+Bytes=18038; SHA-256 before=E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050; memory=E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050; after=E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Version=1; count=231; first=0; expected bytes=18038; matches=True
+Selector histogram: selector | row count
+0 | 193
+1 | 2
+2 | 1
+3 | 1
+4 | 1
+5 | 1
+6 | 3
+9 | 1
+10 | 1
+11 | 1
+12 | 1
+13 | 1
+14 | 1
+15 | 1
+17 | 2
+18 | 1
+19 | 1
+21 | 1
+23 | 1
+24 | 1
+25 | 1
+26 | 1
+27 | 1
+28 | 1
+29 | 1
+30 | 1
+32 | 1
+33 | 1
+34 | 1
+35 | 1
+36 | 1
+37 | 1
+41 | 1
+42 | 1
+43 | 1
+Nonzero selector rows: ordinal | candidate global index | file row offset | selector | signed +44
+1 | 1 | 0x62 | 1 | 50
+3 | 3 | 0xFE | 36 | 20
+7 | 7 | 0x236 | 1 | 20
+8 | 8 | 0x284 | 2 | 10
+9 | 9 | 0x2D2 | 3 | 50
+29 | 29 | 0x8EA | 4 | 10
+34 | 34 | 0xA70 | 5 | 1
+74 | 74 | 0x16A0 | 41 | 20
+80 | 80 | 0x1874 | 6 | 2
+82 | 82 | 0x1910 | 10 | 1
+101 | 101 | 0x1EDA | 11 | 1
+102 | 102 | 0x1F28 | 12 | 1
+103 | 103 | 0x1F76 | 13 | 1
+104 | 104 | 0x1FC4 | 14 | 1
+105 | 105 | 0x2012 | 15 | 30
+106 | 106 | 0x2060 | 37 | 30
+108 | 108 | 0x20FC | 6 | 1
+110 | 110 | 0x2198 | 17 | 1
+113 | 113 | 0x2282 | 18 | 1
+114 | 114 | 0x22D0 | 19 | 10
+117 | 117 | 0x23BA | 21 | -10
+118 | 118 | 0x2408 | 23 | 30
+129 | 129 | 0x2762 | 24 | 2
+130 | 130 | 0x27B0 | 42 | 30
+131 | 131 | 0x27FE | 25 | 2
+132 | 132 | 0x284C | 26 | 10
+164 | 164 | 0x320C | 43 | 50
+165 | 165 | 0x325A | 27 | -20
+166 | 166 | 0x32A8 | 9 | 1
+167 | 167 | 0x32F6 | 28 | 80
+168 | 168 | 0x3344 | 6 | 2
+169 | 169 | 0x3392 | 29 | 20
+171 | 171 | 0x342E | 30 | -20
+188 | 188 | 0x395C | 32 | 20
+212 | 212 | 0x40AC | 33 | 5
+217 | 217 | 0x4232 | 34 | 50
+224 | 224 | 0x4454 | 35 | 5
+230 | 230 | 0x4628 | 17 | 1
+
+Source DLC tables found: 4
+
+=== Source DLC copy: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat ===
+Bytes=332; SHA-256 before=8D2B336D302D6D8CA1DCD7771FBBEBA56F417B5D16826523056690C6468B2F7C; memory=8D2B336D302D6D8CA1DCD7771FBBEBA56F417B5D16826523056690C6468B2F7C; after=8D2B336D302D6D8CA1DCD7771FBBEBA56F417B5D16826523056690C6468B2F7C
+Version=1; count=4; first=236; expected bytes=332; matches=True
+Selector histogram: selector | row count
+1 | 1
+11 | 1
+20 | 1
+31 | 1
+Nonzero selector rows: ordinal | candidate global index | file row offset | selector | signed +44
+0 | 236 | 0x14 | 20 | -10
+1 | 237 | 0x62 | 1 | 60
+2 | 238 | 0xB0 | 11 | 0
+3 | 239 | 0xFE | 31 | 50
+
+=== Source DLC copy: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat ===
+Bytes=410; SHA-256 before=AC17AEA3FB0B7C494A7475994D0490D97B359CA18719BFC3F8EBB6077B495CE8; memory=AC17AEA3FB0B7C494A7475994D0490D97B359CA18719BFC3F8EBB6077B495CE8; after=AC17AEA3FB0B7C494A7475994D0490D97B359CA18719BFC3F8EBB6077B495CE8
+Version=1; count=5; first=231; expected bytes=410; matches=True
+Selector histogram: selector | row count
+0 | 1
+2 | 1
+24 | 1
+25 | 1
+28 | 1
+Nonzero selector rows: ordinal | candidate global index | file row offset | selector | signed +44
+1 | 232 | 0x62 | 28 | 80
+2 | 233 | 0xB0 | 2 | 40
+3 | 234 | 0xFE | 25 | 4
+4 | 235 | 0x14C | 24 | 4
+
+=== Source DLC copy: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat ===
+Bytes=410; SHA-256 before=D5892061DF4A6C842443B04EC9DD4A57780E6D1E30EB63070CB9C0B6540AEC72; memory=D5892061DF4A6C842443B04EC9DD4A57780E6D1E30EB63070CB9C0B6540AEC72; after=D5892061DF4A6C842443B04EC9DD4A57780E6D1E30EB63070CB9C0B6540AEC72
+Version=1; count=5; first=240; expected bytes=410; matches=True
+Selector histogram: selector | row count
+1 | 1
+33 | 3
+36 | 1
+Nonzero selector rows: ordinal | candidate global index | file row offset | selector | signed +44
+0 | 240 | 0x14 | 33 | 8
+1 | 241 | 0x62 | 33 | 4
+2 | 242 | 0xB0 | 1 | 40
+3 | 243 | 0xFE | 33 | 3
+4 | 244 | 0x14C | 36 | 40
+
+=== Source DLC copy: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat ===
+Bytes=410; SHA-256 before=F76B6F71A39C0DED5AE3DDF2F3C7092BEDA34B7AE69B5F77A61104FC4041CB02; memory=F76B6F71A39C0DED5AE3DDF2F3C7092BEDA34B7AE69B5F77A61104FC4041CB02; after=F76B6F71A39C0DED5AE3DDF2F3C7092BEDA34B7AE69B5F77A61104FC4041CB02
+Version=1; count=5; first=245; expected bytes=410; matches=True
+Selector histogram: selector | row count
+1 | 1
+6 | 3
+14 | 1
+Nonzero selector rows: ordinal | candidate global index | file row offset | selector | signed +44
+0 | 245 | 0x14 | 6 | 3
+1 | 246 | 0x62 | 6 | 2
+2 | 247 | 0xB0 | 1 | 50
+3 | 248 | 0xFE | 14 | 1
+4 | 249 | 0x14C | 6 | 3

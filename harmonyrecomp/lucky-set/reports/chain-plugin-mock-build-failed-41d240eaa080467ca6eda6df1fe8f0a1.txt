@@ -1,0 +1,25 @@
+BUILD ONLY. Compiler and linker execute; generated host and plugins do not.
+No game, loader, proxy, chain or generated binary is launched or loaded.
+Fixtures are hard-coded and synthetic; no real loader state or .hodmod is read.
+This is not a DXGI chain, production plugin API, game test or security sandbox.
+UTC: 2026-11-30T14:02:56.0106669Z
+Working root: D:\Games\Retro\Recompiles\harmonyrecomp
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-plugin-mock-build-41d240eaa080467ca6eda6df1fe8f0a1
+game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+rex SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Game-root dxgi.chain.dll exists before: False
+Only the selected game, proxy and Rex files are fingerprinted. The loader executable path is not checked.
+Compiler: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Linker: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+Linker SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+Builder SHA-256: DCDA8C3812126DB62191A4667F1B55B37FA41E8B1AA73A0644C1D3D0092371DA
+BUILD FAILED: Die Variable "Host" kann nicht überschrieben werden, da sie konstant oder schreibgeschützt ist.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game unchanged: True
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy unchanged: True
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex unchanged: True
+Game-root dxgi.chain.dll exists after: False

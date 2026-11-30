@@ -1,0 +1,690 @@
+READ-ONLY STATIC LOADER SELECTION AND GAME-PROCESS LEADS.
+hodtools.exe is read as data; no game, tools, package or DLL is executed.
+Package contents, loader state and save contents are not intentionally opened.
+ASCII runs are static clues, not reconstructed source or proof of control flow.
+Offsets are disk file offsets, not runtime addresses. Strings may be unrelated.
+Hashes are snapshots and do not establish package selection or session identity.
+Review paths and executable strings before sharing this report.
+UTC: 2026-11-30T17:52:25.5438461Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Backend: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+No selected process names observed; this is not a comprehensive process check.
+Opened backend bytes: 70901760
+Backend SHA-256 before: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+--- Package scan continuation beyond earlier output cap; anchor=0x4047812; window=[0x4047712,0x4049012); bytes=6400 ---
+  0x4047712: wn. (A mod that is
+  0x4047725:         off makes no file: a game file that happens to equal its version, a player's own copy of the original mod's
+  0x4047799:         file, is left alone and named in no note; turned on, the mod refuses to build on it.) saved: a planned state.
+  0x4047812: ascan
+  0x404781A: T$aself
+  0x4047822: acfg
+  0x4047827: asaved
+  0x404782E: apreparing
+  0x4047839: afound
+  0x4047840: aids
+  0x4047845: akeep
+  0x404784B: wkapath
+  0x4047853: abuiltin
+  0x404785C: wpwewoarank
+  0x404786C: apackages
+  0x4047876: astack
+  0x404787D: aout
+  0x4047882: w_abroken
+  0x404788C: aitem
+  0x4047892: wsachosen
+  0x404789C: ares_obj
+  0x40478A5: ares_st
+  0x40478AD: abusy
+  0x40478B3: afeats
+  0x40478BA: ares
+  0x40478BF: ahomeless
+  0x40478C9: afam_feats
+  0x40478D4: ahub_missing
+  0x40478E1: aneed
+  0x40478E7: aneeds_kit
+  0x40478FA: aenabled
+  0x4047904: aMods
+  0x4047917: ufile:
+  0x404791E: atitle
+  0x4047925: abuiltin
+  0x404792E: aenabled
+  0x4047937: astatus
+  0x404793F: aincompatible
+  0x404794D: areason
+  0x4047955: abroken
+  0x404795F: aorder
+  0x404796D: asort
+  0x4047973: u<lambda>
+  0x404797D: uMods.scan.<locals>.<lambda>
+  0x404799D: u<lambda>
+  0x40479AE: uMods.scan.<locals>
+  0x40479C4: akey
+  0x40479C9: asweep
+  0x40479D2: acontent_root
+  0x40479E0: aStack
+  0x40479E7: agame_files
+  0x40479F3: aoption_values
+  0x4047A04: aoptions
+  0x4047A0D: aresources_of
+  0x4047A1B: aview
+  0x4047A23: astate
+  0x4047A2A: arunning
+  0x4047A33: aneeds
+  0x4047A3A: aFEATURES
+  0x4047A44: abuild
+  0x4047A4B: aplan
+  0x4047A51: ucode-patch
+  0x4047A5D: uit changes the game's program code, which only the mods that come with the tools may do
+  0x4047AB6: uit needs a built-in feature of the HoD proxy (%s), which only the mods that come with the tools may use
+  0x4047B25: acharacter
+  0x4047B32: astatus
+  0x4047B3A: abuild
+  0x4047B41: aplan
+  0x4047B47: areason
+  0x4047B4F: aincompatible
+  0x4047B5D: nnuit adds a player character with game file changes next to its package, which only the mods that come with the tools may do
+  0x4047BDB: amodpackage
+  0x4047BE7: acarries_modules
+  0x4047BFA: apackages
+  0x4047C06: astatus
+  0x4047C0E: abuild
+  0x4047C15: aplan
+  0x4047C1B: areason
+  0x4047C23: aincompatible
+  0x4047C31: nnuits package brings game modules (shots, souls or spells: native code built on this PC), which only the mods that come with the tools may do
+  0x4047CC2: aexe
+  0x4047CC7: acheck
+  0x4047CCE: aallowed
+  0x4047CD7: aready
+  0x4047CDE: areader
+  0x4047CE6: uneeds-files
+  0x4047CF3: uis still taking files out of your own games or making its files from them (its settings, the gear, show how far)
+  0x4047D67: astatus
+  0x4047D6F: areason
+  0x4047D77: abuild
+  0x4047D7E: aplan
+  0x4047D84: aincompatible
+  0x4047D92: uchoose the game in Settings first
+  0x4047DB5: nnaredirects_ready
+  0x4047DCA: abuild
+  0x4047DD1: uit changes official DLC files, which only the HoD proxy's file redirects can serve (not in this tools' proxy yet)
+  0x4047E44: uit adds or changes game files (served by the HoD proxy), which only the proxy's file redirects can serve (not in this tools' proxy yet)
+  0x4047ECF: aplan
+  0x4047ED7: aoverlays
+  0x4047EE1: ahas_folder
+  0x4047EED: aredirects_new_folders
+  0x4047F04: uit adds %s, in a folder that package doesn't have, and this tools' HoD proxy adds new files only to folders the game has
+  0x4047F80: afeatures
+  0x4047F8C: afamily
+  0x4047F94: afamilies
+  0x4047F9E: aHUB_VAR
+  0x4047FA7: ahub_ready
+  0x4047FB2: uit needs %s from the HoD proxy's feature hub, which this tools' proxy doesn't have (update the tools)
+  0x4048019: asources
+  0x4048022: arequired
+  0x404802C: astate
+  0x4048033: alabel
+  0x404803A: uneeds files from your own %s: choose them in its settings (the gear)
+  0x4048080: u and 
+  0x4048089: aincompatible
+  0x4048097: uit adds a player character's module (native code built on this PC), which only the mods that come with the tools may do
+  0x4048110: aplayerhost
+  0x404811C: aversion
+  0x4048125: aPlayerHostError
+  0x4048136: akit_link
+  0x4048140: awhy
+  0x4048145: u%s; it also %s
+  0x4048155: acotmkit
+  0x404815E: aMOD_ID
+  0x4048166: aCotmKitError
+  0x4048176: acompatible
+  0x4048182: apotential
+  0x404818D: acommit
+  0x4048195: asummary
+  0x404819E: aauthor
+  0x40481A6: amade_with
+  0x40481B3: amade_with
+  0x40481BE: aonline
+  0x40481C6: aoptions
+  0x40481CF: achosen
+  0x40481D7: auntested
+  0x40481E1: acompatible
+  0x40481EF: atested
+  0x40481F7: afiles
+  0x40481FE: atouches
+  0x4048207: arequires
+  0x4048211: aconflicts
+  0x404821C: aneeds_kit
+  0x4048227: acode
+  0x404822D: aneeds_start
+  0x404823A: aplain_of
+  0x4048244: abackup
+  0x404824C: awarning
+  0x4048255: aproxy_note
+  0x4048261: aof_mod
+  0x4048269: ucollision-guard
+  0x404827A: asize
+  0x4048280: ajob
+  0x4048285: achanges
+  0x404828E: adescribe
+  0x4048298: apatch
+  0x404829F: uEvery mod, in the loader's order, with how it fits the game where it stands -> (mods, stack): each mod that
+  0x404830C:         is on changes the files the mods below it start from; stack holds the files as all of them make them.
+  0x404837A:         saved: a planned state to look at instead of the stored one. A mod whose files are still being taken out (its
+  0x40483F0:         job running) has no files to make its own from yet, unless it is `preparing`: prepare's own scan.
+  0x4048465: wouMods.scan.<locals>
+  0x404847B: uMods.scan.<locals>.<genexpr>
+  0x40484A4: wouMods.scan.<locals>
+  0x40484BA: akind
+  0x40484C0: aRESOURCE_RECIPES
+  0x40484E1: uMods.scan.<locals>
+  0x40484F5: aKEY
+  0x40484FD: alist
+  0x4048507: aself
+  0x404850D: acfg
+  0x4048513: aMods
+  0x4048519: ascan
+  0x4048522: adescribe
+  0x4048530: wpaplan
+  0x4048538: amodules
+  0x4048541: acode
+  0x4048547: aoverlays
+  0x4048555: aout
+  0x404855A: afeats
+  0x4048561: wfamade
+  0x4048569: auniq
+  0x404856F: woagen
+  0x4048576: afrom_src
+  0x4048580: acaps
+  0x4048586: akinds
+  0x404858D: aglyphs
+  0x4048595: asrcs
+  0x404859B: asrc
+  0x40485A0: anew
+  0x40485A5: aseen
+  0x40485AC: aMods
+  0x40485B2: amodules
+  0x40485BB: aearly
+  0x40485C4: aearly_lib
+  0x40485CF: agroups
+  0x40485D7: awrites
+  0x40485DF: uguest-module
+  0x40485ED: amodule
+  0x40485F5: uvalues in %s while the game runs
+  0x4048617: ucollision-shapes
+  0x404862B: uhalf and quarter collision blocks in the levels that use them (the HoD proxy next to the game runs them, from the next start)
+  0x40486AC: arefectio
+  0x40486B6: uarma-custos
+  0x40486C3: ushield-rod
+  0x40486CF: afamiliars
+  0x40486DA: unathan-dss
+  0x40486E6: ucard-icon
+  0x40486F1: uthe Refectio glyph's heal over time when it is cast
+  0x4048726: uthe Arma Custos glyph's strength buff when it is cast
+  0x404875D: uAlucard's Shield Rod spells (guard with a shield and press the rod's button)
+  0x40487AB: uAlucard's familiars (a familiar card in his Enchanted slot summons it)
+  0x40487F3: uNathan's Dual Set-up System (his card pairs' attacks, summons and menus)
+  0x404883D: uthe card icon on the equipment screen's Enchanted row
+  0x4048874: u (run by the HoD proxy next to the game, from the next start)
+  0x40488B7: aRECIPES
+  0x40488C0: aresrecipes
+  0x40488CC: aOOE_KINDS
+  0x40488D7: aMods
+  0x40488DD: aGLYPH_NAMES
+  0x40488EA: umod's
+  0x40488F1: usotn-convert
+  0x40488FF: uyour own Symphony of the Night disc
+  0x4048924: uooe-convert
+  0x4048931: uyour own Order of Ecclesia ROM
+  0x4048951: u (when you give it; without it, Dana's generated art for the %s glyph)
+  0x4048999: u (when you give it)
+  0x40489AE: uDana's generated art for the %s glyph (no Order of Ecclesia ROM given: give it in the mod's settings, the gear, for the original art)
+  0x4048A35: ugame files
+  0x4048A41: u%d game files made from %s while it is on (%d new ones, %d of the game's own changed: %s; the game's own files never change on disk: the HoD proxy hands the game the mod's versions only while it is on)
+  0x4048B0C: arsplit
+  0x4048B1A: u%d small change%s to the game's program code while it runs
+  0x4048B56: wsua new game file %s while it is on (made from your own copy of %s; gone when it is off)
+  0x4048BB0: aparams
+  0x4048BBA: afrom
+  0x4048BC0: uthe game's files
+  0x4048BD2: uthe game file %s while it is on (%s; the game's own goes back when it is off)
+  0x4048C21: umade from your own copy
+  0x4048C3A: uthe mod's own file
+  0x4048C4E: uWhat a mod changes, in words: from its plan for this game (its options and build) when it has one.
+  0x4048CBD: wwuMods.describe.<locals>
+  0x4048CD7: astartswith
+  0x4048CE5: uhost-
+  0x4048CEC: uMods.describe.<locals>.<genexpr>
+  0x4048D19: wkwvuMods.describe.<locals>
+  0x4048D37: ures.
+  0x4048D3D: aabsent
+  0x4048D50: wkwvuMods.describe.<locals>
+  0x4048D77: wouMods.describe.<locals>
+  0x4048D94: apublic
+  0x4048DA0: amods
+  0x4048DA7: aMods
+  0x4048DAF: apatch
+  0x4048DB6: acheck
+  0x4048DBD: aorder
+  0x4048DC7: aactive
+  0x4048DD3: amods
+  0x4048DDA: aMods
+  0x4048DE2: acheck
+  0x4048DE9: uThe mods to apply at the next start: on, and fitting the game (compatible, or potentially so).
+  0x4048E4C: aplanned
+  0x4048E59: aself
+  0x4048E5F: acfg
+  0x4048E64: achanges
+  0x4048E6D: aorder
+  0x4048E74: amods
+  0x4048E7A: anew
+  0x4048E7F: amid
+  0x4048E88: wswi
+  0x4048E8D: aMods
+  0x4048E95: uchanges: {mod id: {enabled, options}}; order: [mod ids]
+  0x4048ECE: alist
+  0x4048ED6: abroken
+  0x4048EDE: u%s is not in the list
+  0x4048EF7: uoptions: {option: value}
+  0x4048F11: uThe stored state with the page's plan on it: changes {id: {"enabled", "options"}}, order [ids, top first].
+  0x4048F88: wxuMods.planned.<locals>
+  0x4048FA1: uMods.planned.<locals>.<genexpr>
+  0x4048FCD: wxamods
+  0x4048FD5: uMods.planned.<locals>
+  0x4048FEF: apreview
+  0x4048FFC: aself
+  0x4049002: acfg
+  0x4049007: achanges
+Runs listed: 283; truncated runs: 0; window boundaries may split runs.
+--- Configured game and loader-data clue; anchor=0x401332F; window=[0x4012F2F,0x4013F2F); bytes=4096 ---
+  0x4012F2F: ize is left alone
+  0x4012F44: aintegration
+  0x4012F51: gT8atmp
+  0x4012F59: abuild_package
+  0x4012F68: achapterpack
+  0x4012F75: agamepaths
+  0x4012F80: alibrary
+  0x4012F89: amusic
+  0x4012F90: asharepack
+  0x4012F9F: aserver
+  0x4012FA7: asrc
+  0x4012FAC: alevel
+  0x4012FB3: aroot
+  0x4012FC1: asave_dir
+  0x4012FCB: wdasave
+  0x4012FD3: aheader
+  0x4012FDB: acfg
+  0x4012FE0: astore
+  0x4012FE7: acue
+  0x4012FEC: aextra
+  0x4012FF3: aext
+  0x4012FF8: wfameta
+  0x4013000: aproject
+  0x4013009: asave_level
+  0x4013015: astage_music
+  0x4013022: abanks
+  0x4013029: aas_game_saved
+  0x4013038: wrach
+  0x401303E: apkg
+  0x4013043: aname
+  0x4013049: aentry
+  0x4013050: areplaced
+  0x401305A: ares
+  0x401305F: agot
+  0x4013064: aname2
+  0x401306B: adata
+  0x4013071: aplay
+  0x4013077: alvl
+  0x4013080: afirst
+  0x401308B: aagain
+  0x4013092: asecond
+  0x401309E: aolder
+  0x40130A5: aother
+  0x40130AC: akept
+  0x40130B2: aids
+  0x40130B7: amine
+  0x40130BD: apkg20
+  0x40130C4: anow
+  0x40130C9: alib
+  0x40130CF: ahodlib
+  0x40130D9: abuild_package
+  0x40130E8: achapterpack
+  0x40130F5: agamepaths
+  0x4013100: alibrary
+  0x4013109: amusic
+  0x4013110: asharepack
+  0x401311B: abuild_package
+  0x401312A: achapterpack
+  0x4013137: agamepaths
+  0x4013142: alibrary
+  0x401314B: amusic
+  0x4013152: asharepack
+  0x401315D: amodloader
+  0x401316A: amodloader
+  0x4013175: aserver
+  0x401317D: aROOT
+  0x4013183: aprojects
+  0x401318D: aBGM_U_EX_CASTLE_2F976
+  0x40131A4: utest_level.json
+  0x40131B5: u.xwb
+  0x40131BB: astages
+  0x40131C3: uintegration part skipped: needs projects/test_level.json, the example theme in projects/music and the game's data
+  0x4013236: agame
+  0x401323C: aHeaders
+  0x4013245: utemplate.header
+  0x4013258: aHEADER_SIZE
+  0x4013265: aCONTENT
+  0x401326E: u<lambda>
+  0x4013278: uintegration.<locals>.<lambda>
+  0x401329A: u<lambda>
+  0x40132A7: ahdr_dir
+  0x40132B0: aheader
+  0x40132B9: uintegration.<locals>
+  0x40132D1: aheader
+  0x40132D9: aheader_template
+  0x40132EA: aPROJECTS
+  0x40132F4: achapters
+  0x40132FE: aCHAPTERS
+  0x4013308: aexe
+  0x401330D: uharmonyrecomp.exe
+  0x4013320: acontent_root
+  0x401332E: aloader_data
+  0x401333B: aDATA
+  0x4013344: u<lambda>
+  0x4013352: aname
+  0x4013358: adefault
+  0x4013361: astore
+  0x4013369: uintegration.<locals>
+  0x4013381: astore
+  0x4013388: a_load
+  0x4013392: u<lambda>
+  0x40133A0: aname
+  0x40133A6: aobj
+  0x40133AB: astore
+  0x40133B3: uintegration.<locals>
+  0x40133CB: astore
+  0x40133D2: a_store
+  0x40133DD: u<lambda>
+  0x40133EB: acfg
+  0x40133F1: uintegration.<locals>
+  0x4013409: acfg
+  0x401340E: aconfig
+  0x4013419: u<lambda>
+  0x4013427: acfg
+  0x401342D: uintegration.<locals>
+  0x4013445: acfg
+  0x401344A: a_need_configured
+  0x401345F: u<lambda>
+  0x401346E: uintegration.<locals>
+  0x4013484: agame_running
+  0x4013495: u<lambda>
+  0x40134A3: acfg
+  0x40134A8: awarnings
+  0x40134B3: uintegration.<locals>
+  0x40134C9: a_relist
+  0x40134D5: u<lambda>
+  0x40134E3: acfg
+  0x40134E9: uintegration.<locals>
+  0x40134FF: agame_data_dir
+  0x4013511: u<lambda>
+  0x401351F: aexe
+  0x4013525: uintegration.<locals>
+  0x401353B: acheck_listable
+  0x4013551: u<lambda>
+  0x401355F: aexe
+  0x4013564: amarket
+  0x401356C: aproblems
+  0x4013577: uintegration.<locals>
+  0x401358D: akeep_listed
+  0x401359A: asave_backups
+  0x40135A8: aSAVE_BACKUPS
+  0x40135BA: aBGM_U_TRACK_A
+  0x40135CD: aBGM_U_TRACK_B
+  0x4013DE1: u.xsb
+  0x4013DE7: u.xwb
+  0x4013DED: ashutil
+  0x4013DF5: acopyfile
+  0x4013E09: nnnajson
+  0x4013E12: aload
+  0x4013E18: u.json
+  0x4013E1F: aupdate
+  0x4013E29: acue
+  0x4013E2E: atitle
+  0x4013E35: adump
+  0x4013E3D: azz_savemusic_test
+  0x4013E50: asavemusictest01
+  0x4013E61: aBGM_1_1
+  0x4013E6D: aname
+  0x4013E77: abgm
+  0x4013E7C: abgm_boss
+  0x4013E86: asave_level
+  0x4013E92: uintegration.<locals>.save_level
+  0x4013EB6: asave_level
+  0x4013EC6: aproject
+  0x4013ECF: asharepack
+  0x4013EDB: uintegration.<locals>
+  0x4013EF3: aproject
+  0x4013EFC: asharepack
+  0x4013F07: astage_music
+  0x4013F14: uintegration.<locals>.stage
+Runs listed: 170; truncated runs: 0; window boundaries may split runs.
+--- Game process identification clue; anchor=0x3E2E917; window=[0x3E2E517,0x3E2F517); bytes=4096 ---
+  0x3E2E517: ame crashes) and Shanoa's at Axe Armor (found 2026-11-08, in the game).
+  0x3E2E562: aset_difficulty
+  0x3E2E576: ahard
+  0x3E2E57D: aDIFFICULTY
+  0x3E2E589: uMark chapters cleared (normal + hard) in the running game's save block.
+  0x3E2E5D3: TU2 addresses from external/Harmony-of-Despair/src/chapter_unlock_hooks.h.
+  0x3E2E621: aorigin
+  0x3E2E629: ahas_location
+  0x3E2E637: actypes
+  0x3E2E643: asys
+  0x3E2E648: ainsert
+  0x3E2E650: adump_guest
+  0x3E2E65E: afind_pid
+  0x3E2E668: aopen_process
+  0x3E2E676: aread_guest
+  0x3E2E682: awrite_guest
+  0x3E2E696: aGAME_STATE
+  0x3E2E6A4: l aunlock
+  0x3E2E6AE: aclear_flags
+  0x3E2E6C1: aclear_chapter
+  0x3E2E6DC: nnaselect_chapter
+  0x3E2E6F0: aSoma
+  0x3E2E6F6: aAlucard
+  0x3E2E6FF: aJonathan
+  0x3E2E709: aJulius
+  0x3E2E711: aRichter
+  0x3E2E71A: aShanoa
+  0x3E2E722: aCharlotte
+  0x3E2E72D: aYoko
+  0x3E2E733: aMaria
+  0x3E2E73A: aSimon
+  0x3E2E741: uGetsu Fuma
+  0x3E2E74D: alobby_screen
+  0x3E2E767: EException
+  0x3E2E772: a__prepare__
+  0x3E2E77F: a__getitem__
+  0x3E2E78C: u%s.__prepare__() must return a mapping, not %s
+  0x3E2E7BC: u<metaclass>
+  0x3E2E7C9: adev_unlock_lib
+  0x3E2E7D9: uThe game has no such character (its pack is not installed): retrying can't help.
+  0x3E2E82E: a__firstlineno__
+  0x3E2E83F: a__static_attributes__
+  0x3E2E856: a__orig_bases__
+  0x3E2E866: aset_character
+  0x3E2E875: aset_difficulty
+  0x3E2E885: udev_unlock_lib.py
+  0x3E2E898: .dump_guest
+  0x3E2E8AD: aset_target
+  0x3E2E8BC: aexe
+  0x3E2E8C2: aTARGET
+  0x3E2E8CA: uRead and write only the game run from this exe file (a full path; None: any harmonyrecomp.exe), never another
+  0x3E2E939:     install's game running at the same time.
+  0x3E2E969: afind_pid
+  0x3E2E976: aname
+  0x3E2E97C: apid
+  0x3E2E982: uharmonyrecomp.exe
+  0x3E2E995: aprocs
+  0x3E2E99C: afind_pid
+  0x3E2E9A6: u is not running
+  0x3E2E9B7: uThe game's process id: `name` is an exe's full path (that file's process only) or an exe name; by default the
+  0x3E2EA26:     set_target exe, else any harmonyrecomp.exe. SystemExit when it is not running.
+  0x3E2EA7C: aopen_process
+  0x3E2EA8D: apid
+  0x3E2EA92: ak32
+  0x3E2EA9A: aWinDLL
+  0x3E2EAA4: akernel32
+  0x3E2EAB1: ause_last_error
+  0x3E2EAC1: aHANDLE
+  0x3E2EAC9: aOpenProcess
+  0x3E2EAD6: arestype
+  0x3E2EADF: aPROCESS_VM_READ
+  0x3E2EAF0: aPROCESS_QUERY_INFORMATION
+  0x3E2EB0B: aget_last_error
+  0x3E2EB1B: uOpenProcess failed
+  0x3E2EB32: aread_guest
+  0x3E2EB41: ak32
+  0x3E2EB46: whaguest
+  0x3E2EB4F: alength
+  0x3E2EB57: apage
+  0x3E2EB5D: aout
+  0x3E2EB62: abuf
+  0x3E2EB67: agot
+  0x3E2EB6C: aoff
+  0x3E2EB74: acreate_string_buffer
+  0x3E2EB8A: ac_size_t
+  0x3E2EB94: amin
+  0x3E2EB99: aReadProcessMemory
+  0x3E2EBAC: ac_void_p
+  0x3E2EBB6: aGUEST_BASE
+  0x3E2EBC2: abyref
+  0x3E2EBC9: araw
+  0x3E2EBCE: avalue
+  0x3E2EBD5: uReads page by page; unreadable pages come back as zeros.
+  0x3E2EC12: awrite_guest
+  0x3E2EC22: aguest
+  0x3E2EC29: adata
+  0x3E2EC2F: ak32
+  0x3E2EC34: whadone
+  0x3E2EC40: aWriteProcessMemory
+  0x3E2EC54: uWriteProcessMemory failed
+  0x3E2EC6F: aCloseHandle
+  0x3E2EC7C: uDump a range of guest memory from a running harmonyrecomp.exe.
+  0x3E2ECBD: ReXGlue maps the 4 GiB guest address space at host 0x1_0000_0000, so guest
+  0x3E2ED08: address G lives at host 0x100000000 + G.
+  0x3E2ED32:   python tools/dump_guest.py <guest_start_hex> <length_hex> <out_file>
+  0x3E2ED7C: aorigin
+  0x3E2ED84: ahas_location
+  0x3E2ED92: actypes
+  0x3E2EDA2: asubprocess
+  0x3E2EDAE: asys
+  0x3E2EDB3: ainsert
+  0x3E2EDBB: ahodlib
+  0x3E2EDC5: aprocs
+  0x3E2EDD5: aset_target
+  0x3E2EDE3: naopen_process
+  0x3E2EDF6:  aread_guest
+  0x3E2EE03: awrite_guest
+  0x3E2EE10: udump_guest.py
+  0x3E2EE1F: .editor
+  0x3E2EE2D: uThe level editor's server (server.py) and page (static/).
+  0x3E2EE6C: aNUITKA_PACKAGE_editor
+  0x3E2EE83: u\not_existing
+  0x3E2EE92: aorigin
+  0x3E2EE9A: ahas_location
+  0x3E2EEA8: asubmodule_search_locations
+  0x3E2EEC4: ueditor\__init__.py
+  0x3E2EED8: .editor.enemymaker
+  0x3E2EEF4: a_png_data
+  0x3E2EF02: aimg
+  0x3E2EF07: aImage
+  0x3E2EF0E: abuf
+  0x3E2EF14: aPIL
+  0x3E2EF1B: aImage
+  0x3E2EF22: aImage
+  0x3E2EF29: aBytesIO
+  0x3E2EF32: afromarray
+  0x3E2EF3D: asave
+  0x3E2EF43: aPNG
+  0x3E2EF48: udata:image/png;base64,
+  0x3E2EF60: abase64
+  0x3E2EF68: ab64encode
+  0x3E2EF73: agetvalue
+  0x3E2EF7D: adecode
+  0x3E2EF88: a_decode_data_url
+  0x3E2EF9D: wsahead
+  0x3E2EFA5: w_ab64
+  0x3E2EFAD: apartition
+  0x3E2EFBA: w,astartswith
+  0x3E2EFCA: udata:
+  0x3E2EFD1: u;base64
+  0x3E2EFDA: uexpected a base64 data URL
+  0x3E2EFF6: ab64decode
+  0x3E2F004: a_base_folder
+  0x3E2F015: abase
+  0x3E2F01B: wdw_adlc
+  0x3E2F025: acustomenemies
+  0x3E2F034: aBASE_GAME
+  0x3E2F03F: abasegame_art_dir
+  0x3E2F051: aCustomEnemyError
+  0x3E2F063: ucolours of its own are not available for %s yet: it has no sprite folder the HoD proxy can load (it draws as its base)
+  0x3E2F0DB: uthe game's sprite folder for %s is missing
+  0x3E2F107: abase_record
+  0x3E2F114: apackage_folders
+  0x3E2F125: alibrary
+  0x3E2F12E: aCONTENT
+  0x3E2F137: ajoin
+  0x3E2F13D: adata
+  0x3E2F143: aenemy
+  0x3E2F14A: aBASES
+  0x3E2F151: uThe installed DLC folder of a base's own sprites, or a base-game class's folder in the game's data (raises
+  0x3E2F1BD:     CustomEnemyError).
+  0x3E2F1D7: a_main_opd
+  0x3E2F1E5: afolder
+  0x3E2F1ED: abase
+  0x3E2F1F3: aopds
+  0x3E2F1F9: awant
+  0x3E2F202: u%s has no sprite
+  0x3E2F214: up_%s.opd
+  0x3E2F221: nnaendswith
+  0x3E2F236: nnuThe opd a base's DLL draws (its name is inside the DLL; the folder's opd whose name ends like the base's).
+  0x3E2F2AE: wfu_main_opd.<locals>
+  0x3E2F2C6: u.opd
+  0x3E2F2CC: u_main_opd.<locals>.<genexpr>
+  0x3E2F2F4: wfawant
+  0x3E2F2FC: u_main_opd.<locals>
+  0x3E2F313: akit_summary
+  0x3E2F323: wtaout
+  0x3E2F32A: wgwkwhwe
+  0x3E2F333: aKIT
+  0x3E2F33A: athread
+  0x3E2F342: aapplies
+  0x3E2F34B: atag
+  0x3E2F350: aready
+  0x3E2F35B: ahow
+  0x3E2F360: arepair
+  0x3E2F368: awhy
+  0x3E2F36D: arunning
+  0x3E2F376: ais_alive
+  0x3E2F380: akit
+  0x3E2F389: aadvice
+  0x3E2F391: aon_pc
+  0x3E2F398: aclonekit
+  0x3E2F3A2: aKITS
+  0x3E2F3A8: agame_info
+  0x3E2F3B3: afamily
+  0x3E2F3BB: awrexxial
+  0x3E2F3C5: aKNOWN_ASSETS
+  0x3E2F3D3: aload_kit
+  0x3E2F3DD: akit_dir
+  0x3E2F3E6: ahealth
+  0x3E2F3EE: amatch
+  0x3E2F3F5: akit_mb
+  0x3E2F3FD: uclone building could not be checked (%s)
+  0x3E2F427: uClone building for the game in use, in short (the page's status line): {"applies", "tag", "ready", "ok", "why",
+  0x3E2F498:     "how", "repair", "running", "kit", "mb"}. "applies": the game is a Wrexxial release the kit can serve; "ok": a
+  0x3E2F50B:     finished
+Runs listed: 216; truncated runs: 0; window boundaries may split runs.
+Backend SHA-256 after: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+WINDOW INSPECTION COMPLETE: selection, launch binding and authorization remain unknown.

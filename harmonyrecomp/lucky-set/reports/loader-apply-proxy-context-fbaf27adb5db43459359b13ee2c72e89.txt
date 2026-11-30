@@ -1,0 +1,1157 @@
+READ-ONLY APPLY/PROXY CONTEXT: opens hodtools.exe as data; writes only this new Research report.
+No game, loader, DLL, package, loader-state or save contents are intentionally opened or executed.
+ASCII sequences are raw disk strings, not reconstructed source, bytecode interpretation or proof of control flow.
+Nearby strings may belong to unrelated structures; missing strings do not prove absence. Offsets are file offsets, not addresses.
+The report may contain paths or other strings embedded in the backend; review it before sharing.
+Hash checks are snapshots and do not authenticate the file or establish runtime behavior.
+UTC: 2026-11-30T18:00:29.6548349Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Backend path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Script SHA-256: DE25C36401825290F5B59C53EDCB4584A8A59BF08ABD3C59DF4E31B958943657
+No selected process names observed; this is not a comprehensive process check.
+Opened backend bytes: 70901760
+Backend SHA-256 before: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+--- Next-start apply and planned-state continuation; hit=0x4048DE9; window=[0x4048BE9,0x404CDE9); bytes=16896 ---
+Printable ASCII runs of at least four bytes, in file order; no run-count cap; maximum 1024 characters per run.
+  0x4048BE9:  it is on (%s; the game's own goes back when it is off)
+  0x4048C21: umade from your own copy
+  0x4048C3A: uthe mod's own file
+  0x4048C4E: uWhat a mod changes, in words: from its plan for this game (its options and build) when it has one.
+  0x4048CBD: wwuMods.describe.<locals>
+  0x4048CD7: astartswith
+  0x4048CE5: uhost-
+  0x4048CEC: uMods.describe.<locals>.<genexpr>
+  0x4048D19: wkwvuMods.describe.<locals>
+  0x4048D37: ures.
+  0x4048D3D: aabsent
+  0x4048D50: wkwvuMods.describe.<locals>
+  0x4048D77: wouMods.describe.<locals>
+  0x4048D94: apublic
+  0x4048DA0: amods
+  0x4048DA7: aMods
+  0x4048DAF: apatch
+  0x4048DB6: acheck
+  0x4048DBD: aorder
+  0x4048DC7: aactive
+  0x4048DD3: amods
+  0x4048DDA: aMods
+  0x4048DE2: acheck
+  0x4048DE9: uThe mods to apply at the next start: on, and fitting the game (compatible, or potentially so).
+  0x4048E4C: aplanned
+  0x4048E59: aself
+  0x4048E5F: acfg
+  0x4048E64: achanges
+  0x4048E6D: aorder
+  0x4048E74: amods
+  0x4048E7A: anew
+  0x4048E7F: amid
+  0x4048E88: wswi
+  0x4048E8D: aMods
+  0x4048E95: uchanges: {mod id: {enabled, options}}; order: [mod ids]
+  0x4048ECE: alist
+  0x4048ED6: abroken
+  0x4048EDE: u%s is not in the list
+  0x4048EF7: uoptions: {option: value}
+  0x4048F11: uThe stored state with the page's plan on it: changes {id: {"enabled", "options"}}, order [ids, top first].
+  0x4048F88: wxuMods.planned.<locals>
+  0x4048FA1: uMods.planned.<locals>.<genexpr>
+  0x4048FCD: wxamods
+  0x4048FD5: uMods.planned.<locals>
+  0x4048FEF: apreview
+  0x4048FFC: aself
+  0x4049002: acfg
+  0x4049007: achanges
+  0x4049010: aorder
+  0x4049018: aMods
+  0x404901E: apublic
+  0x4049026: aplanned
+  0x404902F: uHow every mod would fit with the page's plan (nothing is stored or written).
+  0x4049080: aapply
+  0x404908B: aself
+  0x4049091: acfg
+  0x4049096: achanges
+  0x404909F: aorder
+  0x40490A6: arunning
+  0x40490AF: anew
+  0x40490B4: atrial
+  0x40490BB: astack
+  0x40490C2: wmaclash
+  0x40490CB: awas
+  0x40490D0: abacking
+  0x40490D9: anotes
+  0x40490E0: awhere
+  0x40490E7: aold
+  0x40490EC: afixed
+  0x40490F3: alate
+  0x40490F9: afiles
+  0x4049101: aMods
+  0x4049107: aSTATUS
+  0x404910F: u%s can't be turned on: %s
+  0x404912A: aactive
+  0x4049136: asaves
+  0x404913F: abackup
+  0x4049147: uclose the game first: %s backs up your saves before it is turned on
+  0x404918C: abackup_saves
+  0x404919A: uyour saves were backed up to %s (%s)
+  0x40491C0: uno save to back up was found (%s)
+  0x40491E3: afixed
+  0x40491EA: uMods.apply.<locals>.fixed
+  0x4049208: afixed
+  0x4049213: wmaplan
+  0x404921C: uMods.apply.<locals>
+  0x4049231: u%s: the running game keeps what it started with; the change takes effect when the game is next started from the Mod Loader
+  0x40492AD: adata
+  0x40492B3: arecords
+  0x40492BC: uthe game files change when the game is next started from the Mod Loader
+  0x4049305: async_files
+  0x4049311: uStore the page's plan; with the game closed, the game files as the mods that are on make them. -> notes.
+  0x4049386: wcuMods.apply.<locals>
+  0x404939D: u%s %s
+  0x40493A4: uMods.apply.<locals>.<genexpr>
+  0x40493CE: wmuMods.apply.<locals>
+  0x40493F0: wmuMods.apply.<locals>
+  0x4049412: wmuMods.apply.<locals>
+  0x404942B: aearly
+  0x4049434: amodules
+  0x4049440: abackup_saves
+  0x4049452: aself
+  0x4049458: acfg
+  0x404945D: awhy
+  0x4049462: afound
+  0x4049469: adst
+  0x404946E: aname
+  0x4049474: afolder
+  0x404947D: aMods
+  0x4049483: u%s_%s_%s
+  0x404948D: atime
+  0x4049493: astrftime
+  0x404949F: u%Y%m%d-%H%M%S
+  0x40494AE: auuid
+  0x40494B4: auuid4
+  0x40494BB: ahex
+  0x40494C4: nashutil
+  0x40494CD: acopytree
+  0x40494D7: areplace
+  0x40494E2: w\w/T
+  0x40494E8: w/uCopy every profile's save folder to loader_data/save_backups/<time>_<why>/<profile>/... -> that folder, or
+  0x4049556:         None when the game has no save yet.
+  0x4049585: aadd
+  0x404958E: aself
+  0x4049594: adata
+  0x404959A: aname
+  0x40495A0: wpapath
+  0x40495A8: abuiltin
+  0x40495B1: wqadst
+  0x40495B8: atmp
+  0x40495C0: aMods
+  0x40495C6: u%s comes with the tools already
+  0x40495E7: amakedirs
+  0x40495F6: aexist_ok
+  0x4049600: u.tmp
+  0x404960A: awrite
+  0x4049614: aremove
+  0x4049620: aself
+  0x4049626: acfg
+  0x404962B: amod_id
+  0x4049633: arunning
+  0x404963C: wmalid
+  0x4049643: wjasaved
+  0x404964D: aMods
+  0x4049653: u%s comes with the tools: turn it off instead
+  0x4049681: uthe Mod Loader is taking files out for %s: stop it first
+  0x40496BB: aremove
+  0x40496C3: aid_still_there
+  0x40496D3: adelete_all
+  0x40496E1: afiles
+  0x40496E8: uclose the game first: %s changed game files, which change back now
+  0x404972C: aclear
+  0x4049733: apop
+  0x404973A: uthat mod is not in the list
+  0x4049757: uDelete an added mod (the game's own files come back where it changed them). -> (title, notes).
+  0x40497BA: a_proxy_marks
+  0x40497CC: acls
+  0x40497D1: aenemyproxy
+  0x40497E1: akey
+  0x40497E6: wfwb
+  0x40497EB: aMods
+  0x40497F1: ahodlib
+  0x40497FB: aenemyproxy
+  0x4049807: aenemyproxy
+  0x4049813: aPROXY
+  0x404981A: a_ready_key
+  0x4049826: aREDIRECT_MARK
+  0x4049835: aNEW_FOLDERS_MARK
+  0x4049847: a_ready_val
+  0x4049853: uThe redirect marks the tools' HoD proxy carries ({mark bytes}), read once per file version.
+  0x40498B3: aredirects_ready
+  0x40498C8: acls
+  0x40498CE: aMods
+  0x40498D4: a_proxy_marks
+  0x40498E2: uWhether the tools' HoD proxy serves the files mods make at run time (HOD_REDIRECTS): then no game file is
+  0x404994D:         ever changed on disk; the game's own stay as they are and the proxy hands the game the mods' versions.
+  0x40499BF: aredirects_new_folders
+  0x40499DA: acls
+  0x40499E0: aMods
+  0x40499E6: uWhether the tools' HoD proxy also adds new folders for new files (NEW_FOLDERS_MARK).
+  0x4049A3F: awrite_redirects
+  0x4049A54: aself
+  0x4049A5A: astack
+  0x4049A61: aother
+  0x4049A68: whwtaname
+  0x4049A72: afolder
+  0x4049A7A: alines
+  0x4049A81: adst
+  0x4049A86: asame
+  0x4049A8C: wfatmp
+  0x4049A93: wdadfolder
+  0x4049A9E: aspelled
+  0x4049AA7: arel
+  0x4049AAC: atable
+  0x4049AB4: aMods
+  0x4049ABE: afullmatch
+  0x4049AC9: u[0-9a-f]{16}
+  0x4049AD7: armtree
+  0x4049AE1: aignore_errors
+  0x4049AF0: ahashlib
+  0x4049AF9: aupdate
+  0x4049B01: aencode
+  0x4049B0B: adigest
+  0x4049B13: ahexdigest
+  0x4049B22: nuhodredirects 1
+  0x4049B33: agame_data
+  0x4049B3E: uroot game %s
+  0x4049B4C: adlc_root
+  0x4049B56: uroot content %s
+  0x4049B67: u# made by the Mod Loader for one start: game file (lower case) -> the mods' version
+  0x4049BBE: udlc:
+  0x4049BC4: adlc
+  0x4049BCB: agetsize
+  0x4049BD4: adlc_folder
+  0x4049BE0: uofficial DLC package %d is not installed
+  0x4049C0A: anames
+  0x4049C11: ucontent:%s/%s
+  0x4049C2A: uredirects.txt
+  0x4049C39: uutf-8
+  0x4049C42: uThe files the mods that are on make (stack.data), written to built/<hash>/data/..., and the table the HoD
+  0x4049CAD:         proxy reads (HOD_REDIRECTS) -> the table's path, or None when no mod makes a file. Older sets are removed.
+  0x4049D20:         A file of an official DLC package (dlc:NN/...) gets a content: row in that package's folder, whether it changes
+  0x4049D98:         one of the package's files or is a new one there (an overlay with new: true, such as a <set>_dlcNN.dat): the
+  0x4049E0D:         proxy adds a row whose file the folder doesn't have to the folder's listing, so the game's package scan finds
+  0x4049E83:         it.
+  0x4049E9A: wtuMods.write_redirects.<locals>
+  0x4049EBB: uMods.write_redirects.<locals>.<genexpr>
+  0x4049EE7: async_files
+  0x4049EF7: aself
+  0x4049EFD: acfg
+  0x4049F02: astack
+  0x4049F09: awarnings
+  0x4049F13: amods
+  0x4049F19: afiles
+  0x4049F20: aproblems
+  0x4049F2A: wtwe
+  0x4049F2F: aMods
+  0x4049F35: adisk_stack
+  0x4049F41: aknown
+  0x4049F4C: arestore
+  0x4049F55: uthe game's own %s could not be put back (the Mod Loader's copy of it is missing): repair the game's files
+  0x4049FC0: alost
+  0x4049FC6: uthe game's %s is still a game mod's version, and the Mod Loader has no copy of the game's own (its folder was replaced, or the game moved): repair the game's files
+  0x404A06B: uThe game files as the mods that are on make them (in order); the files no mod changes any more get the
+  0x404A0D3:         game's own back. -> problems (text). A file still a mod's version with no record (harmless while no mod uses
+  0x404A148:         it) goes to `warnings` when given, else with the problems.
+  0x404A18E: aplain_of
+  0x404A19C: wpaplan
+  0x404A1A4: acode
+  0x404A1AB: aMods
+  0x404A1B3: afeatures
+  0x404A1BD: aearly
+  0x404A1C4: aearly_lib
+  0x404A1CF: amodules
+  0x404A1D8: afeature_data
+  0x404A1E6: uWhether a mod only replaces files the game has (its files written into the game, backed up, as in 0.4, so it
+  0x404A254:         works however the game is started): no new files, no official DLC files, no files made from the player's own
+  0x404A2C9:         games, no HoD proxy features, code, game modules, packages or player character. Everything else needs the HoD
+  0x404A33F:         proxy, so a game the Mod Loader's Start or the level editor's Play starts.
+  0x404A39D: wkaplan
+  0x404A3A5: uMods.plain_of.<locals>
+  0x404A3BD: uMods.plain_of.<locals>.<genexpr>
+  0x404A3EA: wouMods.plain_of.<locals>
+  0x404A406: akind
+  0x404A417: wtuMods.plain_of.<locals>
+  0x404A431: asplit_dlc_module
+  0x404A446: adisk_stack
+  0x404A456: aself
+  0x404A45C: acfg
+  0x404A461: astack
+  0x404A468: amods
+  0x404A46E: aplain
+  0x404A475: adisk
+  0x404A47B: amixed
+  0x404A482: wtadata
+  0x404A48E: asaved
+  0x404A495: wmaagain
+  0x404A49F: aMods
+  0x404A4A7: aneeds_start
+  0x404A4B4: uThe game files as the plain mods that are on make them (plain_of): what goes on disk while the HoD proxy serves
+  0x404A525:         the rest. A file a plain mod and another mod both change is made again from the plain mods alone (a scan with the
+  0x404A59F:         others off), so the plain mods' part of it is right.
+  0x404A5DF: aprepare
+  0x404A5EC: aself
+  0x404A5F2: acfg
+  0x404A5F7: amod_id
+  0x404A600: aMods
+  0x404A608: apreparing
+  0x404A613: uMake a mod's files from its resources now (in the background job that took them out, Jobs.start's then), so
+  0x404A680:         the next check finds them made instead of making them while the page waits: one scan, as it would check the
+  0x404A6F4:         mod, with the mods above it as they stand.
+  0x404A72A: abefore_start
+  0x404A73C: aself
+  0x404A742: acfg
+  0x404A747: arunning
+  0x404A750: amods
+  0x404A756: astack
+  0x404A75D: aact
+  0x404A762: aclash
+  0x404A769: afirst
+  0x404A770: aproblems
+  0x404A77B: aMods
+  0x404A781: uthe game was not started: 
+  0x404A79D: uclose the game first: %s must be in place before the game starts
+  0x404A7E1: awarnings
+  0x404A7EB: amods
+  0x404A7F1: awrite_redirects
+  0x404A802: uChecks and files before the game starts: the mods to apply once it runs. Raises PatchError.
+  0x404A86A: wcuMods.before_start.<locals>
+  0x404A888: uMods.before_start.<locals>.<genexpr>
+  0x404A8B1: aproxy_notes
+  0x404A8C2: acls
+  0x404A8C7: aexe
+  0x404A8CC: aenemyproxy
+  0x404A8D8: alog
+  0x404A8E1: akey
+  0x404A8E6: acached
+  0x404A8EE: wfalines
+  0x404A8F7: aout
+  0x404A900: wmwcafid
+  0x404A909: anote
+  0x404A910: aMods
+  0x404A916: agamepaths
+  0x404A921: agame_exe
+  0x404A92B: uhodproxy.log
+  0x404A939: a_pnote
+  0x404A941: asplitlines
+  0x404A94F: EOSError
+  0x404A958: ETypeError
+  0x404A963: EValueError
+  0x404A96F: aPROXY_WARN_RE
+  0x404A97E: aPROXY_OFF_RE
+  0x404A98C: aCOLL_WARN_RE
+  0x404A99A: aCOLL_OFF_RE
+  0x404A9A7: agroup
+  0x404A9B2: aoff
+  0x404A9BB: aHUB_OFF_RE
+  0x404A9C7: u*hub
+  0x404A9CD: u{feature id: [(kind, what the HoD proxy said about it)]} from the game's last start (<exe folder>\hodmods\
+  0x404AA39:         hodproxy.log), {} without one or with one older than these tools' proxy. Read again only when the log
+  0x404AAA7:         changes.
+  0x404AABB: aproxy_note
+  0x404AACB: acls
+  0x404AAD0: aexe
+  0x404AAD5: afeats
+  0x404AADC: anotes
+  0x404AAE3: awarned
+  0x404AAEB: aoff
+  0x404AAF0: wfahub
+  0x404AAF7: akind
+  0x404AAFD: atext
+  0x404AB03: asaid
+  0x404AB0A: aMods
+  0x404AB10: aproxy_notes
+  0x404AB21: p:nl
+  0x404AB26: nu%s (%s)
+  0x404AB30: uran on a game build they were not made for (a game update?) and may not work: %s
+  0x404AB82: ucould not run: %s
+  0x404AB95: uAt the game's last start, features of this mod 
+  0x404ABC6: u; others 
+  0x404ABD1: uThe words the Mod Loader shows with a mod whose features `feats` the HoD proxy warned about or left off at
+  0x404AC3D:         the game's last start, or None.
+  0x404AC68: afeatures
+  0x404AC76: aact
+  0x404AC7C: aMods
+  0x404AC82: uThe HoD proxy features the active mods use ({capability: environment variable}).
+  0x404ACD7: ahub_ready
+  0x404ACE6: acls
+  0x404ACEB: afid
+  0x404ACF0: aenemyproxy
+  0x404AD00: akey
+  0x404AD05: wfwb
+  0x404AD0A: aMods
+  0x404AD10: a_hub_key
+  0x404AD1A: a_hub_val
+  0x404AD24: uWhether the tools' HoD proxy has the feature hub and runs feature `fid`.
+  0x404AD77: ahub_settings
+  0x404AD89: aact
+  0x404AD8E: aids
+  0x404AD93: aout
+  0x404AD9C: ashared
+  0x404ADA4: wmamine
+  0x404ADAC: wfast
+  0x404ADB2: afid
+  0x404ADB7: aall_settings
+  0x404ADC8: aMods
+  0x404ADD0: asettings
+  0x404ADDA: aSHARED_FEATURES
+  0x404ADEB: uthe game was not started: %s and %s both use %s with other settings: turn one of them off
+  0x404AE46: amerge_settings
+  0x404AE56: uthe game was not started: %s
+  0x404AE74: u{feature id: settings} for the hub features of this start; two mods giving one feature different settings
+  0x404AEDF:         raise PatchError (the proxy reads one file per feature).
+  0x404AF28: ahub_computed
+  0x404AF3A: aact
+  0x404AF3F: aids
+  0x404AF44: ainstalled
+  0x404AF4F: aout
+  0x404AF58: wmaplan
+  0x404AF60: afid
+  0x404AF65: aspecs
+  0x404AF6C: aspec
+  0x404AF72: ainst
+  0x404AF78: avals
+  0x404AF7F: aMods
+  0x404AF85: aCOMPUTED_SETTINGS
+  0x404AF98: unathan-dss
+  0x404AFA4: uthe game was not started: %s's package is not installed, so the nathan-dss settings can't name its text
+  0x404B00D: anathan_dss_computed
+  0x404B022: apackage
+  0x404B02D: afeature_values
+  0x404B03D: uthe game was not started: %s's files give no %s for %s
+  0x404B075: uthe game was not started: %s and %s use %s with other values (%s / %s): turn one of them off
+  0x404B0D3: u{feature id: the settings the Mod Loader works out itself} (hodmod.COMPUTED_SETTINGS) for the hub features
+  0x404B13F:         of this start: nathan-dss's from the number of the package of the mod that names it (installed:
+  0x404B1A7:         modpackage.installed(content folder), {(mod id, package id): {"package", ...}}), card-icon's frames from the
+  0x404B21C:         mods' checks (plan["feature_values"]; every mod's the same). Raises PatchError when one can't be worked out.
+  0x404B29C: wsuMods.hub_computed.<locals>
+  0x404B2BC: acode
+  0x404B2C2: anathan
+  0x404B2CA: uMods.hub_computed.<locals>.<genexpr>
+  0x404B2F3: ahub_data
+  0x404B301: aact
+  0x404B306: aids
+  0x404B30B: aout
+  0x404B314: wmafid
+  0x404B31B: afiles
+  0x404B323: aMods
+  0x404B329: afeature_data
+  0x404B337: uthe game was not started: %s and %s both use %s with other data: turn one of them off
+  0x404B38E: u{feature id: {file: bytes}}: the data files the hub features of this start read (made by the mods' resource
+  0x404B3FB:         recipes, hodmod.FEATURE_DATA); two mods giving one feature other data raise PatchError.
+  0x404B45E: awrite_feature_data
+  0x404B476: aself
+  0x404B47C: asettings
+  0x404B486: adata
+  0x404B48C: acomputed
+  0x404B496: atexts
+  0x404B49D: aroot
+  0x404B4A3: aids
+  0x404B4A8: wdafid
+  0x404B4AF: afolder
+  0x404B4B7: akeep
+  0x404B4BD: wfaname
+  0x404B4C5: wbadst
+  0x404B4CC: atmp
+  0x404B4D1: wnwp
+  0x404B4D6: aMods
+  0x404B4DC: ahub_settings_text
+  0x404B4EF: afeatures
+  0x404B4F9: u.txt
+  0x404B4FF: aFEATURE_DATA
+  0x404B50D: ufeature %s reads no data file %s
+  0x404B52F: u.%s.tmp
+  0x404B53C: nuEach hub feature's settings file, <loader data>/features/<id>/<id>.txt, and its data files (data: {id:
+  0x404B5A5:         {file: bytes}}, hub_data), for this start (other features' folders, and other files in a feature's folder,
+  0x404B618:         go) -> the folder for HOD_FEATURE_DATA. computed: {id: the loader's own settings for it} (hub_computed).
+  0x404B68C: aafter_start
+  0x404B69D: aself
+  0x404B6A3: acfg
+  0x404B6A8: aact
+  0x404B6AD: afind_pid
+  0x404B6B7: aexe
+  0x404B6BC: aentries
+  0x404B6C5: asess
+  0x404B6CB: wmaplan
+  0x404B6D3: arun
+  0x404B6D9: aMods
+  0x404B6DF: astop
+  0x404B6E5: aset
+  0x404B6EA: aSession
+  0x404B6F3: a_set
+  0x404B6FB: achosen
+  0x404B705: aoptions
+  0x404B70E: aneeds_loader
+  0x404B71C: arun
+  0x404B721: uMods.after_start.<locals>.run
+  0x404B743: arun
+  0x404B74C: aend
+  0x404B751: apid
+  0x404B756: amid
+  0x404B75B: w_aproc
+  0x404B763: weaimg
+  0x404B76A: asess
+  0x404B770: aentries
+  0x404B779: aexe
+  0x404B77E: afind_pid
+  0x404B789: uMods.after_start.<locals>
+  0x404B7A6: aentries
+  0x404B7AF: aexe
+  0x404B7B4: afind_pid
+  0x404B7BE: asess
+  0x404B7C4: athreading
+  0x404B7CF: aThread
+  0x404B7D9: atarget
+  0x404B7E1: adaemon
+  0x404B7E9: astart
+  0x404B7F0: uFind the game process (the configured exe) and keep the mods applied in it, on a thread of its own.
+  0x404B858: ais_set
+  0x404B862: EException
+  0x404B86D: ESystemExit
+  0x404B879: asleep
+  0x404B88D: afailed
+  0x404B895: uthe game did not start
+  0x404B8AF: astate
+  0x404B8B6: amsg
+  0x404B8BB: aProc
+  0x404B8C1: afailed
+  0x404B8C9: aimage_path
+  0x404B8D5: asame_file
+  0x404B8E0: uthe running game is not the one in Settings (%s)
+  0x404B912: aproc
+  0x404B91B: astatus
+  0x404B927: aself
+  0x404B92E: aMods
+  0x404B934: uThe Mod Loader's game mods (.hodmod): which ones it knows, their order, how each fits the configured game where it
+  0x404B9A8: stands, switching them on and off, and applying them to the game the loader starts.
+  0x404B9FD: A .hodmod is data only (hodlib/hodmod.py reads it): what to change in the running game and where, and the files it
+  0x404BA70: changes. Every function that does the changing is the loader's own; a mod names the ones it needs ("needs"), and
+  0x404BAE1: the loader only runs what it allows. Mods are off until turned on, and every one shows what it changes.
+  0x404BB4A: Order matters for game files: the mods that are on change them in the list's order, top first, each starting from
+  0x404BBBC: what the mods above it left (a mod that adds frames to a sprite file builds on another mod's version of that file).
+  0x404BC30: The game's own copy of every changed file is kept, and the files are made again from it when the mods change.
+  0x404BCA1: aorigin
+  0x404BCA9: ahas_location
+  0x404BCB9: acotmkit
+  0x404BCC2: agamepaths
+  0x404BCCD: ahodmod
+  0x404BCD5: amodpackage
+  0x404BCE1: aplayerhost
+  0x404BCED: aresources
+  0x404BCF8: aresrecipes
+  0x404BD04: umodloader.hodmods
+  0x404BD19: a__firstlineno__
+  0x404BD2C: nnuMods.__init__
+  0x404BD3F: arefectio
+  0x404BD49: uarma-custos
+  0x404BD56: aRefectio
+  0x404BD60: uArma Custos
+  0x404BD6F: aMods
+  0x404BD78: a__class__
+  0x404BD85: ucode-patch
+  0x404BD93: FuMods.allowed
+  0x404BDA2: uMods.paths
+  0x404BDAE: uMods.loose_id
+  0x404BDBD: uMods.id_still_there
+  0x404BDD2: apatch_of
+  0x404BDDC: uMods.patch_of
+  0x404BDEB: uMods._patch
+  0x404BDF8: apatches
+  0x404BE01: uMods.patches
+  0x404BE0F: uMods.resources_of
+  0x404BE22: uMods.saved
+  0x404BE30: nuMods.game_files
+  0x404BE42: uMods.scan
+  0x404BE4D: uMods.list
+  0x404BE58: uMods.describe
+  0x404BE67: uMods.public
+  0x404BE74: uMods.active
+  0x404BE81: uMods.planned
+  0x404BE8F: apreview
+  0x404BE98: uMods.preview
+  0x404BEA6: aapply
+  0x404BEAD: uMods.apply
+  0x404BEB9: uMods.backup_saves
+  0x404BECE: suMods.add
+  0x404BED9: uMods.remove
+  0x404BEE6: chodredirects 1
+  0x404BEF6: chodredirects new-folders
+  0x404BF10: uMods._proxy_marks
+  0x404BF23: uMods.redirects_ready
+  0x404BF39: uMods.redirects_new_folders
+  0x404BF55: uMods.write_redirects
+  0x404BF6B: uMods.sync_files
+  0x404BF7C: uMods.plain_of
+  0x404BF8B: uMods.disk_stack
+  0x404BF9C: aprepare
+  0x404BFA5: uMods.prepare
+  0x404BFB3: abefore_start
+  0x404BFC1: uMods.before_start
+  0x404BFD6: u^features: warning: ([a-z0-9-]+): (.+?)\s*$
+  0x404C005: u^features: ([a-z0-9-]+) off \((.+)\)\s*$
+  0x404C031: u^collshapes: warning: (.+?)\s*$
+  0x404C054: u^collshapes: off \((.+)\)\s*$
+  0x404C075: u^features: off \((.+)\)\s*$
+  0x404C092: uMods.proxy_notes
+  0x404C0A4: uMods.proxy_note
+  0x404C0B5: uMods.features
+  0x404C0C4: uMods.hub_ready
+  0x404C0D4: ahub_settings
+  0x404C0E2: uMods.hub_settings
+  0x404C0F5: ahub_computed
+  0x404C103: uMods.hub_computed
+  0x404C116: ahub_data
+  0x404C120: uMods.hub_data
+  0x404C12F: awrite_feature_data
+  0x404C143: uMods.write_feature_data
+  0x404C15C: aafter_start
+  0x404C169: uMods.after_start
+  0x404C17B: uMods.status
+  0x404C18A: abuiltin_dir
+  0x404C197: auser_dir
+  0x404C1A1: abackups
+  0x404C1AA: asave_backups
+  0x404C1B8: a_load
+  0x404C1BF: a_store
+  0x404C1C7: a_game_data
+  0x404C1D3: a_packages
+  0x404C1DE: a_saves
+  0x404C1E6: asession
+  0x404C1EF: ajobs
+  0x404C1F5: abuilt
+  0x404C1FC: astart_redirects
+  0x404C20D: a_swept
+  0x404C215: a__static_attributes__
+  0x404C22C: umodloader\hodmods.py
+  0x404C242: .modloader.modlist
+  0x404C25E: a_cached
+  0x404C26A: apath
+  0x404C270: akind
+  0x404C27E: akey
+  0x404C286: anormcase
+  0x404C290: ast_size
+  0x404C299: ast_mtime_ns
+  0x404C2A6: a_CACHE_LOCK
+  0x404C2B3: a_CACHE
+  0x404C2BD: nnnaclear
+  0x404C2CA: a_sha_stream
+  0x404C2DA: wfwhwb
+  0x404C2E1: ahashlib
+  0x404C2EA: asha256
+  0x404C2F2: u<lambda>
+  0x404C2FC: u_sha_stream.<locals>.<lambda>
+  0x404C31E: u<lambda>
+  0x404C32E: u_sha_stream.<locals>
+  0x404C346: wfaupdate
+  0x404C350: ahexdigest
+  0x404C360: @arun
+  0x404C366: ufile_sha256.<locals>.run
+  0x404C383: arun
+  0x404C38B: wpwf
+  0x404C390: ufile_sha256.<locals>
+  0x404C3A9: afile_sha256
+  0x404C3B9: apath
+  0x404C3BF: arun
+  0x404C3C5: a_cached
+  0x404C3CE: a_sha_stream
+  0x404C3DE: aentries_hash
+  0x404C3EF: apairs
+  0x404C3F6: whaname
+  0x404C3FE: adigest
+  0x404C407: aencode
+  0x404C411: uutf-8
+  0x404C41C: aascii
+  0x404C425: uSHA-256 over (name, SHA-256 of its bytes) pairs in name order: a content hash that ignores how a zip packs.
+  0x404C495: a_zip_hash
+  0x404C4A3: asrc
+  0x404C4A8: akeep
+  0x404C4AE: anormalise
+  0x404C4B9: wzapairs
+  0x404C4C2: wiwfwe
+  0x404C4C9: azipfile
+  0x404C4D2: aZipFile
+  0x404C4DD: Obytes
+  0x404C4E4: Obytearray
+  0x404C4EF: aBytesIO
+  0x404C4F8: ainfolist
+  0x404C502: ais_dir
+  0x404C50A: afilename
+  0x404C514: aBadZipFile
+  0x404C520: aListError
+  0x404C52B: ucan't read %s (%s)
+  0x404C53F: uthat file
+  0x404C54A: aentries_hash
+  0x404C55B: a_pack_part
+  0x404C56D: astartswith
+  0x404C57B: upackage/
+  0x404C585: upackage.header
+  0x404C598: apack_hash
+  0x404C5A6: asrc
+  0x404C5AC: apack
+  0x404C5B2: upack_hash.<locals>.<lambda>
+  0x404C5D2: u<lambda>
+  0x404C5E2: upack_hash.<locals>
+  0x404C5F6: a_zip_hash
+  0x404C601: a_pack_part
+  0x404C60D: uThe content hash of a .hodchapter (its path, or its bytes).
+  0x404C64D: a_hodmod_manifest
+  0x404C662: adata
+  0x404C66B: ajson
+  0x404C671: aloads
+  0x404C678: adecode
+  0x404C682: EValueError
+  0x404C68E: EUnicodeDecodeError
+  0x404C6A2: amade_with
+  0x404C6AD: apop
+  0x404C6B4: amade_with
+  0x404C6BF: adumps
+  0x404C6CC: aindent
+  0x404C6D4: uhodmod.json as hashed: without its made_with stamp, so restamping an unchanged mod at a new tools version keeps
+  0x404C745:     its hash (and set codes). A manifest without a stamp is hashed as it is, as before stamps existed.
+  0x404C7AF: ahodmod_hash
+  0x404C7C0: asrc
+  0x404C7C5: anorm
+  0x404C7CC: uhodmod.json
+  0x404C7D9: a_hodmod_manifest
+  0x404C7EB: ahodmod
+  0x404C7F3: uhodmod_hash.<locals>.<lambda>
+  0x404C815: u<lambda>
+  0x404C823: wpanorm
+  0x404C82C: uhodmod_hash.<locals>
+  0x404C844: anorm
+  0x404C84D: u<lambda>
+  0x404C85E: uhodmod_hash.<locals>
+  0x404C874: uThe content hash of a .hodmod (its path, or its bytes).
+  0x404C8AD: uhodmod_hash.<locals>.<lambda>.<locals>.<lambda>
+  0x404C8E1: u<lambda>
+  0x404C8F2: uhodmod_hash.<locals>.<lambda>.<locals>
+  0x404C91D: afolder_files
+  0x404C92F: afolder
+  0x404C937: acustomenemies
+  0x404C946: aown_enemies
+  0x404C953: aout
+  0x404C958: aroot
+  0x404C95E: adirs
+  0x404C964: afiles
+  0x404C96B: wfafull
+  0x404C973: arel
+  0x404C979: ahodlib
+  0x404C983: acustomenemies
+  0x404C992: acustomenemies
+  0x404C9A1: ahas_recipe
+  0x404C9AD: awalk
+  0x404C9B3: asort
+  0x404C9BD: ajoin
+  0x404C9C3: arelpath
+  0x404C9CC: areplace
+  0x404C9D7: w\w/aNOTES
+  0x404C9E2: aendswith
+  0x404C9EE: u.header
+  0x404C9F7: agenerated
+  0x404CA02: aappend
+  0x404CA0A: u[(path inside the folder, with /), full path] of an installed package's game files: what a pack made from the
+  0x404CA79:     folder holds (hodlib.chapterpack._write_pack leaves out the same notes and headers).
+  0x404CAD5: agame_hash
+  0x404CAE4: afolder
+  0x404CAED: afolder_files
+  0x404CAFB: uThe content hash of a chapter as installed (its package folder).
+  0x404CB48: arel
+  0x404CB4D: afull
+  0x404CB53: ugame_hash.<locals>
+  0x404CB67: afile_sha256
+  0x404CB74: ugame_hash.<locals>.<genexpr>
+  0x404CB95: arepack_hash
+  0x404CBA6: afolder
+  0x404CBAE: aheader
+  0x404CBB6: apairs
+  0x404CBBE: upackage/
+  0x404CBC8: uThe pack hash of a .hodchapter made from an installed package folder and its header.
+  0x404CC21: aset_code
+  0x404CC2F: achapters
+  0x404CC39: agame_mods
+  0x404CC44: acanon
+  0x404CC4B: wdwnws
+  0x404CC52: achapters
+  0x404CC5C: agame_mods
+  0x404CC69: aonline
+  0x404CC71: usame-set
+  0x404CC7B: usame-set
+  0x404CC87: aoptions
+  0x404CC90: aitems
+  0x404CC9B: w,w:T
+  0x404CCA1: aseparators
+  0x404CCAD: adigest
+  0x404CCB5: afrom_bytes
+  0x404CCC5: nabig
+  0x404CCD6: nw-:l
+  0x404CCDC: nnuThe short code of a setup: eight letters and digits, as XXXX-XXXX.
+  0x404CD2D: wcuset_code.<locals>
+  0x404CD42: apackage
+  0x404CD4B: achapter
+  0x404CD54: agame_sha256
+  0x404CD61: uset_code.<locals>.<genexpr>
+  0x404CD89: wkwvuset_code.<locals>
+  0x404CDAB: wiwnuset_code.<locals>
+  0x404CDC2: aCROCKFORD
+  0x404CDD6: a_text
+  0x404CDE1: wvwn
+Runs shown: 788; runs in window: 788; truncated runs: 0; boundaries may split runs.
+--- Proxy handoff and chain description; hit=0x3EC67B2; window=[0x3EC63B2,0x3EC87B2); bytes=9216 ---
+Printable ASCII runs of at least four bytes, in file order; no run-count cap; maximum 1024 characters per run.
+  0x3EC63B2: dules.txt. sync() makes that folder and list match the installed
+  0x3EC63F3: packages, and adds or removes the proxy:
+  0x3EC641C:   * only modules of the game's recomp (dojutsu: rexruntimerd.dll, wrexxial: rexruntime.dll), and only when the
+  0x3EC648B:     game's runtime exports everything they import;
+  0x3EC64BE:   * a module's guest path, PE name and library name are made from its checked name (DLL_ + 5 letters/digits), never
+  0x3EC6532:     taken from the package's files, and its address must be one of the clone slots;
+  0x3EC6586:   * the same clone in several installed levels is one module; two different modules may not share a guest path or
+  0x3EC65F8:     an address (the game would load only one of them);
+  0x3EC662F:   * the list names the runtime build it was checked against (the proxy compares it at start: after a game update the
+  0x3EC66A4:     modules stay off until the editor or the Mod Loader syncs again, which happens when either opens or plays; a
+  0x3EC6715:     stage with cloned enemies started before that stops the game, as their code is not registered);
+  0x3EC6779:   * a dxgi.dll that is not ours (another mod) is kept as dxgi.chain.dll, which the proxy forwards to, and put back
+  0x3EC67EC:     when no module is needed any more;
+  0x3EC6813:   * Play's fast start (prepare_fastplay) uses the proxy too: once Play has placed it, hodmods/fastplay.keep keeps it
+  0x3EC6888:     (best effort: a problem placing it for that alone never blocks anything); hodmods/fastplay.off turns the fast
+  0x3EC68FA:     start off, and the proxy goes again when no module needs it.
+  0x3EC693B:   * the game mod Extended collision (half and quarter blocks, docs/research/COLLISION_SHAPES.md) uses it the same
+  0x3EC69AD:     way: hodmods/collision-shapes.keep (written by the Mod Loader's start and by Play) keeps it, best effort as for
+  0x3EC6A21:     the fast start (those callers check it is in place afterwards); fastplay.off does not apply to it, and sync never
+  0x3EC6A97:     takes the file away.
+  0x3EC6AB0:   * custom enemies made from base-game enemies (hodlib/customenemies.py BASE_GAME) need the proxy too, with no module
+  0x3EC6B26:     of their own: it adds their names to the exe's class map at each stage start. A package that has them makes sync
+  0x3EC6B9B:     place the proxy (not best effort: a SyncError says why it could not, and that those enemies will not appear).
+  0x3EC6C0D:     Those with an AI or sprites of their own are listed in hodmods/baseclones.txt (base_clone_settings: the AI compiled
+  0x3EC6C85:     here, so it always fits the proxy these tools ship); the proxy reads it at each stage start and checks every line.
+  0x3EC6CFC:   * a game mod's player module (the Nathan port, hodlib/playerhost.py): its host library, built on this PC by the Mod
+  0x3EC6D72:     Loader into <package>/hodmods/<profile>/, is copied to hodmods/modules and listed with exactly
+  0x3EC6DD5:     playermodule.MODULES_LINE (package_player_modules, player_line); enemy clones are listed as before.
+  0x3EC6E3D: Nothing is written while the game runs (its files are in use): sync() says so instead of half-writing.
+  0x3EC6EA7: aorigin
+  0x3EC6EAF: ahas_location
+  0x3EC6EBF: asafejson
+  0x3EC6EC9: aROOT
+  0x3EC6ECF: atools
+  0x3EC6ED6: abin
+  0x3EC6EDB: ahodproxy
+  0x3EC6EE5: cdxgi.dll proxy for HarmonyRecomp enemy modules
+  0x3EC6F15: udxgi.chain.dll
+  0x3EC6F25: ahodmods
+  0x3EC6F30: urexruntimerd.dll
+  0x3EC6F42: urexruntime.dll
+  0x3EC6F52: adojutsu
+  0x3EC6F5B: awrexxial
+  0x3EC6F67: u^DLL_[A-Za-z0-9]{5}\Z
+  0x3EC6F80: adll_fcskl
+  0x3EC6F8B: adll_fcaxe
+  0x3EC6F96: adll_fcbat
+  0x3EC6FA3: u^dllshot[A-Za-z0-9]{1,13}\Z
+  0x3EC6FC0: T>adllshotFCaxe
+  0x3EC6FD0: adllshotFCbone
+  0x3EC6FDF: adllshotFCcurseexpl
+  0x3EC6FF3: adllshotFcDraFire
+  0x3EC7005: adllshotFcDraMaku
+  0x3EC7017: adllshotFCfireball
+  0x3EC702A: adllshotFCgshuriken
+  0x3EC703E: adllshotFChadouken
+  0x3EC7051: adllshotFCmdaiko
+  0x3EC7062: adllshotFCvkshot
+  0x3EC7073: adllshotFumaRyukotsushot
+  0x3EC708C: adllshotFumaRyukotsusoul
+  0x3EC70A5: adllshotGlyphAcerbatus
+  0x3EC70BC: adllshotGlyphDextroCustos
+  0x3EC70D6: adllshotGlyphGlobus
+  0x3EC70EA: adllshotGlyphLuminatio
+  0x3EC7101: adllshotGlyphSinestroCustos
+  0x3EC711D: adllshotLearningFCdeath
+  0x3EC7135: adllshotPSanfsoul
+  0x3EC7147: adllshotPsBeelShot
+  0x3EC715A: adllshotPsBeelSoul
+  0x3EC716D: adllshotPSberriganshot
+  0x3EC7184: adllshotPSberrigansoul
+  0x3EC719B: adllshotPSfishhshot
+  0x3EC71AF: adllshotPSfishhsoul
+  0x3EC71C3: adllshotPSgaibonshot
+  0x3EC71D8: adllshotPSgaibonsoul
+  0x3EC71ED: adllshotPSkillerfsoul
+  0x3EC7203: adllshotPSukobachfire
+  0x3EC7219: adllshotRegionFire
+  0x3EC722C: adllshotRegionHuman
+  0x3EC7240: adllshotRegionLaser
+  0x3EC7254: adllshotSoulFCaltair
+  0x3EC7269: adllshotSoulFCbat
+  0x3EC727B: adllshotSoulFCbigbat
+  0x3EC7290: adllshotSoulFCbone
+  0x3EC72A3: adllshotSoulFCcrow
+  0x3EC72B6: adllshotSoulFCdeath
+  0x3EC72CA: adllshotSoulFCdracula
+  0x3EC72E0: adllshotSoulFCfishman
+  0x3EC72F6: adllshotSoulFCghost
+  0x3EC730A: adllshotSoulFClance
+  0x3EC731E: adllshotSoulFCmedusa
+  0x3EC7333: adllshotSoulFCmummy
+  0x3EC7347: adllshotSoulFCnomi
+  0x3EC735A: adllshotSoulFCpanther
+  0x3EC7370: adllshotSoulFCwhitedra
+  0x3EC7387: adllshotSoulFCzombi
+  0x3EC739B: adllshotSoulFumaDokugan
+  0x3EC73B3: adllshotSoulFumaFugubara
+  0x3EC73CC: adllshotSoulFumaHannya
+  0x3EC73E3: adllshotSoulFumaHiguruma
+  0x3EC73FC: adllshotSoulFumaHisyouka
+  0x3EC7415: adllshotSoulFumaKetsugan
+  0x3EC742E: adllshotSoulFumaKyokotsu
+  0x3EC7447: adllshotSoulFumaRyukibi
+  0x3EC745F: adllshotSoulFumaSimon
+  0x3EC7475: adllshotSubFCaxe
+  0x3EC7486: adllshotSubFCcross
+  0x3EC7499: adllshotSubFCholywater
+  0x3EC74B0: adllshotSubFCknife
+  0x3EC74C3: adllshotSubJavelin
+  0x3EC74D8: EOSError
+  0x3EC74E1: a__prepare__
+  0x3EC74EE: a__getitem__
+  0x3EC74FB: u%s.__prepare__() must return a mapping, not %s
+  0x3EC752B: u<metaclass>
+  0x3EC7538: uhodlib.enemyproxy
+  0x3EC754B: lSa__firstlineno__
+  0x3EC755E: a__static_attributes__
+  0x3EC7575: a__orig_bases__
+  0x3EC7589: paapprove_package
+  0x3EC759D: nuThe lock stayed held (another program of the tools is at work).
+  0x3EC75E4: l(u_FileLock.__init__
+  0x3EC75FA: u_FileLock.__enter__
+  0x3EC760F: u_FileLock.__exit__
+  0x3EC7623: uAn OS lock on a lock file that stays in place (Windows msvcrt.locking, elsewhere fcntl.flock): only one program
+  0x3EC7694:     holds it at a time, and the system lets it go when that program ends, even when it is killed, so no stale lock
+  0x3EC7707:     ever needs taking over. Waits up to 40 s (LockBusy), then gives up; a lock file that can't be made raises at once
+  0x3EC777D:     (PermissionError: the folder can't be written).
+  0x3EC77B6: apath
+  0x3EC77BC: await
+  0x3EC77C2: wfuenemies made from base-game enemies (%s) will not appear in the game without the HoD proxy
+  0x3EC7820: ubaseclones.txt
+  0x3EC7832: aextend
+  0x3EC783A: areplace
+  0x3EC784E: u%s was built with different AI rules than these tools: rebuild it in the Enemy Maker (Build modules) and install its level again, or ask its author for a new build (until then it runs with the rules it was built with)
+  0x3EC792F: ufastplay.keep
+  0x3EC793E: ufastplay.off
+  0x3EC794C: ufastplay.keep
+  0x3EC795B: ufastplay.off
+  0x3EC7969: ucollision-shapes.keep
+  0x3EC7980: uredirects.keep
+  0x3EC7990: aprepare_fastplay
+  0x3EC79A4: ufastplay.menu
+  0x3EC79B3: ufastplay.start
+  0x3EC79C3: abase_clones_ready
+  0x3EC79D8: uhodproxy.log
+  0x3EC79E6: amodules
+  0x3EC79EF: usync.lock
+  0x3EC79FA: uhodproxy.prev.log
+  0x3EC7A0D: ufastplay.used
+  0x3EC7A1E: Fuhodlib\enemyproxy.py
+  0x3EC7A35: .hodlib.ffmpegtools
+  0x3EC7A52: a_exe_in
+  0x3EC7A5E: apath
+  0x3EC7A64: acand
+  0x3EC7A6B: astrip
+  0x3EC7A74: w"ajoin
+  0x3EC7A7C: uffmpeg.exe
+  0x3EC7A88: abin
+  0x3EC7A8D: uffmpeg.exe when `path` is that file, or a folder holding it (or its bin folder).
+  0x3EC7AE2: a_setting
+  0x3EC7AF2: aSETTINGS
+  0x3EC7AFC: uutf-8
+  0x3EC7B03: ajson
+  0x3EC7B09: aload
+  0x3EC7B11: apath
+  0x3EC7B19: nnnT
+  0x3EC7B1E: EOSError
+  0x3EC7B27: EValueError
+  0x3EC7B33: EAttributeError
+  0x3EC7B46: afind
+  0x3EC7B4F: aset_path
+  0x3EC7B59: acands
+  0x3EC7B60: ahow
+  0x3EC7B65: wpaexe
+  0x3EC7B6D: a_setting
+  0x3EC7B77: aset
+  0x3EC7B7C: atools
+  0x3EC7B83: aHOME
+  0x3EC7B89: aOTHERS
+  0x3EC7B91: abeside
+  0x3EC7B99: ashutil
+  0x3EC7BA1: awhich
+  0x3EC7BAA: affmpeg
+  0x3EC7BB2: a_exe_in
+  0x3EC7BBB: afound
+  0x3EC7BC2: ahow
+  0x3EC7BC7: u{"found", "path", "how", "set"}: ffmpeg from the player's setting, the tools' own copy, the toolchain, beside
+  0x3EC7C36:     the tools, or PATH.
+  0x3EC7C51: apath
+  0x3EC7C5B: afind
+  0x3EC7C61: uffmpeg.exe's path, or None.
+  0x3EC7C81: aset_path
+  0x3EC7C8E: wpwf
+  0x3EC7C93: aFfmpegError
+  0x3EC7CA2: uno ffmpeg.exe there: choose ffmpeg.exe itself, or the folder (or its bin folder) holding it
+  0x3EC7CFF: amakedirs
+  0x3EC7D0E: aexist_ok
+  0x3EC7D18: adump
+  0x3EC7D1E: uThe player's own ffmpeg: ffmpeg.exe or its folder ("" forgets it).
+  0x3EC7D65: ajob
+  0x3EC7D6E: a_LOCK
+  0x3EC7D75: a_JOB
+  0x3EC7D7E: a_set
+  0x3EC7D8C: aupdate
+  0x3EC7D97: aplan
+  0x3EC7DA1: aurl
+  0x3EC7DA6: aURL
+  0x3EC7DAB: apage
+  0x3EC7DB1: aPAGE
+  0x3EC7DB7: asize
+  0x3EC7DBD: aSIZE
+  0x3EC7DC3: asha256
+  0x3EC7DCB: aSHA256
+  0x3EC7DD3: aFILE
+  0x3EC7DD9: aversion
+  0x3EC7DE2: aVERSION
+  0x3EC7DEF: asteps
+  0x3EC7DF6: udownload %s (%.0f MB) from github.com (gyan.dev's ffmpeg builds)
+  0x3EC7E3F: .Aucheck its size and SHA-256
+  0x3EC7E5D: uunpack only ffmpeg.exe and its license into %s; nothing is installed into Windows
+  0x3EC7EB0: udelete the downloaded zip
+  0x3EC7ECB: uWhat getting ffmpeg will do, for the page's question before anything is downloaded.
+  0x3EC7F23: astart
+  0x3EC7F2D: aagreed
+  0x3EC7F38: ugetting ffmpeg downloads from GitHub: the page has to ask first
+  0x3EC7F79: astate
+  0x3EC7F80: arunning
+  0x3EC7F89: astarting
+  0x3EC7F95: astate
+  0x3EC7F9C: astep
+  0x3EC7FA2: adone
+  0x3EC7FA8: atotal
+  0x3EC7FAF: aerror
+  0x3EC7FB6: athreading
+  0x3EC7FC1: aThread
+  0x3EC7FC9: a_run
+  0x3EC7FD1: atarget
+  0x3EC7FD9: adaemon
+  0x3EC7FE1: astart
+  0x3EC7FE8: ajob
+  0x3EC7FED: uDownload and unpack ffmpeg in the background (the page polls job()). `agreed`: the page asked the player.
+  0x3EC805B: a_version_of
+  0x3EC806B: aexe
+  0x3EC8070: wraline
+  0x3EC8079: asubprocess
+  0x3EC8085: arun
+  0x3EC808A: u-hide_banner
+  0x3EC8098: u-version
+  0x3EC80A2: areplace
+  0x3EC80AD: aCREATE_NO_WINDOW
+  0x3EC80C1: acapture_output
+  0x3EC80D1: atext
+  0x3EC80D7: aerrors
+  0x3EC80DF: atimeout
+  0x3EC80E8: acreationflags
+  0x3EC80F7: aSubprocessError
+  0x3EC8108: astdout
+  0x3EC8110: asplitlines
+  0x3EC8120: nareturncode
+  0x3EC812D: astartswith
+  0x3EC813B: uffmpeg version
+  0x3EC814B: uffmpeg's first version line, or "" when it does not run.
+  0x3EC8188: a_download
+  0x3EC8197: adest
+  0x3EC819D: whareq
+  0x3EC81A4: aresp
+  0x3EC81AA: wfadone
+  0x3EC81B5: ahashlib
+  0x3EC81BE: aurllib
+  0x3EC81C6: arequest
+  0x3EC81CF: aRequest
+  0x3EC81DC: uUser-Agent
+  0x3EC81E8: uHoD-Editor-Tools
+  0x3EC81FC: aheaders
+  0x3EC8205: aurlopen
+  0x3EC8214: atimeout
+  0x3EC8229: uthe download is larger than that ffmpeg release: stopped
+  0x3EC8263: awrite
+  0x3EC826A: a_set
+  0x3EC8272: adone
+  0x3EC8278: ahexdigest
+  0x3EC8283: uthe download is not the ffmpeg %s build that was checked (its size or SHA-256 differs): nothing was unpacked
+  0x3EC82F4: a_unpack
+  0x3EC8301: azip_path
+  0x3EC830B: adest
+  0x3EC8311: wzanames
+  0x3EC831A: aexe
+  0x3EC831F: alic
+  0x3EC8324: ainfo
+  0x3EC832A: aname
+  0x3EC8330: adata
+  0x3EC8339: azipfile
+  0x3EC8342: aZipFile
+  0x3EC834B: ainfolist
+  0x3EC8355: ais_dir
+  0x3EC835D: afilename
+  0x3EC8369: w\w/aendswith
+  0x3EC8379: u/bin/ffmpeg.exe
+  0x3EC838A: arsplit
+  0x3EC8398: alicense
+  0x3EC83A3: uffmpeg.exe is not in the downloaded zip where it should be
+  0x3EC83DF: uLICENSE.txt
+  0x3EC83EC: aziputil
+  0x3EC83F5: abounded_read
+  0x3EC8403: aMAX_EXE
+  0x3EC840C: ubin/ffmpeg.exe and LICENSE out of the release zip, into folder `dest`.
+  0x3EC8457: a_run
+  0x3EC8461: awork
+  0x3EC8467: atmp
+  0x3EC846C: wzanew
+  0x3EC8473: aold
+  0x3EC8478: wdwe
+  0x3EC847D: alibrary
+  0x3EC8486: aROOT
+  0x3EC848C: awork
+  0x3EC8492: atempfile
+  0x3EC849C: amkdtemp
+  0x3EC84A5: affmpeg_
+  0x3EC84B0: aprefix
+  0x3EC84B8: adir
+  0x3EC84BF: udownloading from GitHub
+  0x3EC84DA: astep
+  0x3EC84E0: a_download
+  0x3EC84ED: uunpacking ffmpeg.exe
+  0x3EC8503: u.new
+  0x3EC8509: u.old
+  0x3EC850F: armtree
+  0x3EC8517: a_unpack
+  0x3EC8520: a_version_of
+  0x3EC8533: uthe unpacked ffmpeg.exe does not run
+  0x3EC855B: uputting ffmpeg in place
+  0x3EC8576: aignore_errors
+  0x3EC8587: uthe tools' ffmpeg is in use (wait for imports to finish), so it was not replaced
+  0x3EC85D9: adone
+  0x3EC85DF: uffmpeg %s is ready
+  0x3EC85F5: astate
+  0x3EC85FC: astep
+  0x3EC8602: adone
+  0x3EC8608: aerror
+  0x3EC8611: astate
+  0x3EC8618: aerror
+  0x3EC861F: uffmpeg (decodes MP3, OGG, FLAC, M4A, WMA, ... for music imports, and makes XMA previews): found, or fetched for the
+  0x3EC8694: player.
+  0x3EC869D: The tools never ship ffmpeg. The Music tab can:
+  0x3EC86CD:   - find it: a path the player set (ffmpeg.json), the tools' own copy (tools/ffmpeg), the checkout's toolchain, an
+  0x3EC8740:     ffmpeg.exe beside the tools, or one on PATH;
+  0x3EC8771:   - get it, when the player asks: download the gyan.dev "essentia
+Runs shown: 348; runs in window: 348; truncated runs: 0; boundaries may split runs.
+Backend SHA-256 after: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+CONTEXT INVENTORY COMPLETE: leads only; no loader behavior or package identity established.

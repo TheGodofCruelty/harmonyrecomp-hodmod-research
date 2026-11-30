@@ -1,0 +1,77 @@
+READ-ONLY PACKAGE CANDIDATE INVENTORY. Writes only this new Research report.
+No game, tools, package payload, plugin or DLL is executed. No package is extracted or modified.
+Only immediate .hodmod files in two historical directories are examined; no recursion or save data.
+IDs are provisional: ConvertFrom-Json is not a strict duplicate-key or loader-policy validator.
+A single observed candidate is not a verified unique or loader-selected identity. Authorization is always out of scope.
+Files, directory lists and hashes are snapshots; they do not establish launch state, freshness or session binding.
+UTC: 2026-11-30T17:28:32.6262793Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Script SHA-256: DCCE62B73CC2F813C04A25F818390D7BB98665EA01F146212A2577212624B3B3
+No selected process names observed; this is not a comprehensive process check.
+--- Directory: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods ---
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\charlotte-jump-kick.hodmod
+  Size: 1644; SHA-256 before/after: F20B014953AB74A520D4A77B85042F4FC6318ED325AFA989A548C8BBF1774C3D / F20B014953AB74A520D4A77B85042F4FC6318ED325AFA989A548C8BBF1774C3D
+  Provisional manifest ID: charlotte-jump-kick
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\charlotte-triple-jump.hodmod
+  Size: 1256; SHA-256 before/after: 7D9F6CF392FA89151B29BFC80D39E70DA000F6BC01A806FB9E16013FFF6101C7 / 7D9F6CF392FA89151B29BFC80D39E70DA000F6BC01A806FB9E16013FFF6101C7
+  Provisional manifest ID: charlotte-triple-jump
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\collision-shapes.hodmod
+  Size: 771; SHA-256 before/after: 298D56AA30E031922AB9FDA320DC97AEF6A75E6229AE891F6F91CFF55AE1BC25 / 298D56AA30E031922AB9FDA320DC97AEF6A75E6229AE891F6F91CFF55AE1BC25
+  Provisional manifest ID: collision-shapes
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\cotm-enemies.hodmod
+  Size: 2620; SHA-256 before/after: 02FDD05F30451E5BBA751E9956701AE075F9BC9914470105BA6A8A8B905E1F70 / 02FDD05F30451E5BBA751E9956701AE075F9BC9914470105BA6A8A8B905E1F70
+  Provisional manifest ID: cotm-enemies
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\familiars.hodmod
+  Size: 8078; SHA-256 before/after: C16A4F6495F1F50E77F9F21A31777A5183C471D108FB5F0831F3740B21D4D9CB / C16A4F6495F1F50E77F9F21A31777A5183C471D108FB5F0831F3740B21D4D9CB
+  Provisional manifest ID: familiars
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\glyphs.hodmod
+  Size: 4797; SHA-256 before/after: 0792B8B3030ED55BAD29886231B5B7C967B8F4CDC8713E0DFD8F74CB40FFF80D / 0792B8B3030ED55BAD29886231B5B7C967B8F4CDC8713E0DFD8F74CB40FFF80D
+  Provisional manifest ID: glyphs
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\nathan.hodmod
+  Size: 955571; SHA-256 before/after: 3260FA4D9AF2DCCA7A7CE53A062367D5071143CB776C8AC5F94491A421D9824F / 3260FA4D9AF2DCCA7A7CE53A062367D5071143CB776C8AC5F94491A421D9824F
+  Provisional manifest ID: nathan
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\shield-rod.hodmod
+  Size: 5953; SHA-256 before/after: 8B22A71A13EC862AB0BA934D4B043EB06264F16EB8C164ED23D6A13B49104905 / 8B22A71A13EC862AB0BA934D4B043EB06264F16EB8C164ED23D6A13B49104905
+  Provisional manifest ID: shield-rod
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\sound-heap.hodmod
+  Size: 1454; SHA-256 before/after: BE10733A2FB7F810160A9BFA526090C9A999B11D23D66FF58F342EF1FF294D1B / BE10733A2FB7F810160A9BFA526090C9A999B11D23D66FF58F342EF1FF294D1B
+  Provisional manifest ID: sound-heap
+--- Directory: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods ---
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\lucky-armor-nathan-test.hodmod
+  Size: 895; SHA-256 before/after: AD21C7DA65CE9B431F38624DC54827E9E3214D4AC869F0BC3A6AD419693A616A / AD21C7DA65CE9B431F38624DC54827E9E3214D4AC869F0BC3A6AD419693A616A
+  Provisional manifest ID: lucky-armor-nathan-test
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\policy-code-retry-e35951580be5.hodmod
+  Size: 555; SHA-256 before/after: 7AFE916048CCF7DDAAC7F35A3B8F907EFFCE33F29193BE37A2CCF16DC4643A68 / 7AFE916048CCF7DDAAC7F35A3B8F907EFFCE33F29193BE37A2CCF16DC4643A68
+  Provisional manifest ID: policy-code-retry-e35951580be5
+Candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\policy-memory-d670acbcdb55.hodmod
+  Size: 562; SHA-256 before/after: 489256804397BA4D8638E8A5538D8695BE8CFD05ECAA19842EB11F1E06BD713D / 489256804397BA4D8638E8A5538D8695BE8CFD05ECAA19842EB11F1E06BD713D
+  Provisional manifest ID: policy-memory-d670acbcdb55
+--- Provisional ID groups ---
+ID=charlotte-jump-kick; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=F20B014953AB74A520D4A77B85042F4FC6318ED325AFA989A548C8BBF1774C3D; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\charlotte-jump-kick.hodmod
+ID=charlotte-triple-jump; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=7D9F6CF392FA89151B29BFC80D39E70DA000F6BC01A806FB9E16013FFF6101C7; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\charlotte-triple-jump.hodmod
+ID=collision-shapes; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=298D56AA30E031922AB9FDA320DC97AEF6A75E6229AE891F6F91CFF55AE1BC25; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\collision-shapes.hodmod
+ID=cotm-enemies; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=02FDD05F30451E5BBA751E9956701AE075F9BC9914470105BA6A8A8B905E1F70; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\cotm-enemies.hodmod
+ID=familiars; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=C16A4F6495F1F50E77F9F21A31777A5183C471D108FB5F0831F3740B21D4D9CB; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\familiars.hodmod
+ID=glyphs; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=0792B8B3030ED55BAD29886231B5B7C967B8F4CDC8713E0DFD8F74CB40FFF80D; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\glyphs.hodmod
+ID=nathan; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=3260FA4D9AF2DCCA7A7CE53A062367D5071143CB776C8AC5F94491A421D9824F; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\nathan.hodmod
+ID=shield-rod; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=8B22A71A13EC862AB0BA934D4B043EB06264F16EB8C164ED23D6A13B49104905; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\shield-rod.hodmod
+ID=sound-heap; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=BE10733A2FB7F810160A9BFA526090C9A999B11D23D66FF58F342EF1FF294D1B; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\sound-heap.hodmod
+ID=lucky-armor-nathan-test; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=AD21C7DA65CE9B431F38624DC54827E9E3214D4AC869F0BC3A6AD419693A616A; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\lucky-armor-nathan-test.hodmod
+ID=policy-code-retry-e35951580be5; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=7AFE916048CCF7DDAAC7F35A3B8F907EFFCE33F29193BE37A2CCF16DC4643A68; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\policy-code-retry-e35951580be5.hodmod
+ID=policy-memory-d670acbcdb55; count=1; SINGLE OBSERVED CANDIDATE ONLY
+  SHA-256=489256804397BA4D8638E8A5538D8695BE8CFD05ECAA19842EB11F1E06BD713D; path=D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\policy-memory-d670acbcdb55.hodmod
+Candidates encountered: 12; inspections with matching hashes: 12; bounded inventory complete: True
+Even a complete bounded inventory is not global: unsearched paths, non-atomic changes and duplicate JSON keys remain possible.
+Loader-selected identity: UNKNOWN. Native-plugin authorization: NOT IMPLEMENTED; no plugin loading performed.

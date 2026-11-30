@@ -1,0 +1,47 @@
+{
+ "charlotte-triple-jump": {
+  "enabled": true,
+  "order": 1
+ },
+ "charlotte-jump-kick": {
+  "enabled": true,
+  "order": 2
+ },
+ "cotm-enemies": {
+  "enabled": true,
+  "order": 3
+ },
+ "familiars": {
+  "enabled": true,
+  "order": 4
+ },
+ "glyphs": {
+  "enabled": true,
+  "order": 5
+ },
+ "nathan": {
+  "enabled": true,
+  "order": 6
+ },
+ "shield-rod": {
+  "enabled": true,
+  "order": 7
+ },
+ "collision-shapes": {
+  "order": 9
+ },
+ "sound-heap": {
+  "order": 8,
+  "enabled": true
+ },
+ "lucky-armor-nathan-test": {
+  "enabled": true,
+  "order": 0
+ },
+ "policy-code-retry-e35951580be5": {
+  "order": 10
+ },
+ "policy-memory-d670acbcdb55": {
+  "order": 11
+ }
+}

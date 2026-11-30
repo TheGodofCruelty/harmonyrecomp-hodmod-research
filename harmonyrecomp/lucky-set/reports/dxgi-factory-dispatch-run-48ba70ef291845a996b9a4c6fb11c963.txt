@@ -1,0 +1,37 @@
+FACTORY-DISPATCH CONTROL: the game-named executable is a TEST HOST, not the game.
+This executes the copied real proxy and dummy chain, including proxy initialization.
+This directory is NOT an OS security sandbox. Dummy chain must NEVER be installed.
+Source build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-build-95aadcd264de440ab56bdd296d210e7c
+Fresh run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-run-48ba70ef291845a996b9a4c6fb11c963
+Game-root proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-build-95aadcd264de440ab56bdd296d210e7c\harmonyrecomp.exe: 95EF2CDF0AAC0F19E70F50B13226392C22660AA17AB4D6579A5F3347305FB292
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-build-95aadcd264de440ab56bdd296d210e7c\dxgi.dll: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-build-95aadcd264de440ab56bdd296d210e7c\dxgi.chain.dll: 848D578B00EA39333146E9CCB5B5B3AAF0D620BC59E959A9FAB9A64814295630
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-run-48ba70ef291845a996b9a4c6fb11c963\harmonyrecomp.exe: 95EF2CDF0AAC0F19E70F50B13226392C22660AA17AB4D6579A5F3347305FB292
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-run-48ba70ef291845a996b9a4c6fb11c963\dxgi.dll: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-factory-dispatch-run-48ba70ef291845a996b9a4c6fb11c963\dxgi.chain.dll: 848D578B00EA39333146E9CCB5B5B3AAF0D620BC59E959A9FAB9A64814295630
+The fresh directory contains only the three checked inputs before execution.
+Starting the isolated test host. Timeout: 20 seconds.
+Timed out: False
+Exit code: 0
+--- stdout ---
+Loading copied REAL proxy; initialization may have side effects.
+PASS: direct dummy factory returned E_NOTIMPL and cleared output.
+PASS: proxy factory by name exhibited the dummy's sentinel behavior.
+PASS: proxy factory by ordinal 10 exhibited the dummy's sentinel behavior.
+PASS: missing chain Factory1 returned E_NOTIMPL without changing output.
+SANDBOX ONLY: no real DXGI forwarding, game compatibility, hooks or mods tested.
+
+--- stderr ---
+
+Interpret the exit code and each host observation separately. This is not a game or real DXGI forwarding test.
+Game-root proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root proxy unchanged: True
+Game-root executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root executable unchanged: True
+Game-root chain exists after: False
+--- Run directory entries after execution ---
+dxgi.chain.dll ; directory=False
+dxgi.dll ; directory=False
+harmonyrecomp.exe ; directory=False

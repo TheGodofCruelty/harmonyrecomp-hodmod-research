@@ -1,0 +1,31 @@
+READ-ONLY LIVE REXRUNTIME DXGI IMPORT BINDING SNAPSHOT
+Reads another process using query/read access. No target code is called, injected, or written.
+Add-Type compiles a local helper in this PowerShell process; it is not injected into the game.
+The game may exit or change during inspection; module paths, IAT and hashes are not an atomic snapshot.
+Disk hashes do not verify loaded bytes. Address containment does not prove calls, behavior or absence of hooks.
+UTC: 2026-11-30T09:39:04.7427373Z
+Current directory: D:\Games\Retro\Recompiles\harmonyrecomp
+RexRuntime before: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll ; disk SHA-256: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Game-root proxy before: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; disk SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Selected disk hashes match the previous module-import audits; loaded memory is not hash-verified.
+Candidate PID 9852: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+Selected PID: 9852; start time: 2026-11-30T10:08:21.8376141+01:00
+Initial loaded-module snapshot entries: 180
+RexRuntime module: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll ; base 0x00007FFF8E730000 ; size 0xD3F000
+DXGI-named module: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; base 0x00007FFF95EC0000 ; size 0x136000
+DXGI-named module: C:\Windows\system32\dxgi.dll ; base 0x00007FF891BA0000 ; size 0xF6000
+Live ordinary import directory: RVA 0xA94010 ; size 600
+Found dxgi.dll ordinary descriptor: INT RVA 0xA94310; IAT RVA 0xA957B0
+CreateDXGIFactory1 IAT slot: RVA 0xA957B0 ; address 0x00007FFF8F1C57B0
+Observed IAT target: 0x00007FFF95EC1090
+Initial snapshot modules containing target: 1
+  Target-containing module: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; base 0x00007FFF95EC0000 ; target RVA 0x1090
+Second IAT read: 0x00007FFF95EC1090; matches first: True
+Later module snapshot: matching RexRuntime path/base/size count=1; modules containing first target=1
+  Later target-containing module: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; base 0x00007FFF95EC0000
+SNAPSHOT FINISHED within scope; review both reads and both module snapshots for changes.
+This does not trace calls, follow instructions or forwarding, identify the original loader, or prove game-chain compatibility.
+RexRuntime after: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll ; disk SHA-256: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+RexRuntime disk hash matches before: True
+Game-root proxy after: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; disk SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Proxy disk hash matches before: True

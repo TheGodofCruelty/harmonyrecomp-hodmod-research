@@ -1,0 +1,19 @@
+PREPARATION ONLY: no host, proxy, DLL or game is executed.
+harmonyrecomp.exe in each folder is a renamed test host, not the game.
+The dummy chain is NOT a working DXGI implementation; never install it.
+Control directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-game-name-control-767bb134089a4a61ba71819f7ed9a0c3
+Source sandbox: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-chain-sandbox-fa74c4688ab3445e83e660bc2ce6e552
+Game-root proxy before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+
+[with-chain]
+harmonyrecomp.exe SHA-256: 7234A15C879B1D217FF9A9D94548895224B56AA5B4B3FF1ABE3944C9EF74A4E0
+dxgi.dll SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+dxgi.chain.dll SHA-256: 848D578B00EA39333146E9CCB5B5B3AAF0D620BC59E959A9FAB9A64814295630
+
+[without-chain]
+harmonyrecomp.exe SHA-256: 7234A15C879B1D217FF9A9D94548895224B56AA5B4B3FF1ABE3944C9EF74A4E0
+dxgi.dll SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+dxgi.chain.dll: absent
+
+Game-root proxy after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+PREPARATION SUCCEEDED. Await separate execution review.

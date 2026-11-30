@@ -1,0 +1,43 @@
+READ-ONLY EXECUTABLE IMPORT AUDIT; no game, target DXGI DLL or graphics code is executed.
+Enumerates ordinary and delay-import module descriptors; lists names or ordinals for literal dxgi.dll only.
+Does not inspect other modules, API-set aliases, dynamic LoadLibrary/GetProcAddress calls, or runtime use.
+Static declaration, export presence, and successful forwarding are different observations.
+UTC: 2026-11-30T00:19:05.3921785Z
+Executable path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+Bytes parsed: 48153600
+SHA-256 of parsed bytes: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Matches prior test-host control executable hash: True
+Machine: 0x8664 (x64); PE32+; sections: 7; data directories declared: 16
+
+=== Ordinary imports ===
+Directory RVA: 0x02C50BA0; declared size: 420
+  Module: rexruntime.dll
+  Module: WS2_32.dll
+  Module: IPHLPAPI.DLL
+  Module: WINMM.dll
+  Module: WINHTTP.dll
+  Module: SHELL32.dll
+  Module: KERNEL32.dll
+  Module: ole32.dll
+  Module: MSVCP140.dll
+  Module: VCRUNTIME140.dll
+  Module: api-ms-win-crt-locale-l1-1-0.dll
+  Module: api-ms-win-crt-stdio-l1-1-0.dll
+  Module: api-ms-win-crt-runtime-l1-1-0.dll
+  Module: api-ms-win-crt-math-l1-1-0.dll
+  Module: api-ms-win-crt-time-l1-1-0.dll
+  Module: api-ms-win-crt-filesystem-l1-1-0.dll
+  Module: api-ms-win-crt-environment-l1-1-0.dll
+  Module: api-ms-win-crt-convert-l1-1-0.dll
+  Module: api-ms-win-crt-heap-l1-1-0.dll
+  Module: api-ms-win-crt-string-l1-1-0.dll
+Descriptor count: 20; dxgi.dll descriptors: 0
+No literal dxgi.dll descriptor in the successfully parsed Ordinary directory.
+
+=== Delay-load imports ===
+Directory RVA: 0x00000000; declared size: 0
+Directory is absent.
+
+AUDIT COMPLETE within stated scope.
+Current executable SHA-256 after audit: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Current file matches parsed bytes: True

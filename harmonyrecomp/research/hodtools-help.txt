@@ -1,0 +1,18 @@
+﻿hodtools.exe : HoD tools as one program: what the release package's launchers start (compiled into hodtools.exe with 
+Nuitka by
+In Zeile:7 Zeichen:5
++     & $tool --help 2>&1 | Out-String |
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (HoD tools as on... with Nuitka by:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+tools/build_exe.py; in this checkout `python tools/hodtools.py <command>` does the same).
+
+  hodtools editor [--port 8765] [--no-browser]     the level editor (builds its library from the game's files first)
+  hodtools loader [--no-browser]                   the Mod Loader
+  hodtools play --stage stageNN_NN [...]            start the game straight into a stage (what the editor's Play runs)
+  hodtools use-game <harmonyrecomp.exe> | --default which game the tools use
+
+The editor and the loader also run these themselves: editor-server, loader-server, extract-library,
+extract-portraits, extract-sprites, extract-gimmick-sprites.
+

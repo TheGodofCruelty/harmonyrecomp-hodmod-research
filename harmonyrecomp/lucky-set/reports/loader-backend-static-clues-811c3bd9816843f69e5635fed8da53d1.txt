@@ -1,0 +1,114 @@
+STATIC READ-ONLY LOADER BACKEND CLUE INVENTORY. Writes only this new Research report.
+Reads two installed executable files as bytes; lists direct metadata only in loader_data and built. Does not execute them, load DLLs, or read save contents.
+Report can contain installation paths, filenames and short executable string excerpts; review before sharing.
+Binary substring hits are leads only, not proof of executed paths, selected packages, loader authority, or activation. Packed/compressed content can hide strings; no hit does not imply absence.
+Offsets are byte offsets in disk files, not memory addresses. Matching hashes are non-atomic snapshots; immediate directory enumeration is capped and unsorted.
+UTC: 2026-11-30T16:31:46.7388281Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Script SHA-256: 33D21807AD3A5D1DDD8D9E2A7AA8EBE69B82E3855F683D4438DC7A22780E27AB
+No selected process names observed; not a comprehensive process check.
+--- Loader data immediate metadata ---
+Directory: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data
+  FILE name=.lock; bytes=0; modified_utc=2026-11-28T11:10:52.0000002Z; reparse=False
+  DIR name=built; bytes=-; modified_utc=2026-11-29T17:59:24.0070427Z; reparse=False
+  DIR name=features; bytes=-; modified_utc=2026-11-28T11:36:14.4846429Z; reparse=False
+  DIR name=hodmods; bytes=-; modified_utc=2026-11-30T12:25:23.0511270Z; reparse=False
+  FILE name=hodmods.json; bytes=698; modified_utc=2026-11-30T12:52:36.1560446Z; reparse=False
+  DIR name=hodmod_backups; bytes=-; modified_utc=2026-11-28T16:03:18.7231356Z; reparse=False
+  DIR name=mods; bytes=-; modified_utc=2026-11-28T11:17:39.4222634Z; reparse=False
+  FILE name=mods.json; bytes=832; modified_utc=2026-11-28T11:17:39.4501887Z; reparse=False
+  DIR name=save_backups; bytes=-; modified_utc=2026-11-30T12:38:40.3268779Z; reparse=False
+Entries reported: 9 (enumeration order, not sorted). No child contents read.
+--- Built output root immediate metadata ---
+Directory: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built
+  DIR name=5844abea691e1c29; bytes=-; modified_utc=2026-11-30T09:08:19.3670600Z; reparse=False
+Entries reported: 1 (enumeration order, not sorted). No child contents read.
+--- Tools backend ---
+Path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Size before: 70901760
+SHA-256 before scan: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+  HIT term=hodmods.json; encoding=ASCII; file_offset=0x3E8CDAB; context=rary.apath.wfwswv.aMOD_STATE_FILE.aloader_data.uhodmods.json.uutf-8.asafejson.aload.T.EOSError.EValueError.E
+  HIT term=hodmods.json; encoding=ASCII; file_offset=0x3FBDD25; context= mod refuses to build on it.urestore that file.uhodmods.json.ustored on, the loader still says the game's ow
+  HIT term=hodmods.json; encoding=ASCII; file_offset=0x3FCCF6E; context=d.C..arun.pT.atmp.astore.abuiltin..akits.amods.uhodmods.json.D.aenabled.aorder.tl.u.hodmod.czip.al2.al4.al6.
+  HIT term=hodmod.json; encoding=ASCII; file_offset=0x3ED9494; context=adZipFile.T.unot a .hodmod (it is a zip holding hodmod.json).ainfolist.aMAX_ENTRIES.aMAX_UNPACKED.T.upatch 
+  HIT term=hodmod.json; encoding=ASCII; file_offset=0x3ED94F1; context=CKED.T.upatch holds too much.ais_dir.afilename.uhodmod.json.T.unot a .hodmod (no hodmod.json inside).upatch
+  HIT term=hodmod.json; encoding=ASCII; file_offset=0x3ED9512; context=dir.afilename.uhodmod.json.T.unot a .hodmod (no hodmod.json inside).upatch holds a file outside files/: %s.
+  HIT term=hodmod.json; encoding=ASCII; file_offset=0x3ED955D; context=holds a file outside files/: %s.ajson.aloads.T.uhodmod.json.adecode.T.uutf-8.T.EValueError.EUnicodeDecodeEr
+  HIT term=loader_data; encoding=ASCII; file_offset=0x3E8CD9E; context=.amod_id.alibrary.apath.wfwswv.aMOD_STATE_FILE.aloader_data.uhodmods.json.uutf-8.asafejson.aload.T.EOSError
+  HIT term=loader_data; encoding=ASCII; file_offset=0x3FCB55D; context=ture is for another game's build doesn't clash.aloader_data.abuilt.amakedirs.awrite_feature_data.urefectio.
+  HIT term=modloader; encoding=ASCII; file_offset=0x3DDD730; context=gv.C..amain..T.aargs.acmd.arest.astart.aserver.amodloader.aplay_chapter.aextract_library.aextract_portrai
+  HIT term=modloader; encoding=ASCII; file_offset=0x3DDD810; context=erver.aeditor.T.aserver.aserver.uloader-server.amodloader.T.amodloader.aplay.aplay_chapter.uextract-libra
+  HIT term=modloader; encoding=ASCII; file_offset=0x3DDD81D; context=.T.aserver.aserver.uloader-server.amodloader.T.amodloader.aplay.aplay_chapter.uextract-library.aextract_l
+  HIT term=modloader; encoding=ASCII; file_offset=0x3DDDDC9; context=gv.C..amain..T.aargs.acmd.arest.astart.aserver.amodloader.aplay_chapter.aextract_library.aextract_portrai
+  HIT term=hodmods; encoding=ASCII; file_offset=0x3E398AE; context=c.aeditor_id.amusic_packs.T.amusic_packs.aneeds_hodmods.T.aneeds_hodmods.amade_with.aversion.aEDITOR.a_
+  HIT term=hodmods; encoding=ASCII; file_offset=0x3E398BF; context=ic_packs.T.amusic_packs.aneeds_hodmods.T.aneeds_hodmods.amade_with.aversion.aEDITOR.a_level_format.T.al
+  HIT term=hodmods; encoding=ASCII; file_offset=0x3E39E8A; context=eed.w_.aneeded_game_mods.aFEATURES.amod_loader.aHODMODS.alist.aconfig.T.abuiltin.T.abroken.achapter_nee
+  HIT term=hodmods; encoding=ASCII; file_offset=0x3E3F4DC; context=s tools' HoD proxy can't run it here).aNEEDABLE_HODMODS.C..aserver_bind...T.aself.a__class__..aServer.T
+  HIT term=.hodmod; encoding=ASCII; file_offset=0x3E39CD3; context=aPatch.aTOOLS.amodloader.amods.ucollision-shapes.hodmod.aCAPABILITIES.uthe Extended collision game mod 
+  HIT term=.hodmod; encoding=ASCII; file_offset=0x3E8CCC1; context=f the game mods that come with the tools (their .hodmod files' names)..Y....T.a.0.wfwdubuiltin_mod_ids.
+  HIT term=.hodmod; encoding=ASCII; file_offset=0x3E8CD04; context=s)..Y....T.a.0.wfwdubuiltin_mod_ids.<locals>.T.u.hodmod.afullmatch.u[a-z0-9][a-z0-9-]{0,39}.:nq.nubuilt
+  HIT term=.hodmod; encoding=ASCII; file_offset=0x3ED4AE6; context=ender_song.awav_bytes.uhodlib\gba_m4a.py..hodlib.hodmod.....z.Y....T.a.0.wfw_C..anathan_dss_computed...
+  HIT term=harmonyrecomp.exe; encoding=ASCII; file_offset=0x3DDDBB2; context=at the editor's Play runs).  hodtools use-game <harmonyrecomp.exe> | --default which game the tools use..The edit
+  HIT term=harmonyrecomp.exe; encoding=ASCII; file_offset=0x3DDE31C; context=at the editor's Play runs).  hodtools use-game <harmonyrecomp.exe> | --default which game the tools use..The edit
+  HIT term=harmonyrecomp.exe; encoding=ASCII; file_offset=0x3E2E917; context= run from this exe file (a full path; None: any harmonyrecomp.exe), never another.    install's game running at t
+  HIT term=harmonyrecomp.exe; encoding=ASCII; file_offset=0x3E2E983; context= at the same time..C..afind_pid..T.aname.apid..uharmonyrecomp.exe.aprocs.afind_pid.u is not running.uThe game's p
+  HIT term=dxgi.chain.dll; encoding=ASCII; file_offset=0x3EC67B2; context=i.dll that is not ours (another mod) is kept as dxgi.chain.dll, which the proxy forwards to, and put back.    
+  HIT term=dxgi.chain.dll; encoding=ASCII; file_offset=0x3EC6F16; context=dxgi.dll proxy for HarmonyRecomp enemy modules.udxgi.chain.dll.ahodmods.D.urexruntimerd.dll.urexruntime.dll.ad
+  HIT term=PyInstaller; encoding=ASCII; file_offset=0x3D968FC; context=  .C..a_remove_path_after_delay..T.aself.apath.apyinstaller.aexecutable..aViewer.afrozen.a_MEIPASS.aexecuta
+  HIT term=_MEIPASS; encoding=ASCII; file_offset=0x3D96926; context=path.apyinstaller.aexecutable..aViewer.afrozen.a_MEIPASS.aexecutable.ashutil.awhich.T.apython3.asubproce
+  HIT term=hodmods.json; encoding=ASCII; file_offset=0x4047544; context=a mod without any..C..asaved.sT.aself.ws.aMods.uhodmods.json.aitems.u{mod id: {"enabled", "options", "order"
+  HIT term=loader_data; encoding=ASCII; file_offset=0x401332F; context=CHAPTERS.aexe.uharmonyrecomp.exe.acontent_root.aloader_data.aDATA.C..u<lambda>...T.aname.adefault.astore..u
+  HIT term=loader_data; encoding=ASCII; file_offset=0x404950F; context=.T.w\w/T.w/uCopy every profile's save folder to loader_data/save_backups/<time>_<why>/<profile>/... -> that
+  HIT term=PyInstaller; encoding=ASCII; file_offset=0x4129B87; context=locals>.uhugepage_setup.<locals>.<genexpr>.C..a_pyinstaller_hooks_dir...T.aPath..aPath.awith_name.T.a_pyins
+  HIT term=PyInstaller; encoding=ASCII; file_offset=0x4129BBD; context=aller_hooks_dir...T.aPath..aPath.awith_name.T.a_pyinstaller.aresolve.uNumPy.=====..Provides.  1. An array o
+  HIT term=PyInstaller; encoding=ASCII; file_offset=0x412D46E; context=.0 transition and is ignored after NumPy 2.2..a_pyinstaller_hooks_dir.unumpy\__init__.py..numpy.core._dtype
+Bytes scanned: 70901760
+  Summary term=hodmods.json; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=hodmods.json; encoding=UTF16LE-ASCII; reported=0
+  Summary term=hodmod.json; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=hodmod.json; encoding=UTF16LE-ASCII; reported=0
+  Summary term=loader_data; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=loader_data; encoding=UTF16LE-ASCII; reported=0
+  Summary term=modloader; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=modloader; encoding=UTF16LE-ASCII; reported=0
+  Summary term=hodmods; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=hodmods; encoding=UTF16LE-ASCII; reported=0
+  Summary term=.hodmod; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=.hodmod; encoding=UTF16LE-ASCII; reported=0
+  Summary term=harmonyrecomp.exe; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=harmonyrecomp.exe; encoding=UTF16LE-ASCII; reported=0
+  Summary term=dxgi.chain.dll; encoding=ASCII; reported=2
+  Summary term=dxgi.chain.dll; encoding=UTF16LE-ASCII; reported=0
+  Summary term=PyInstaller; encoding=ASCII; reported=4 (cap reached; further matches not counted)
+  Summary term=PyInstaller; encoding=UTF16LE-ASCII; reported=0
+  Summary term=_MEIPASS; encoding=ASCII; reported=1
+  Summary term=_MEIPASS; encoding=UTF16LE-ASCII; reported=0
+SHA-256 after scan: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764; matches before: True
+--- Tools launcher ---
+Path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe
+Size before: 239616
+SHA-256 before scan: C522AF106CB40D5EDFE190FDDF5D8B768B056E43CACFD01BB09CF4BBC10AF2A7
+Bytes scanned: 239616
+  Summary term=hodmods.json; encoding=ASCII; reported=0
+  Summary term=hodmods.json; encoding=UTF16LE-ASCII; reported=0
+  Summary term=hodmod.json; encoding=ASCII; reported=0
+  Summary term=hodmod.json; encoding=UTF16LE-ASCII; reported=0
+  Summary term=loader_data; encoding=ASCII; reported=0
+  Summary term=loader_data; encoding=UTF16LE-ASCII; reported=0
+  Summary term=modloader; encoding=ASCII; reported=0
+  Summary term=modloader; encoding=UTF16LE-ASCII; reported=0
+  Summary term=hodmods; encoding=ASCII; reported=0
+  Summary term=hodmods; encoding=UTF16LE-ASCII; reported=0
+  Summary term=.hodmod; encoding=ASCII; reported=0
+  Summary term=.hodmod; encoding=UTF16LE-ASCII; reported=0
+  Summary term=harmonyrecomp.exe; encoding=ASCII; reported=0
+  Summary term=harmonyrecomp.exe; encoding=UTF16LE-ASCII; reported=0
+  Summary term=dxgi.chain.dll; encoding=ASCII; reported=0
+  Summary term=dxgi.chain.dll; encoding=UTF16LE-ASCII; reported=0
+  Summary term=PyInstaller; encoding=ASCII; reported=0
+  Summary term=PyInstaller; encoding=UTF16LE-ASCII; reported=0
+  Summary term=_MEIPASS; encoding=ASCII; reported=0
+  Summary term=_MEIPASS; encoding=UTF16LE-ASCII; reported=0
+SHA-256 after scan: C522AF106CB40D5EDFE190FDDF5D8B768B056E43CACFD01BB09CF4BBC10AF2A7; matches before: True
+No package-selection, game-session association or native-plugin authorization is established by this report.

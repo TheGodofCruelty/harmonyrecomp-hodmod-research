@@ -1,0 +1,20 @@
+Lucky clone probe: read-only comparison; do not launch the game with the probe enabled
+Content root: C:\Users\TheGodofCruelty\Documents\harmonyrecomp
+Base SHA-256: E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Expected: cloned source recipe row 140 with requested overrides; one-row GURD first=250.
+A matching table confirms bytes only, not registration, text lookup, shop behavior or save safety.
+Guard table candidates: 5; enumeration errors: 0
+
+Candidate: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\item\guardset_dlc61.dat
+SHA-256: 84F4F48A719D03BCC16E8F21C9D0826F4D6C36EA1ED2CF02D121FD45C229FF9C
+Exact expected clone bytes: True; differing bytes: 0
+0000: 47 55 52 44 00 00 00 01 00 00 00 01 00 00 00 FA
+0010: 00 00 00 00 00 00 00 00 00 00 00 00 00 CB 00 01
+0020: 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0040: 00 00 00 00 00 00 00 00 00 00 00 63 00 07 00 07
+0050: 00 07 00 0A 00 8C 00 00 04 D2 00 00 00 04 00 01
+0060: 00 D2
+English bank: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\text\textres61_en.txrc; bytes=128; SHA-256=C74DC83C1600ECD54B60E870C77EAFCE5D1729364C75F30AC0CA9C63A6B401DB
+
+First=250 one-row GURD candidates: 1

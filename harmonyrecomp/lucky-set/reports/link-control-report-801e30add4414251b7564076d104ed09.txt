@@ -1,0 +1,300 @@
+SOUL DISPATCHER: UNMODIFIED RECOMPILED-OBJECT LINK-ONLY CONTROL
+Outputs and temporary files under Research; no Ninja, compile, game launch, or intentional installation writes.
+Local paths and environment values can contain personal information.
+UTC: 2026-11-29T20:38:44.2185803Z
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-recompiled-link-control-801e30add4414251b7564076d104ed09
+build.ninja SHA-256: C4819CC11C034455232258A07B6C7BF42EDF7A1A41FC8E980251302CB4BB7089; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\build.ninja
+clang++ SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+lld-link SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+Game executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B; D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+Release executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\harmonyrecomp.exe
+Dispatcher object SHA-256 before: EBC1589F0273E79AE575587FA76B953C3093B7B6034184F129A196FA44D03024; D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.21.cpp.obj
+Copied unmodified source SHA-256: 8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD; D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-c5253169eb3c4f81b8386f8f87a551cd\harmonyrecomp_recomp.21.cpp
+Recompiled dispatcher object SHA-256: CC0321E2BC1FA274ACBCD94C72983D0BB14DEE2B3476009500D247B0F4FE4ADC; D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-c5253169eb3c4f81b8386f8f87a551cd\harmonyrecomp_recomp.21.cpp.obj
+INPUT SHA-256 8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD  D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-c5253169eb3c4f81b8386f8f87a551cd\harmonyrecomp_recomp.21.cpp
+
+=== Explicit objects and absolute SDK library inputs ===
+INPUT SHA-256 A57E44DD8D5779C05A29BBE51193CC0FF0129892C2B0420684158AA7541D9B14  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\main.cpp.obj
+INPUT SHA-256 0B8DAD27E73B6B8B538F22CD6E215769F54A7BA8120A6C2357B3DE8E18EF8A93  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\graphics_menu.cpp.obj
+INPUT SHA-256 82F0696BB2D9557879BA1EEC028B6844B5CCDF1EAB050CAB8B0BBC11CA813572  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\notice.cpp.obj
+INPUT SHA-256 450CE74BE298CB24DF79870EF4825C6B7175980ED3E5C0206ABE6B18BFC22389  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\update_check.cpp.obj
+INPUT SHA-256 51F15C256D46172E116C3D5E298767AFCF94BA61A8B5F3AB462D92F6614CC36A  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\saves.cpp.obj
+INPUT SHA-256 541BEACC6F2EDABF7D7B39526E70AD0938707CFB14ACD0BEDBD2B530B3B0D258  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\widescreen.cpp.obj
+INPUT SHA-256 3F60E184CABDCB6FA71C82765263F566CA3F6F3EBB70ED3971D75384F79DCBB2  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\controller_remap.cpp.obj
+INPUT SHA-256 3F570963879D4EBED9601CDE4CB228CA38BDA254BE57480DB60395B115F338AB  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\controls_menu.cpp.obj
+INPUT SHA-256 F8CF0FB030DD3DC636C9D9C8D49B038FD5E39FC482A1014164F73ACA615DBF92  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\online_menu.cpp.obj
+INPUT SHA-256 B8C9DED5D95D8EDED5E8E80CD3E6D5E598DA28A89C1027466DEAE26E1ACD94E2  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\crash_log.cpp.obj
+INPUT SHA-256 259D0C0D8F6D1319F1C6FCF9E119753886FD1707952AA5D1E0B0CE966DF10F19  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\dlc.cpp.obj
+INPUT SHA-256 CC94EC3B75C120ADF9938D9788B1076E04372D5BAA1E2DD53D6976C04CBA5925  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\framerate_fixes.cpp.obj
+INPUT SHA-256 5C59636DB8494539B6B9BEA8E05C42D60B66F8885F7B9538E8ED2B0F5186E477  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\game_fixes.cpp.obj
+INPUT SHA-256 7254B0FA9B4ED7D742C7B3557D611B8FEA9F3DA2BEB99AFE99C51887BEC25CCC  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\gamesock.cpp.obj
+INPUT SHA-256 8FB236B328546C71282F8B70BBE126DAB81C847A7DFA210F342ADE2CE6F103F2  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\hooks.cpp.obj
+INPUT SHA-256 F277F8E2E93815B7C786D57B35CC6703A063245BD5471C7F95BD2ABAA274433D  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\lobby.cpp.obj
+INPUT SHA-256 92136C97B6EC11587CB529901CDEB76B2A5E011B577C619C0CBB8FBCB53F08BE  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\netplay.cpp.obj
+INPUT SHA-256 9B9B2792ED400C6EF00AACDB584F6C81F431EC474F0895899FF0FF749EE6246E  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\online.cpp.obj
+INPUT SHA-256 4E9076B51F4E7EA3D1359A2F257F1499ECB6370BD019DB98083CF0372DB188CD  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\sessions.cpp.obj
+INPUT SHA-256 0D0CB534113A83DDA45012215F223894F173C40AF95CF9A762E4D1611C7901B9  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\src\netplay\udp.cpp.obj
+INPUT SHA-256 3934F895EF3F1FF0A978B9238BBED3E67664028CE33F331BBB409161381AB75A  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_init.cpp.obj
+INPUT SHA-256 76F13DE674883571047C5F67EA7FBE670C611980FF0E5BE95CA0DB26779932C2  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_register.cpp.obj
+INPUT SHA-256 9B2C047421F6FC84BD3E5C30BCA9F3D3D06C05937E755E7C1A9AFF81B9C152D8  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\module_registry.cpp.obj
+INPUT SHA-256 48CDC86181B2FD16E2C65D2F921F689EF605B80BE333D65068478013EE29AEC9  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.0.cpp.obj
+INPUT SHA-256 B4B7DBC46071A32648E20DDEF02E3016EA681196EC6C7F44C918C340F5B1CCC3  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.1.cpp.obj
+INPUT SHA-256 C9E7D3E317CAD173E14369F9928FD15A42A6B1DB1962EDEA6B4F4C612657DBC3  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.2.cpp.obj
+INPUT SHA-256 6AC1A88C1C97B5AEA00D3EF51C4CEFE8AAD8712A5A25174BA1D9773F81D022FE  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.3.cpp.obj
+INPUT SHA-256 FE03F50D6337B802EAB642C5B80D29365FD83893AACBAA92ED5AA7E89B39A883  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.4.cpp.obj
+INPUT SHA-256 C987771F5D353BCE0C380110D5D4CD1AC9FC386273E23392F89D3DBB7B34636C  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.5.cpp.obj
+INPUT SHA-256 EE7980E993D0FB64FE3DF5F5FF993A2ECEAED2C4F14323BC59A5CEE61853BDFB  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.6.cpp.obj
+INPUT SHA-256 2D399A61D4588E8305F99499765E4D7D49B7D8E00F51C0328B26066E17AED77D  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.7.cpp.obj
+INPUT SHA-256 A588025E8C7DCE3BA2BC3AE9FA87D8F4F88E78C5D003247BC737820713445097  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.8.cpp.obj
+INPUT SHA-256 94C49720617B64B56609ABBCC922FA8607194B4ADFCF225DD5A30812E6E3A5F4  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.9.cpp.obj
+INPUT SHA-256 AE73AEAB96A4AB5FB0BD6D7B6F184226F92196F2E244FED600D64ECA7D69AD92  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.10.cpp.obj
+INPUT SHA-256 C248ADB01193A7D948DCCBDD5DB82F3F008E867DCACDF82AA9C739E9897BA00F  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.11.cpp.obj
+INPUT SHA-256 FFB471B80AA1F852EBDCD4B82D6715DF54E7296B80775A9196F8A1BDCDF4E5BA  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.12.cpp.obj
+INPUT SHA-256 6730B6CC65D16C4F9524778C702FB3FBB7467EE81A736791234AE7A07BCA6A94  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.13.cpp.obj
+INPUT SHA-256 C0BE780002A778F62724F344984B85757F7759B7CDC601ACB1758DB4AE2585AF  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.14.cpp.obj
+INPUT SHA-256 BAB13CC7507FFEA65DED9BFABEA5B1FE0B64C1D998D1112492000B378F91BE06  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.15.cpp.obj
+INPUT SHA-256 E307AD5965B6CD3BF5080CE1C4FCFD1F5752BADA94BF189170819A4678A3E368  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.16.cpp.obj
+INPUT SHA-256 CE96F1CB786B6B4200DE24D72D63CBD8E54DD0565692BA80F46A849197C28A12  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.17.cpp.obj
+INPUT SHA-256 529B9B5028D7BF83AF7EBFFD5E3E6F5AB70B266EB275A40259949EBEA7339F24  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.18.cpp.obj
+INPUT SHA-256 95CF9C8CC75F5232C1EFC734ABCAD08E370BF7F03A32B4545A1D252DFA03B853  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.19.cpp.obj
+INPUT SHA-256 134B58D250E229D4CC5F6F8AD600123C6A59A41A21BC9DD4F9ABC82A3DF4473F  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.20.cpp.obj
+INPUT SHA-256 EBC1589F0273E79AE575587FA76B953C3093B7B6034184F129A196FA44D03024  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.21.cpp.obj
+SUBSTITUTED existing dispatcher object with the hash-checked recompiled object: D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-c5253169eb3c4f81b8386f8f87a551cd\harmonyrecomp_recomp.21.cpp.obj
+INPUT SHA-256 CC0321E2BC1FA274ACBCD94C72983D0BB14DEE2B3476009500D247B0F4FE4ADC  D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-c5253169eb3c4f81b8386f8f87a551cd\harmonyrecomp_recomp.21.cpp.obj
+INPUT SHA-256 93FF204B44BB661B83B0F005C25C23627F8AA39C76256304570373EA3A35A7D8  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.22.cpp.obj
+INPUT SHA-256 794AA1C288DF0311EBAD13593FE065928E598123A65B393207AC8A0F11BCCB71  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.23.cpp.obj
+INPUT SHA-256 A669C9E9FD23485DC6771A08546490855EBD610C1C14B215D290B51655973F79  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.24.cpp.obj
+INPUT SHA-256 7F85BF886DDD36D0FE10137DDB8D6737CF0A7C9B33163C878D43ED8FFE33EB26  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.25.cpp.obj
+INPUT SHA-256 5F186B1DBA5023A0EBF6F329BAB56346E4749F4E100A9BCDE727EB9159BEA3BF  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.26.cpp.obj
+INPUT SHA-256 08311A46137918FD9DAEA45FF0B3B7F260EEC005CFEAE69D022BA484EC41DA5F  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.27.cpp.obj
+INPUT SHA-256 1D0665613114FA547CBE9204358FBA5EC16037DD138F41375C5A6DC6A6834D15  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.28.cpp.obj
+INPUT SHA-256 B24DC4B6CED0C369469CCCB62B67B6EFB9722C6B313AF0C04694EDBC0589BE18  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.29.cpp.obj
+INPUT SHA-256 60266567A0D589E2EA786D5C8C0B68D2FDA347E6BB7EDAA8E17ADFFE258D7B42  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.30.cpp.obj
+INPUT SHA-256 EE239F7B45E1A6629D2046CD293A177DEED7140BB432FCD7FA201365964296C2  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.31.cpp.obj
+INPUT SHA-256 5DF8AF9551C64C4158B7B842E62F2DE3A70E28189107650E88B37DDF602DD83E  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.32.cpp.obj
+INPUT SHA-256 75B0675447B87F03074BDDA064A95645FF4BCCEAE0C4F5831F1EA6B1DC4C2AB0  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.33.cpp.obj
+INPUT SHA-256 5A65EFD2BE866673250E2290577F6C019F48C2DD496D07F9D6141AF6BED90371  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.34.cpp.obj
+INPUT SHA-256 5021BC85D35ED6FAF1A5DB066761B196A62B726F0D5613822D4C3B5934ECF7C0  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.35.cpp.obj
+INPUT SHA-256 0286218566F98C7A7A31A1DFD8885D8B83D9D7EC8C81D6BD8E237B1E16140578  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.36.cpp.obj
+INPUT SHA-256 287272A3C783C96473B6BE17B6E38B85F60F449AFAF2957DD68BF12012F85FDF  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.37.cpp.obj
+INPUT SHA-256 FAF075CDB23779619A411638126BBF5988BA6FEAC786B82C87E9C6D15692DA66  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.38.cpp.obj
+INPUT SHA-256 12F5A8A294DC5E97C85585FEF402A91AFF024F77D6E04A0DB8C37524F9450DAF  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.39.cpp.obj
+INPUT SHA-256 B125A2DD83098AA931DFB83AC48FD1A326CA01DA5830B413FDBADE2EB92E30C0  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.40.cpp.obj
+INPUT SHA-256 F818A9FF14340CA4FC8956E38892D7F72D6E1CC47ED69067A57D4364C89272A6  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.41.cpp.obj
+INPUT SHA-256 63DEF469DB59FA8AD536AA9CFF1DCFDC7BB48B17978CC7E003B73A1F4919E0C0  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.42.cpp.obj
+INPUT SHA-256 6A898AD88182034FDBB94554EC2D222D61D38501B5CE4666C54ED0F55F3677BF  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.43.cpp.obj
+INPUT SHA-256 BE0B7190A7DDD6474263E3AF3802CBBBC34E4ACE44DADDFDBFE6920336BDC55D  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.44.cpp.obj
+INPUT SHA-256 7D58FC5198852E1EAF7951E61CDEFE85FFD3AB59D1643A884E9DF01EF238F7E0  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.45.cpp.obj
+INPUT SHA-256 1CDB105F5460366781A3BF40EAED9C23C0136CD8C2F2AED807B3842470B59F7F  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.46.cpp.obj
+INPUT SHA-256 9DB5B670C2CEFF9F463362D212EB840B8BF34741DEB50B82EF1BD78759385917  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.47.cpp.obj
+INPUT SHA-256 221718C0A1BD4D14706A2AE37F3A53DA1D2CF299F2079ADC6332C15C1DA4E17E  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.48.cpp.obj
+INPUT SHA-256 3D98C332E7A27240F46A5967EA902F32CAB571056E2AE0785BA59D3D53DC0352  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.49.cpp.obj
+INPUT SHA-256 1BDA74B7AC293BBB5D664F661AFE0501A9831B237ECEA33D98934AF0E8DA30B8  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.50.cpp.obj
+INPUT SHA-256 7851A87735ED866F27291BCD810DB1AF399EACDAAE94DD99A5566708746C7B4C  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.51.cpp.obj
+INPUT SHA-256 623F85BF8AF5BBC78750FD35CF20FD1497DC22FAC6263FAFF0AC8C6A5202A326  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.52.cpp.obj
+INPUT SHA-256 FB11C8C021F5C523C09E477BE37D2A1967285F8719608D2E7295C176EC818535  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.53.cpp.obj
+INPUT SHA-256 38B51AC1B8AEB0538F4B7F9BBCAD607FF62C0D1B8BB4ADAD5632812CDA0B6F02  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.54.cpp.obj
+INPUT SHA-256 27F32B2D5136CC4B3C50B727A79A164FD4036E93F532FA1D344A1714FAB45943  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.55.cpp.obj
+INPUT SHA-256 04F46F226F0EA4233C484093DA1D10A973516A85D1376A4C04203E5CCC15CAFD  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.56.cpp.obj
+INPUT SHA-256 8DDED1D715FF61DC79003EC79491345B5EAE8BF6FD514C9C11F87139BDF49F35  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.57.cpp.obj
+INPUT SHA-256 D9C655ED90E8E329CD98B3FA03AB877EED442F97257567E3290210A1BBC1A3FA  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.58.cpp.obj
+INPUT SHA-256 08FCF2B4A43A98023CAF080E7EE3647563D9496D96F0343E37E1657D251D6889  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.59.cpp.obj
+INPUT SHA-256 D86EB3188CBBC35786CE79D600FBF80D9A680DBB0B6B6BBAA46F144403788C8C  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.60.cpp.obj
+INPUT SHA-256 D661BB87F039027B71DE9C548C044F0F6AED2C8B3C1F117BF3F68000ECB09077  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.61.cpp.obj
+INPUT SHA-256 C107E4D5AFE615164934D2B4E968A010A0820A4AD2906196ECC6C79CDCB510EF  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.62.cpp.obj
+INPUT SHA-256 66FE1918200CCBF7D2F829A23D4B8DF7DE67C96969DC5EB60A8810B094D77466  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.63.cpp.obj
+INPUT SHA-256 375EE6744799E68D3949609AFB9D734B5B464B12A6F06A971855ADA2609A3737  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.64.cpp.obj
+INPUT SHA-256 0E3B2DE99167BB0B2BD142DECCECA4EC3292A1F5329C31025883BC06C5DECB08  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\generated\default\harmonyrecomp_recomp.65.cpp.obj
+INPUT SHA-256 3772C42348E8DE66BC533509E876D38DA3C1E8F5FF79A991E81D82D87E29A795  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\D_\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\share\rexglue\windowed_app_main_win.cpp.obj
+INPUT SHA-256 D4251CFFE4387D87BA885B4043E81EC3B6415C12BA386CC71E0D7D769EE77BA9  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\out\build\win-amd64-release\CMakeFiles\harmonyrecomp.dir\D_\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\share\rexglue\rex_app.cpp.obj
+INPUT SHA-256 DBC7ADC57F54956F366DF6151647C526DC33E75E4F9B2E435700F7C5939B61DA  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\lib\rexruntime.lib
+INPUT SHA-256 D83E3A657F0C5E2D386F8ECFDA249C3A41C68F5B9C3DA623E46D70212E57EC4B  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\lib\spdlog.lib
+INPUT SHA-256 090ECFDDEB792E1ADA3B4767465E5712A3996F671002DD6EAA45A585B00A65F6  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\lib\fmt.lib
+INPUT SHA-256 8255B264CEAA4F571EF1568860C1963A516AB6299239068172D6ABFF189ACAEA  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\lib\SDL3-static.lib
+INPUT SHA-256 D3DDFDAED31C097E1CC450B2CBF2210A9A97FFB763875C00C5B8F77E701393EA  D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\lib\TracyClient.lib
+Explicit object count: 91
+Library token count: 39
+
+=== Current process library environment ===
+LIB=(unset)
+LIBPATH=(unset)
+INCLUDE=(unset)
+VCToolsInstallDir=(unset)
+WindowsSdkDir=(unset)
+WindowsSDKVersion=(unset)
+
+=== Clang response file ===
+-nostartfiles
+-nostdlib
+-O3
+-DNDEBUG
+-D_DLL
+-D_MT
+-Xclang
+--dependent-lib=msvcrt
+-Xlinker
+/subsystem:windows
+-Xlinker
+"/MAP:D:/Games/Retro/Recompiles/harmonyrecomp/Research/soul-dispatcher-recompiled-link-control-801e30add4414251b7564076d104ed09/harmonyrecomp-link-control.map"
+-fuse-ld=lld-link
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/main.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/graphics_menu.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/notice.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/update_check.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/saves.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/widescreen.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/controller_remap.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/controls_menu.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/online_menu.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/crash_log.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/dlc.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/framerate_fixes.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/game_fixes.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/gamesock.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/hooks.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/lobby.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/netplay.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/online.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/sessions.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/src/netplay/udp.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_init.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_register.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/module_registry.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.0.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.1.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.2.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.3.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.4.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.5.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.6.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.7.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.8.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.9.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.10.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.11.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.12.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.13.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.14.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.15.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.16.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.17.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.18.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.19.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.20.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/Research/soul-dispatcher-compile-control-c5253169eb3c4f81b8386f8f87a551cd/harmonyrecomp_recomp.21.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.22.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.23.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.24.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.25.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.26.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.27.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.28.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.29.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.30.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.31.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.32.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.33.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.34.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.35.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.36.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.37.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.38.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.39.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.40.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.41.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.42.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.43.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.44.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.45.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.46.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.47.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.48.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.49.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.50.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.51.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.52.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.53.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.54.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.55.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.56.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.57.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.58.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.59.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.60.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.61.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.62.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.63.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.64.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/generated/default/harmonyrecomp_recomp.65.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/D_/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/share/rexglue/windowed_app_main_win.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/src/out/build/win-amd64-release/CMakeFiles/harmonyrecomp.dir/D_/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/share/rexglue/rex_app.cpp.obj"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/rexruntime.lib"
+-lws2_32.lib
+-liphlpapi.lib
+-lwinmm.lib
+-lwinhttp.lib
+-lshell32.lib
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/spdlog.lib"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/fmt.lib"
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/SDL3-static.lib"
+-lkernel32.lib
+-luser32.lib
+-lgdi32.lib
+-limm32.lib
+-lole32.lib
+-loleaut32.lib
+-lversion.lib
+-luuid.lib
+-ladvapi32.lib
+-lsetupapi.lib
+-lhid.lib
+-ldinput8.lib
+"D:/Games/Retro/Recompiles/harmonyrecomp/.setup/package/sdk/lib/TracyClient.lib"
+-lws2_32.lib
+-ldbghelp.lib
+-ldxgi.lib
+-ldxguid.lib
+-lwinmm.lib
+-lshell32.lib
+-lkernel32
+-luser32
+-lgdi32
+-lwinspool
+-lshell32
+-lole32
+-loleaut32
+-luuid
+-lcomdlg32
+-ladvapi32
+-loldnames
+-o
+"D:/Games/Retro/Recompiles/harmonyrecomp/Research/soul-dispatcher-recompiled-link-control-801e30add4414251b7564076d104ed09/harmonyrecomp-link-control.exe"
+-Xlinker
+/MANIFEST:EMBED
+-Xlinker
+"/implib:D:/Games/Retro/Recompiles/harmonyrecomp/Research/soul-dispatcher-recompiled-link-control-801e30add4414251b7564076d104ed09/harmonyrecomp-link-control.lib"
+-Xlinker
+"/pdb:D:/Games/Retro/Recompiles/harmonyrecomp/Research/soul-dispatcher-recompiled-link-control-801e30add4414251b7564076d104ed09/harmonyrecomp-link-control.pdb"
+-Xlinker
+/version:0.0
+
+Starting link with exactly one substituted, hash-checked unmodified compile-control object.
+Link exit code: 0
+Output executable SHA-256: 1C28704DF8AD9EB3FC6D318E01A23F4E8474CA311704467D83848767E4C6C42F
+Output map SHA-256: AF74189BD99E6B5947A614498F13B84760794A080692B29F00FE7A06AE3A75A6
+Output import library SHA-256: 1D6AEED9416D31B9530DA5596E49DD02CCDF5E7B31EA0397960A5459CEDED2AD
+Output PDB SHA-256: NOT FOUND
+RESULT: link succeeded; output was not run or installed.
+
+=== Final fingerprints ===
+Game executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Release executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Dispatcher object SHA-256 after: EBC1589F0273E79AE575587FA76B953C3093B7B6034184F129A196FA44D03024
+build.ninja SHA-256 after: C4819CC11C034455232258A07B6C7BF42EDF7A1A41FC8E980251302CB4BB7089
+Tracked original objects, SDK libraries and compile-control inputs changed or unreadable: 0
+
+=== Link stdout ===
+
+
+=== Link stderr ===
+

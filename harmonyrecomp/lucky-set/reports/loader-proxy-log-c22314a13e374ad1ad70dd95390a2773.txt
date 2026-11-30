@@ -1,0 +1,83 @@
+READ-ONLY EXISTING PROXY LOG INSPECTION; no game or tools execution.
+Reads only game-root hodmods\hodproxy.log; no paths in the log are followed.
+Does not intentionally read package, loader state, table, replacement asset or save contents.
+Writes only this new Research report. Report may include sensitive absolute paths; review before sharing.
+Log may be missing, stale, incomplete or overwritten. No package identity, session PID or authorization is established.
+File hashes and process checks are snapshots, not atomic or comprehensive; filesystem races remain possible.
+UTC: 2026-11-30T18:08:12.9553823Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Script SHA-256: F312686042AEBCC1E43E02EE52329108238D5B9BB11432C9570BF8B7BC3D552F
+No selected process names observed; this is not a comprehensive process check.
+Log path: D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\hodproxy.log
+Log modified UTC: 2026-11-30T09:43:52.1140098Z
+Log bytes: 6223
+Log SHA-256 before: 9178AE16D87B4EAD5D7832B2B1F7BEA6958EDCFAA6D75481BB3B3653DDFD5C4E
+Log SHA-256 after:  9178AE16D87B4EAD5D7832B2B1F7BEA6958EDCFAA6D75481BB3B3653DDFD5C4E
+Split lines: 63
+--- BEGIN EXISTING LOG TEXT (maximum 256 lines; 512 characters each) ---
+     1: hodproxy 2 (dxgi.dll proxy for HarmonyRecomp enemy modules; base clones with AI engine 2)
+     2: modules: extra lists: hodplayermodule dlltest12, hodshotmodules cotm
+     3: modules: built for rexruntime.dll 6AF0C52D 00D3F000; running rexruntime.dll 6AF0C52D 00D3F000: match
+     4: hook: rexruntime.dll!RegisterRecompiledModule hooked (11 module(s) to add)
+     5: redirects: on (110 files: 61 replaced, 49 new, 5 new folders; 0 skipped; hodredirects new-folders)
+     6: features: warning: refectio: sub_824476B8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+     7: features: warning: arma-custos: sub_8245D9A0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+     8: features: warning: arma-custos: sub_824476B8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+     9: features: warning: shield-rod: sub_8245D9A0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    10: features: warning: shield-rod: sub_8244BF10 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    11: features: warning: shield-rod: sub_824476B8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    12: features: warning: shield-rod: sub_8244CA98 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    13: features: warning: shield-rod: sub_82246DF0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    14: features: warning: shield-rod: sub_823C5098 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    15: features: warning: familiars: sub_824476B8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    16: features: warning: familiars: sub_8244CA98 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    17: features: warning: familiars: sub_82246DF0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    18: features: warning: familiars: sub_823C5098 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    19: features: warning: collision-guard: sub_823C5098 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    20: features: warning: nathan-dss: sub_8244CA98 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    21: features: warning: nathan-dss: sub_8245BCA8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    22: features: warning: nathan-dss: sub_823E4AB0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    23: features: warning: nathan-dss: sub_823ED2E0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    24: features: warning: nathan-dss: sub_8245D008 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    25: features: warning: nathan-dss: sub_8245D9A0 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    26: features: warning: nathan-dss: sub_8244BF10 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    27: features: warning: nathan-dss: sub_823C5098 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    28: features: warning: nathan-dss: sub_824476B8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    29: features: warning: nathan-dss: sub_823D2648 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    30: features: warning: nathan-dss: sub_824699B8 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    31: features: warning: nathan-dss: sub_82469D18 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    32: features: warning: nathan-dss: sub_823D4098 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    33: features: warning: nathan-dss: sub_82412880 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    34: features: warning: nathan-dss: sub_82484918 differs from Wrexxial v0.6.0's (game update?): hooked anyway
+    35: refectio: glyph 8, 20 ticks of 1.00 s
+    36: refectio: art data/opd/skill/rfx/p_rfx00.opd (106 frames)
+    37: arma-custos: glyph 9, 60 s, STR 10.0..25.0
+    38: arma-custos: no art (data/opd/skill/acx/p_acx00.opd is not there): nothing is drawn
+    39: nathan-dss: character 12, player vtable 836C28E8, whip item 196, cards 1741/1753/1742
+    40: card-icon: frames 180/181 for characters 2, 12
+    41: features: on (refectio: 3 hooks, arma-custos: 4 hooks, shield-rod: 14 hooks, 2 thunks, familiars: 8 hooks, 2 thunks, collision-guard: 3 hooks, nathan-dss: 22 hooks, card-icon: 6 hooks; 34 hooked functions, 0 ending in an Extended collision port; self-check passed)
+    42: baseclones: stage hook in place
+    43: bcx: no hodmods\baseclones.txt at start: base clones are data only this session
+    44: modules: registered dll/shot/dllshotcerbs.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotCerbs
+    45: modules: registered dll/shot/dllshotlearncerbs.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotLearnCerbs
+    46: modules: registered dll/shot/dllshotpworm.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotPWorm
+    47: modules: registered dll/shot/dllshotsbomb.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotSBomb
+    48: modules: registered dll/shot/dllshotsoulcerbs.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotSoulCerbs
+    49: modules: registered dll/shot/dllshotsoulpworm.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotSoulPWorm
+    50: modules: registered dll/shot/dllshotsoulsbomb.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dllshotSoulSBomb
+    51: modules: registered dll/enemy/dll_cerbs.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_DLL_Cerbs
+    52: modules: registered dll/enemy/dll_pworm.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_DLL_PWorm
+    53: modules: registered dll/enemy/dll_sbomb.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_DLL_SBomb
+    54: modules: registered data/player/dlltest12.dll -> D:\Games\Retro\Recompiles\harmonyrecomp\hodmods\modules\harmonyrecomp_dlltest12
+    55: baseclones: ready (class map of 56 classes)
+    56: baseclones: buer.192 -> buer (822C9678) added
+    57: baseclones: buer.191 -> buer (822C9678) added
+    58: familiars: cards 1763 1762 1764 1765 1766 (ghost, bat, faerie, demon, sword); 76 Faerie steps
+    59: shield-rod: rod item 211 (weapon 160); 139640 quads, 29650 ticks, 158 children, 241 sounds
+    60: features: shield-rod has 576 bytes of guest memory at 41205510
+    61: baseclones: buer.192 -> buer (822C9678) present
+    62: baseclones: buer.191 -> buer (822C9678) present
+    63: 
+--- END EXISTING LOG TEXT ---
+BOUNDED INSPECTION COMPLETE; a missing or uninformative log is not proof of absence.
+No selected package, per-launch binding, proxy table consumption or native-plugin authorization established.

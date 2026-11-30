@@ -1,0 +1,14 @@
+﻿
+
+Hash : E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Path : D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat
+
+
+
+
+
+Hash : 472BE5B07BA44245CCACC12C66D7BA77FDA9267F0CA7717131DD5A0A5AA9F1C0
+Path : D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\text\textres_en.txrc
+
+
+

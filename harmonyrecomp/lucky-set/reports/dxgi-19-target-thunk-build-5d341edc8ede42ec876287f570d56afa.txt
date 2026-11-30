@@ -1,0 +1,77 @@
+BUILD ONLY: compiler/linker execute; no generated DLL, proxy, system DXGI, loader or game is loaded or run.
+TEST-ONLY, HOST-CONFIGURED THUNKS. NULL target calls can crash. NEVER install or use with the game.
+The missing proxy ordinal 18 is intentionally not exported; its actual runtime behavior is not tested here.
+No real DXGI target is selected here. No game, ABI, initialization, concurrency, mod, or compatibility test.
+UTC: 2026-11-30T11:33:17.1271665Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-19-target-thunk-build-5d341edc8ede42ec876287f570d56afa
+Proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+RexRuntime SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+SystemDXGI SHA-256 before: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Linker SHA-256: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+
+=== compile-thunks ===
+Exit code: 0
+--- compile-thunks.stdout.txt ---
+
+--- compile-thunks.stderr.txt ---
+
+
+=== compile-configure ===
+Exit code: 0
+--- compile-configure.stdout.txt ---
+
+--- compile-configure.stderr.txt ---
+
+
+=== link-thunks ===
+Exit code: 0
+--- link-thunks.stdout.txt ---
+
+--- link-thunks.stderr.txt ---
+
+SHA-256 thunks.s: C3C44BBCA225ED5E6FB1AE2E79422277D5E754B7350DE3F5E30959063282DEDB
+SHA-256 configure.c: 74E5699491999C10960985E46370D27D0C9F12D0698C6ECA8DFD9078F7F28F65
+SHA-256 thunks.def: 4D371BF2B01E907CD08D94539D8DA87613CB5C6BC76817D7FC4D7C5DAB699A69
+SHA-256 thunks.obj: 89EC7C2F673B2FD6E499FAE045D990882B05463F4E56F1D24E68F72A1001EA02
+SHA-256 configure.obj: C9F8B2CB855F5B300521A4FDD2DF213B1157DCC0013D484D575E77863F24986A
+SHA-256 dxgi.chain.dll: 3AC3838F9E4CE01BAA826F76F78CB47903CA50F3AF561C9022A3BC097D1ADC33
+SHA-256 thunks.lib: 370E351438A5BFC97E0BF7089CD5006B504F22DAA4FDAC98A22B538250E1809C
+
+=== Offline PE inspection ===
+  ordinal  1: ApplyCompatResolutionQuirking; thunk RVA 0x1000; writable slot RVA 0x3000
+  ordinal  2: CompatString; thunk RVA 0x1006; writable slot RVA 0x3008
+  ordinal  3: CompatValue; thunk RVA 0x100C; writable slot RVA 0x3010
+  ordinal  4: DXGIDumpJournal; thunk RVA 0x1012; writable slot RVA 0x3018
+  ordinal  5: PIXBeginCapture; thunk RVA 0x1018; writable slot RVA 0x3020
+  ordinal  6: PIXEndCapture; thunk RVA 0x101E; writable slot RVA 0x3028
+  ordinal  7: PIXGetCaptureState; thunk RVA 0x1024; writable slot RVA 0x3030
+  ordinal  8: SetAppCompatStringPointer; thunk RVA 0x102A; writable slot RVA 0x3038
+  ordinal  9: UpdateHMDEmulationStatus; thunk RVA 0x1030; writable slot RVA 0x3040
+  ordinal 10: CreateDXGIFactory; thunk RVA 0x1036; writable slot RVA 0x3048
+  ordinal 11: CreateDXGIFactory1; thunk RVA 0x103C; writable slot RVA 0x3050
+  ordinal 12: CreateDXGIFactory2; thunk RVA 0x1042; writable slot RVA 0x3058
+  ordinal 13: DXGID3D10CreateDevice; thunk RVA 0x1048; writable slot RVA 0x3060
+  ordinal 14: DXGID3D10CreateLayeredDevice; thunk RVA 0x104E; writable slot RVA 0x3068
+  ordinal 15: DXGID3D10GetLayeredDeviceSize; thunk RVA 0x1054; writable slot RVA 0x3070
+  ordinal 16: DXGID3D10RegisterLayers; thunk RVA 0x105A; writable slot RVA 0x3078
+  ordinal 17: DXGIDeclareAdapterRemovalSupport; thunk RVA 0x1060; writable slot RVA 0x3080
+  ordinal 19: DXGIGetDebugInterface1; thunk RVA 0x1066; writable slot RVA 0x3088
+  ordinal 20: DXGIReportAdapterConfiguration; thunk RVA 0x106C; writable slot RVA 0x3090
+Parsed SHA-256: 3AC3838F9E4CE01BAA826F76F78CB47903CA50F3AF561C9022A3BC097D1ADC33
+PASS: 19 expected thunk exports, ordinal 18 hole, and ProbeConfigure @21.
+PASS: 19 distinct FF 25 RIP-relative jump entries reference consecutive writable slots.
+Inspection does not prove configuration behavior, initial memory contents, caller ABI, or runtime correctness.
+BUILD AND OFFLINE INSPECTION SUCCEEDED. No output binary was executed.
+Do not run the generated DLL. A separately reviewed host and runner are required.
+Proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Proxy unchanged: True
+Game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game unchanged: True
+RexRuntime SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+RexRuntime unchanged: True
+SystemDXGI SHA-256 after: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+SystemDXGI unchanged: True
+Game-root chain exists after: False

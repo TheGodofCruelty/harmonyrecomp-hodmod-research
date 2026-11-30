@@ -1,0 +1,24 @@
+READ-ONLY LIVE CANDIDATE MENU MANAGER SNAPSHOT
+No process writes, injection, suspension, launch, or changes to game files.
+Paths, process details and memory addresses may be sensitive.
+Captured UTC: 2026-11-29T20:01:14.0363861Z
+PID: 44256; process start: 2026-11-29T18:59:26.4661440+01:00
+Executable: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe; disk SHA-256: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Loaded runtime path: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll; disk SHA-256: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Disk hashes do not authenticate the process memory or generated sources.
+Both anchor tables matched one host mapping candidate: 0x100000000
+Guest global 0x8291D954 -> wrapper=0x42ACE870
+Wrapper +0 -> manager candidate=0x42ADF240
+Manager +832=0 +836=1 +840=0 +844=1
+Manager +916..+919 bytes=05-00-00-00; +920=39
+Entry 0: outer=0x47ADB8C0; +4 raw=0xBF800000
+  outer +128 candidate tag=24 (0x00000018)
+  outer +156 child candidate=0x440C2EF0
+  child +528 back-pointer=0x47ADB8C0; matches outer=True
+  child +348 raw index=12 (0x0000000C)
+  child +352 15 raw words: 0 0 0 0 0 0 0 0 0 0 0 0 32 0 0
+  word at +352[index]=32
+Entry 1: outer=0x00000000; +4 raw=0x45E3DF92
+Entry 2: outer=0x00000000; +4 raw=0xBF800000
+Entry 3: outer=0x00000000; +4 raw=0xBF800000
+Two consecutive captures agreed; this is not atomic and cannot prove object identity, lifetime, slot association or execution.

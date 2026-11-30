@@ -1,0 +1,143 @@
+Read-only Lucky Set GURD package layout comparison
+Both 16-byte/trailer and 20-byte interpretations fit these lengths; row and global-index labels are candidates.
+Does not determine text mapping, runtime load behavior, purchase behavior, or safe index ranges.
+
+=== D:\Games\Retro\Recompiles\harmonyrecomp\assets\data\player\guardset.dat ===
+SHA-256: E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Version=1; count=231; first=0; bytes=18038; expected 20+count*78=18038; matches=True
+First 20 bytes: 47 55 52 44 00 00 00 01 00 00 00 E7 00 00 00 00 00 00 00 00
+Final 4 bytes:  00 00 00 E6
+Row ordinal 139; global-index candidate 139; offsets 16-based=0x2A6A, 20-based=0x2A6E
+  16-based first 8:  00 00 00 BF 00 00 00 98
+  20-based first 8:  00 00 00 98 00 00 00 98
+  20-based +12..19:  00 02 00 00 00 00 01 E1
+  20-based +52..61:  00 00 00 05 00 00 00 07 00 12
+  20-based +66..77:  00 00 4E 20 00 00 00 04 00 00 00 C5
+Row ordinal 140; global-index candidate 140; offsets 16-based=0x2AB8, 20-based=0x2ABC
+  16-based first 8:  00 00 00 C5 00 00 00 99
+  20-based first 8:  00 00 00 99 00 00 00 99
+  20-based +12..19:  00 02 00 00 00 00 07 FF
+  20-based +52..61:  00 00 00 07 00 07 00 07 00 07
+  20-based +66..77:  00 00 00 00 00 00 00 04 00 00 00 D2
+Row ordinal 141; global-index candidate 141; offsets 16-based=0x2B06, 20-based=0x2B0A
+  16-based first 8:  00 00 00 D2 00 00 00 9A
+  20-based first 8:  00 00 00 9A 00 00 00 9A
+  20-based +12..19:  00 02 00 00 00 00 01 E0
+  20-based +52..61:  00 00 00 00 00 00 00 05 00 11
+  20-based +66..77:  00 00 4E 20 00 00 00 04 00 00 00 C2
+Row ordinal 194; global-index candidate 194; offsets 16-based=0x3B2C, 20-based=0x3B30
+  16-based first 8:  00 00 00 94 00 00 00 D4
+  20-based first 8:  00 00 00 D4 00 00 00 D4
+  20-based +12..19:  00 02 00 00 00 00 01 E0
+  20-based +52..61:  00 03 00 00 00 00 00 00 00 0B
+  20-based +66..77:  00 00 2A F8 00 00 00 03 00 00 00 A9
+Row ordinal 195; global-index candidate 195; offsets 16-based=0x3B7A, 20-based=0x3B7E
+  16-based first 8:  00 00 00 A9 00 00 00 D5
+  20-based first 8:  00 00 00 D5 00 00 00 D5
+  20-based +12..19:  00 02 00 00 00 00 07 FF
+  20-based +52..61:  00 00 00 00 00 03 00 02 00 09
+  20-based +66..77:  00 00 18 38 00 00 00 02 00 01 00 99
+Row ordinal 196; global-index candidate 196; offsets 16-based=0x3BC8, 20-based=0x3BCC
+  16-based first 8:  00 01 00 99 00 00 00 D6
+  20-based first 8:  00 00 00 D6 00 00 00 D6
+  20-based +12..19:  00 02 00 00 00 00 07 FF
+  20-based +52..61:  00 00 00 00 00 00 00 00 00 01
+  20-based +66..77:  00 00 01 90 00 00 00 01 00 01 00 86
+
+=== D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat ===
+SHA-256: 8D2B336D302D6D8CA1DCD7771FBBEBA56F417B5D16826523056690C6468B2F7C
+Version=1; count=4; first=236; bytes=332; expected 20+count*78=332; matches=True
+First 20 bytes: 47 55 52 44 00 00 00 01 00 00 00 04 00 00 00 EC 00 00 00 00
+Final 4 bytes:  00 00 00 00
+Row ordinal 0; global-index candidate 236; offsets 16-based=0x10, 20-based=0x14
+  16-based first 8:  00 00 00 00 00 00 00 00
+  20-based first 8:  00 00 00 00 00 00 00 00
+  20-based +12..19:  00 05 00 14 00 00 07 FF
+  20-based +52..61:  00 00 00 00 00 00 00 00 00 00
+  20-based +66..77:  00 00 00 00 00 00 00 03 00 00 00 00
+Row ordinal 1; global-index candidate 237; offsets 16-based=0x5E, 20-based=0x62
+  16-based first 8:  00 00 00 00 00 00 00 01
+  20-based first 8:  00 00 00 01 00 00 00 01
+  20-based +12..19:  00 04 00 01 00 00 07 FF
+  20-based +52..61:  00 00 00 00 00 05 00 05 00 05
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+Row ordinal 2; global-index candidate 238; offsets 16-based=0xAC, 20-based=0xB0
+  16-based first 8:  00 00 00 00 00 00 00 02
+  20-based first 8:  00 00 00 02 00 00 00 02
+  20-based +12..19:  00 03 00 0B 00 00 07 FF
+  20-based +52..61:  00 00 00 05 00 0F 00 00 00 05
+  20-based +66..77:  00 00 00 00 00 00 00 04 00 00 00 00
+
+=== D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat ===
+SHA-256: AC17AEA3FB0B7C494A7475994D0490D97B359CA18719BFC3F8EBB6077B495CE8
+Version=1; count=5; first=231; bytes=410; expected 20+count*78=410; matches=True
+First 20 bytes: 47 55 52 44 00 00 00 01 00 00 00 05 00 00 00 E7 00 00 00 00
+Final 4 bytes:  00 00 00 00
+Row ordinal 0; global-index candidate 231; offsets 16-based=0x10, 20-based=0x14
+  16-based first 8:  00 00 00 00 00 00 00 00
+  20-based first 8:  00 00 00 00 00 00 00 00
+  20-based +12..19:  00 03 00 00 00 00 02 1C
+  20-based +52..61:  00 03 00 00 00 32 00 00 00 08
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+Row ordinal 1; global-index candidate 232; offsets 16-based=0x5E, 20-based=0x62
+  16-based first 8:  00 00 00 00 00 00 00 01
+  20-based first 8:  00 00 00 01 00 00 00 01
+  20-based +12..19:  00 01 00 1C 00 00 07 FF
+  20-based +52..61:  00 00 00 00 00 00 00 00 00 05
+  20-based +66..77:  00 00 00 00 00 00 00 04 00 00 00 00
+Row ordinal 2; global-index candidate 233; offsets 16-based=0xAC, 20-based=0xB0
+  16-based first 8:  00 00 00 00 00 00 00 02
+  20-based first 8:  00 00 00 02 00 00 00 02
+  20-based +12..19:  00 04 00 02 00 00 07 FF
+  20-based +52..61:  00 00 00 00 00 00 00 00 00 05
+  20-based +66..77:  00 00 00 00 00 00 00 04 00 00 00 00
+
+=== D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat ===
+SHA-256: D5892061DF4A6C842443B04EC9DD4A57780E6D1E30EB63070CB9C0B6540AEC72
+Version=1; count=5; first=240; bytes=410; expected 20+count*78=410; matches=True
+First 20 bytes: 47 55 52 44 00 00 00 01 00 00 00 05 00 00 00 F0 00 00 00 00
+Final 4 bytes:  00 00 00 00
+Row ordinal 0; global-index candidate 240; offsets 16-based=0x10, 20-based=0x14
+  16-based first 8:  00 00 00 00 00 00 00 00
+  20-based first 8:  00 00 00 00 00 00 00 00
+  20-based +12..19:  00 02 00 21 00 00 02 1C
+  20-based +52..61:  00 00 00 05 00 1E 00 1E 00 1D
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+Row ordinal 1; global-index candidate 241; offsets 16-based=0x5E, 20-based=0x62
+  16-based first 8:  00 00 00 00 00 00 00 01
+  20-based first 8:  00 00 00 01 00 00 00 01
+  20-based +12..19:  00 01 00 21 00 00 02 1C
+  20-based +52..61:  00 00 00 05 00 0A 00 0A 00 0A
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+Row ordinal 2; global-index candidate 242; offsets 16-based=0xAC, 20-based=0xB0
+  16-based first 8:  00 00 00 00 00 00 00 02
+  20-based first 8:  00 00 00 02 00 00 00 02
+  20-based +12..19:  00 04 00 01 00 00 02 1C
+  20-based +52..61:  00 00 00 03 00 08 00 08 00 08
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+
+=== D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat ===
+SHA-256: F76B6F71A39C0DED5AE3DDF2F3C7092BEDA34B7AE69B5F77A61104FC4041CB02
+Version=1; count=5; first=245; bytes=410; expected 20+count*78=410; matches=True
+First 20 bytes: 47 55 52 44 00 00 00 01 00 00 00 05 00 00 00 F5 00 00 00 00
+Final 4 bytes:  00 00 00 00
+Row ordinal 0; global-index candidate 245; offsets 16-based=0x10, 20-based=0x14
+  16-based first 8:  00 00 00 00 00 00 00 00
+  20-based first 8:  00 00 00 00 00 00 00 00
+  20-based +12..19:  00 02 00 06 00 00 06 1C
+  20-based +52..61:  00 00 00 00 00 00 00 1E 00 19
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+Row ordinal 1; global-index candidate 246; offsets 16-based=0x5E, 20-based=0x62
+  16-based first 8:  00 00 00 00 00 00 00 01
+  20-based first 8:  00 00 00 01 00 00 00 01
+  20-based +12..19:  00 01 00 06 00 00 06 1C
+  20-based +52..61:  00 00 00 00 00 00 00 1E 00 0A
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+Row ordinal 2; global-index candidate 247; offsets 16-based=0xAC, 20-based=0xB0
+  16-based first 8:  00 00 00 00 00 00 00 02
+  20-based first 8:  00 00 00 02 00 00 00 02
+  20-based +12..19:  00 04 00 01 00 00 06 1C
+  20-based +52..61:  00 00 00 00 00 00 00 0A 00 08
+  20-based +66..77:  00 00 00 00 00 00 00 05 00 00 00 00
+
+DLC armor files found: 4

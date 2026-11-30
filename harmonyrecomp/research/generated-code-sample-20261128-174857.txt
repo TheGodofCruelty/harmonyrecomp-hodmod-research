@@ -1,0 +1,166 @@
+﻿=== Generated source files ===
+Matching source files: 68
+harmonyrecomp_init.cpp - 1081173 bytes
+harmonyrecomp_recomp.0.cpp - 2087559 bytes
+harmonyrecomp_recomp.1.cpp - 2096174 bytes
+harmonyrecomp_recomp.10.cpp - 2069393 bytes
+harmonyrecomp_recomp.11.cpp - 2046185 bytes
+harmonyrecomp_recomp.12.cpp - 2075005 bytes
+harmonyrecomp_recomp.13.cpp - 2065369 bytes
+harmonyrecomp_recomp.14.cpp - 2090625 bytes
+harmonyrecomp_recomp.15.cpp - 2096838 bytes
+harmonyrecomp_recomp.16.cpp - 2095759 bytes
+harmonyrecomp_recomp.17.cpp - 2089874 bytes
+harmonyrecomp_recomp.18.cpp - 2093909 bytes
+harmonyrecomp_recomp.19.cpp - 2071416 bytes
+harmonyrecomp_recomp.2.cpp - 2096157 bytes
+harmonyrecomp_recomp.20.cpp - 2096553 bytes
+harmonyrecomp_recomp.21.cpp - 2042140 bytes
+harmonyrecomp_recomp.22.cpp - 2094981 bytes
+harmonyrecomp_recomp.23.cpp - 2095474 bytes
+harmonyrecomp_recomp.24.cpp - 2093017 bytes
+harmonyrecomp_recomp.25.cpp - 2034407 bytes
+
+=== First 120 lines of: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\generated\default\harmonyrecomp_recomp.0.cpp ===
+1: #include "harmonyrecomp_init.h"
+2: 
+3: DEFINE_REX_FUNC(sub_82220000) {
+4: 	REX_FUNC_PROLOGUE();
+5: 	// cmplwi cr6,r3,0
+6: 	ctx.cr6.compare<uint32_t>(ctx.r3.u32, 0, ctx.xer);
+7: 	// beqlr cr6
+8: 	if (ctx.cr6.eq) return;
+9: 	// lwz r11,0(r3)
+10: 	ctx.r11.u64 = REX_LOAD_U32(ctx.r3.u32 + 0);
+11: 	// li r4,1
+12: 	ctx.r4.s64 = 1;
+13: 	// lwz r11,0(r11)
+14: 	ctx.r11.u64 = REX_LOAD_U32(ctx.r11.u32 + 0);
+15: 	// mtctr r11
+16: 	ctx.ctr.u64 = ctx.r11.u64;
+17: 	// bctr 
+18: 	REX_CALL_INDIRECT_FUNC(ctx.ctr.u32);
+19: 	return;
+20: }
+21: 
+22: DEFINE_REX_FUNC(sub_82220020) {
+23: 	REX_FUNC_PROLOGUE();
+24: 	// li r3,1
+25: 	ctx.r3.s64 = 1;
+26: 	// blr 
+27: 	return;
+28: }
+29: 
+30: DEFINE_REX_FUNC(sub_82220028) {
+31: 	REX_FUNC_PROLOGUE();
+32: 	// cmplwi cr6,r4,1
+33: 	ctx.cr6.compare<uint32_t>(ctx.r4.u32, 1, ctx.xer);
+34: 	// blt cr6,0x82220038
+35: 	if (ctx.cr6.lt) goto loc_82220038;
+36: 	// li r3,0
+37: 	ctx.r3.s64 = 0;
+38: 	// bnelr cr6
+39: 	if (!ctx.cr6.eq) return;
+40: loc_82220038:
+41: 	// li r3,1
+42: 	ctx.r3.s64 = 1;
+43: 	// blr 
+44: 	return;
+45: }
+46: 
+47: DEFINE_REX_FUNC(sub_82220040) {
+48: 	REX_FUNC_PROLOGUE();
+49: 	uint32_t ea{};
+50: 	// mflr r12
+51: 	ctx.r12.u64 = ctx.lr;
+52: 	// stw r12,-8(r1)
+53: 	REX_STORE_U32(ctx.r1.u32 + -8, ctx.r12.u32);
+54: 	// std r31,-16(r1)
+55: 	REX_STORE_U64(ctx.r1.u32 + -16, ctx.r31.u64);
+56: 	// stwu r1,-96(r1)
+57: 	ea = -96 + ctx.r1.u32;
+58: 	REX_STORE_U32(ea, ctx.r1.u32);
+59: 	ctx.r1.u32 = ea;
+60: 	// lis r11,-32226
+61: 	ctx.r11.s64 = -2111963136;
+62: 	// mr r31,r3
+63: 	ctx.r31.u64 = ctx.r3.u64;
+64: 	// addi r11,r11,1052
+65: 	ctx.r11.s64 = ctx.r11.s64 + 1052;
+66: 	// clrlwi. r10,r4,31
+67: 	ctx.r10.u64 = ctx.r4.u32 & 0x1;
+68: 	ctx.cr0.compare<int32_t>(ctx.r10.s32, 0, ctx.xer);
+69: 	// stw r11,0(r3)
+70: 	REX_STORE_U32(ctx.r3.u32 + 0, ctx.r11.u32);
+71: 	// beq 0x8222006c
+72: 	if (ctx.cr0.eq) goto loc_8222006C;
+73: 	// bl 0x825fc588
+74: 	ctx.lr = 0x8222006C;
+75: 	sub_825FC588(ctx, base);
+76: loc_8222006C:
+77: 	// mr r3,r31
+78: 	ctx.r3.u64 = ctx.r31.u64;
+79: 	// addi r1,r1,96
+80: 	ctx.r1.s64 = ctx.r1.s64 + 96;
+81: 	// lwz r12,-8(r1)
+82: 	ctx.r12.u64 = REX_LOAD_U32(ctx.r1.u32 + -8);
+83: 	// mtlr r12
+84: 	ctx.lr = ctx.r12.u64;
+85: 	// ld r31,-16(r1)
+86: 	ctx.r31.u64 = REX_LOAD_U64(ctx.r1.u32 + -16);
+87: 	// blr 
+88: 	return;
+89: }
+90: 
+91: DEFINE_REX_FUNC(sub_82220088) {
+92: 	REX_FUNC_PROLOGUE();
+93: 	uint32_t ea{};
+94: 	// mflr r12
+95: 	ctx.r12.u64 = ctx.lr;
+96: 	// bl 0x827566b4
+97: 	ctx.lr = 0x82220090;
+98: 	__savegprlr_27(ctx, base);
+99: 	// stwu r1,-288(r1)
+100: 	ea = -288 + ctx.r1.u32;
+101: 	REX_STORE_U32(ea, ctx.r1.u32);
+102: 	ctx.r1.u32 = ea;
+103: 	// mr r30,r3
+104: 	ctx.r30.u64 = ctx.r3.u64;
+105: 	// lwz r3,0(r3)
+106: 	ctx.r3.u64 = REX_LOAD_U32(ctx.r3.u32 + 0);
+107: 	// mr r31,r4
+108: 	ctx.r31.u64 = ctx.r4.u64;
+109: 	// lwz r11,0(r3)
+110: 	ctx.r11.u64 = REX_LOAD_U32(ctx.r3.u32 + 0);
+111: 	// lwz r11,56(r11)
+112: 	ctx.r11.u64 = REX_LOAD_U32(ctx.r11.u32 + 56);
+113: 	// mtctr r11
+114: 	ctx.ctr.u64 = ctx.r11.u64;
+115: 	// bctrl 
+116: 	ctx.lr = 0x822200B0;
+117: 	REX_CALL_INDIRECT_FUNC(ctx.ctr.u32);
+118: 	// lis r10,-32226
+119: 	ctx.r10.s64 = -2111963136;
+120: 	// lwz r29,0(r30)
+
+=== Sample generated-looking map symbols ===
+1397:  0001:001406d0       sub_82220000               00000001401416d0     harmonyrecomp_recomp.0.cpp.obj
+1398:  0001:001406d0       __imp__sub_82220000        00000001401416d0     harmonyrecomp_recomp.0.cpp.obj
+1399:  0001:001407c0       sub_82220020               00000001401417c0     harmonyrecomp_recomp.0.cpp.obj
+1400:  0001:001407c0       __imp__sub_82220020        00000001401417c0     harmonyrecomp_recomp.0.cpp.obj
+1401:  0001:001407d0       sub_82220028               00000001401417d0     harmonyrecomp_recomp.0.cpp.obj
+1402:  0001:001407d0       __imp__sub_82220028        00000001401417d0     harmonyrecomp_recomp.0.cpp.obj
+1403:  0001:00140810       sub_82220040               0000000140141810     harmonyrecomp_recomp.0.cpp.obj
+1404:  0001:00140810       __imp__sub_82220040        0000000140141810     harmonyrecomp_recomp.0.cpp.obj
+1405:  0001:00140980       sub_82220088               0000000140141980     harmonyrecomp_recomp.0.cpp.obj
+1406:  0001:00140980       __imp__sub_82220088        0000000140141980     harmonyrecomp_recomp.0.cpp.obj
+1407:  0001:00141880       sub_822202B8               0000000140142880     harmonyrecomp_recomp.0.cpp.obj
+1408:  0001:00141880       __imp__sub_822202B8        0000000140142880     harmonyrecomp_recomp.0.cpp.obj
+1409:  0001:00142240       sub_82220498               0000000140143240     harmonyrecomp_recomp.0.cpp.obj
+1410:  0001:00142240       __imp__sub_82220498        0000000140143240     harmonyrecomp_recomp.0.cpp.obj
+1411:  0001:00142350       sub_822204C8               0000000140143350     harmonyrecomp_recomp.0.cpp.obj
+1412:  0001:00142350       __imp__sub_822204C8        0000000140143350     harmonyrecomp_recomp.0.cpp.obj
+1413:  0001:00142640       sub_82220558               0000000140143640     harmonyrecomp_recomp.0.cpp.obj
+1414:  0001:00142640       __imp__sub_82220558        0000000140143640     harmonyrecomp_recomp.0.cpp.obj
+1415:  0001:00142750       sub_82220588               0000000140143750     harmonyrecomp_recomp.0.cpp.obj
+1416:  0001:00142750       __imp__sub_82220588        0000000140143750     harmonyrecomp_recomp.0.cpp.obj

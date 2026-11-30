@@ -1,0 +1,135 @@
+READ-ONLY LOADER REDIRECT-TABLE INVENTORY; not a game or loader execution.
+Reads only bounded redirects.txt files in immediate lowercase 16-hex build directories; no replacement paths are followed.
+No package, save, game asset, loader state, DLL or proxy log is intentionally opened. Writes only this Research report.
+Report includes raw table text and absolute paths: review for private information before sharing.
+On-disk artifacts may be stale, unused or absent; they do not prove a selected package, a launch, consumption or authorization.
+Snapshots are not atomic; reparse and selected process checks do not eliminate races or cover every possible process.
+UTC: 2026-11-30T18:04:43.2188750Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Script SHA-256: 29E5810FA7D80C62D6F79F0E68E1F55148D8E726B3C98FB6F62DC668ACFE6F0C
+No selected process names observed; this is not a comprehensive process check.
+Built root: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built
+Immediate entries considered: 1
+Entry: name=5844abea691e1c29; directory=True; reparse=False; modified_utc=2026-11-30T09:08:19.3670600Z
+--- TABLE: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\redirects.txt; bytes=21783; modified_utc=2026-11-30T09:08:19.3670600Z ---
+SHA-256 before: B82CC0437AE1401BFB74474DBCEC0A123D7C72605079AAC4AFDFFAC2E03AEC93
+SHA-256 after:  B82CC0437AE1401BFB74474DBCEC0A123D7C72605079AAC4AFDFFAC2E03AEC93
+Table lines: 115
+     1: hodredirects 1
+     2: root game D:\Games\Retro\Recompiles\harmonyrecomp\assets
+     3: root content C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002
+     4: # made by the Mod Loader for one start: game file (lower case) -> the mods' version
+     5: data/arc/font.arc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\arc\font.arc
+     6: data/enemy/enemyparam.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\enemy\enemyparam.dat
+     7: data/gimmick/icon/icon00_sub.dds	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\gimmick\icon\icon00_sub.dds
+     8: data/opd/menu/f_ui_equip1a.csr	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\menu\f_ui_equip1a.csr
+     9: data/opd/menu/p_ui_equip0.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\menu\p_ui_equip0.opd
+    10: data/opd/player/aru/C_ARFM.COL	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\aru\c_arfm.col
+    11: data/opd/player/aru/p_aru_00.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\aru\p_aru_00.opd
+    12: data/opd/player/aru/T_ARFM01.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\aru\t_arfm01.csr
+    13: data/opd/player/aru/T_ARFM02.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\aru\t_arfm02.csr
+    14: data/opd/player/aru/T_ARFM03.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\aru\t_arfm03.csr
+    15: data/opd/player/aru/T_ARFM04.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\aru\t_arfm04.csr
+    16: data/opd/player/tpf/p_tpf.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\player\tpf\p_tpf.opd
+    17: data/opd/skill/rfx/c_rfx00.col	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\skill\rfx\c_rfx00.col
+    18: data/opd/skill/rfx/f_rfx00.csr	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\skill\rfx\f_rfx00.csr
+    19: data/opd/skill/rfx/f_rfx00_1.csr	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\skill\rfx\f_rfx00_1.csr
+    20: data/opd/skill/rfx/f_rfx00_2.csr	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\skill\rfx\f_rfx00_2.csr
+    21: data/opd/skill/rfx/f_rfx00_3.csr	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\skill\rfx\f_rfx00_3.csr
+    22: data/opd/skill/rfx/p_rfx00.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\skill\rfx\p_rfx00.opd
+    23: data/opd/weapon/ar/c_arsh00.col	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\c_arsh00.col
+    24: data/opd/weapon/ar/c_arsh01.col	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\c_arsh01.col
+    25: data/opd/weapon/ar/p_arsh00.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh00.opd
+    26: data/opd/weapon/ar/p_arsh01.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh01.opd
+    27: data/opd/weapon/ar/p_arsh02.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh02.opd
+    28: data/opd/weapon/ar/p_arsh03.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh03.opd
+    29: data/opd/weapon/ar/p_arsh04.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh04.opd
+    30: data/opd/weapon/ar/p_arsh05.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh05.opd
+    31: data/opd/weapon/ar/p_arsh06.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh06.opd
+    32: data/opd/weapon/ar/p_arsh07.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh07.opd
+    33: data/opd/weapon/ar/p_arsh08.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh08.opd
+    34: data/opd/weapon/ar/p_arsh09.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh09.opd
+    35: data/opd/weapon/ar/p_arsh0a.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh0a.opd
+    36: data/opd/weapon/ar/p_arsh0b.opd	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\p_arsh0b.opd
+    37: data/opd/weapon/ar/T_SF080.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf080.csr
+    38: data/opd/weapon/ar/T_SF083.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf083.csr
+    39: data/opd/weapon/ar/T_SF090.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf090.csr
+    40: data/opd/weapon/ar/T_SF093.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf093.csr
+    41: data/opd/weapon/ar/T_SF0A0.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf0a0.csr
+    42: data/opd/weapon/ar/T_SF0A1.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf0a1.csr
+    43: data/opd/weapon/ar/T_SF0A3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf0a3.csr
+    44: data/opd/weapon/ar/T_SF0B0.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf0b0.csr
+    45: data/opd/weapon/ar/T_SF0B3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf0b3.csr
+    46: data/opd/weapon/ar/T_SF170.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf170.csr
+    47: data/opd/weapon/ar/T_SF171.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf171.csr
+    48: data/opd/weapon/ar/T_SF173.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf173.csr
+    49: data/opd/weapon/ar/T_SF180.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf180.csr
+    50: data/opd/weapon/ar/T_SF183.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf183.csr
+    51: data/opd/weapon/ar/T_SF190.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf190.csr
+    52: data/opd/weapon/ar/T_SF193.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf193.csr
+    53: data/opd/weapon/ar/T_SF1A0.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1a0.csr
+    54: data/opd/weapon/ar/T_SF1A3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1a3.csr
+    55: data/opd/weapon/ar/T_SF1B0.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1b0.csr
+    56: data/opd/weapon/ar/T_SF1B3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1b3.csr
+    57: data/opd/weapon/ar/T_SF1C0.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1c0.csr
+    58: data/opd/weapon/ar/T_SF1C2.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1c2.csr
+    59: data/opd/weapon/ar/T_SF1C3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1c3.csr
+    60: data/opd/weapon/ar/T_SF1D0.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1d0.csr
+    61: data/opd/weapon/ar/T_SF1D3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf1d3.csr
+    62: data/opd/weapon/ar/T_SF340.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf340.csr
+    63: data/opd/weapon/ar/T_SF343.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf343.csr
+    64: data/opd/weapon/ar/T_SF3A3.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sf3a3.csr
+    65: data/opd/weapon/ar/T_SFNOTICE.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd\weapon\ar\t_sfnotice.csr
+    66: data/player/guardset.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\player\guardset.dat
+    67: data/player/martialartsset.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\player\martialartsset.dat
+    68: data/player/player_default.def	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\player\player_default.def
+    69: data/player/subweaponset.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\player\subweaponset.dat
+    70: data/sound/SE_FAMILIAR.xsb	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\sound\se_familiar.xsb
+    71: data/sound/SE_FAMILIAR.xwb	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\sound\se_familiar.xwb
+    72: data/sound/SE_SHIELDROD.xsb	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\sound\se_shieldrod.xsb
+    73: data/sound/SE_SHIELDROD.xwb	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\sound\se_shieldrod.xwb
+    74: data/stage/stage00_01_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\stage\stage00_01_set_hard.dat
+    75: data/stage/stage00_02_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\stage\stage00_02_set_hard.dat
+    76: data/stage/stage00_05_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\stage\stage00_05_set_hard.dat
+    77: data/stage/stage00_07_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\stage\stage00_07_set_hard.dat
+    78: data/stage/stage00_08_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\stage\stage00_08_set_hard.dat
+    79: data/text/textres_de.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text\textres_de.txrc
+    80: data/text/textres_en.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text\textres_en.txrc
+    81: data/text/textres_es.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text\textres_es.txrc
+    82: data/text/textres_fr.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text\textres_fr.txrc
+    83: data/text/textres_it.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text\textres_it.txrc
+    84: data/text/textres_ja.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text\textres_ja.txrc
+    85: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/item/glyphset_dlc01.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\item\glyphset_dlc01.dat
+    86: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/item/soulset_dlc01.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\item\soulset_dlc01.dat
+    87: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/stage/stage00_04_set.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\stage\stage00_04_set.dat
+    88: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/stage/stage00_04_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\stage\stage00_04_set_hard.dat
+    89: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/text/textres01_de.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\text\textres01_de.txrc
+    90: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/text/textres01_en.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\text\textres01_en.txrc
+    91: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/text/textres01_es.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\text\textres01_es.txrc
+    92: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/text/textres01_fr.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\text\textres01_fr.txrc
+    93: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/text/textres01_it.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\text\textres01_it.txrc
+    94: content:36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE58/data/text/textres01_ja.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data\text\textres01_ja.txrc
+    95: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/item/guardset_dlc02.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\item\guardset_dlc02.dat
+    96: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/item/subweaponset_dlc02.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\item\subweaponset_dlc02.dat
+    97: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/item/weaponset_dlc02.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\item\weaponset_dlc02.dat
+    98: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/opd/weapon/ar/P_ARSW1B.OPD	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\opd\weapon\ar\p_arsw1b.opd
+    99: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/opd/weapon/ar/T_ARSW1B.CSR	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\opd\weapon\ar\t_arsw1b.csr
+   100: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/stage/stage00_03_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\stage\stage00_03_set_hard.dat
+   101: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/text/textres02_de.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\text\textres02_de.txrc
+   102: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/text/textres02_en.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\text\textres02_en.txrc
+   103: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/text/textres02_es.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\text\textres02_es.txrc
+   104: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/text/textres02_fr.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\text\textres02_fr.txrc
+   105: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/text/textres02_it.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\text\textres02_it.txrc
+   106: content:9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658/data/text/textres02_ja.txrc	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data\text\textres02_ja.txrc
+   107: content:8DB70085912C5829AC27A086CB48D8B39E2744FA58/data/item/guardset_dlc03.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc03\data\item\guardset_dlc03.dat
+   108: content:8DB70085912C5829AC27A086CB48D8B39E2744FA58/data/stage/stage00_09_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc03\data\stage\stage00_09_set_hard.dat
+   109: content:B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58/data/item/guardset_dlc04.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc04\data\item\guardset_dlc04.dat
+   110: content:B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58/data/item/subweaponset_dlc04.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc04\data\item\subweaponset_dlc04.dat
+   111: content:B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58/data/stage/stage00_10_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc04\data\stage\stage00_10_set_hard.dat
+   112: content:E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758/data/enemy/enemyparam07.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc07\data\enemy\enemyparam07.dat
+   113: content:E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758/data/item/guardset_dlc07.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc07\data\item\guardset_dlc07.dat
+   114: content:E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758/data/stage/stage00_11_set_hard.dat	D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc07\data\stage\stage00_11_set_hard.dat
+   115: 
+Hash-named candidate directories considered: 1
+BOUNDED INVENTORY COMPLETE; missing tables and unsearched locations remain unknown.
+No selected package, per-launch binding, proxy consumption or native-plugin authorization established.

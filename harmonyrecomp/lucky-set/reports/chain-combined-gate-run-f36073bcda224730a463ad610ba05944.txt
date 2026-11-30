@@ -1,0 +1,79 @@
+SYNTHETIC COMBINED TEST: executes one copied native host and loads synthetic fixture DLLs, not the game.
+Research is not an OS security sandbox; host, fixtures and dependencies run as the current user; DLL initialization and query can run before ABI/ID checks.
+No real loader state, mod package, game code or memory, proxy, chain, patches or saves are used by this test.
+Build IDs, byte buffers, claims and callbacks are synthetic; rechecks are not atomic.
+Only the selected game, proxy and Rex files are fingerprinted; the loader executable is not checked.
+UTC: 2026-11-30T14:51:04.6981264Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Source build: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-combined-gate-build-35f260f7cb0b47da8fdce35802e321c2
+Fresh run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-combined-gate-run-f36073bcda224730a463ad610ba05944
+Runner SHA-256: 5E19F2ED0DF2A4198E7D18A49D37AA3EFDEC0A9C7E40F28C51FEE267CCDB9F2A
+No selected process names found; this is not a comprehensive process or offline-state check.
+Game-root dxgi.chain.dll absent before execution.
+game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+rex SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+mock-combined-host.exe SHA-256 before: 3BE7B3AD20C3888DB048D14BEBFDBB03A92A40F70A770340053A90EC2D335087
+mock-plugin-good.dll SHA-256 before: 753C91CBE549AD45142F3222D087DCDB005798660579A734788AAC47F354BA4D
+mock-plugin-bad-abi.dll SHA-256 before: D2EABB8E1CCADCA0BFF3D49F177E839F96282D03D48B6E96E6383EB421185B32
+mock-plugin-bad-id.dll SHA-256 before: FC93ED930EC9DF0F16EE66704918E516DC5ACED27A926CFB971500D8598DEBBB
+Copy mock-combined-host.exe SHA-256 before: 3BE7B3AD20C3888DB048D14BEBFDBB03A92A40F70A770340053A90EC2D335087
+Copy mock-plugin-good.dll SHA-256 before: 753C91CBE549AD45142F3222D087DCDB005798660579A734788AAC47F354BA4D
+Copy mock-plugin-bad-abi.dll SHA-256 before: D2EABB8E1CCADCA0BFF3D49F177E839F96282D03D48B6E96E6383EB421185B32
+Copy mock-plugin-bad-id.dll SHA-256 before: FC93ED930EC9DF0F16EE66704918E516DC5ACED27A926CFB971500D8598DEBBB
+Fresh directory contains only the four checked test binaries immediately before execution; checks are not atomic.
+Removed 0 inherited HOD_ environment variables.
+Starting the synthetic combined test once; timeout 20 seconds.
+Timed out: False
+Exit code: 0
+--- stdout ---
+PASS duplicate rejected before load
+PASS duplicate peer rejected before load
+PASS OFF rejected before load
+PASS unknown state rejected before load
+PASS no consent rejected before load
+PASS unknown build rejected before load
+PASS bad target bytes rejected before load
+PASS overlap rejected before load
+PASS truncated target rejected before load
+PASS invalid claim rejected before load
+PASS bad ABI loaded then rejected without callback
+PASS bad ID loaded then rejected without callback
+PASS changed bytes rejected after load before callback
+PASS new overlap rejected after load before callback
+PASS build 101 accepted and callback called once
+PASS build 202 accepted and callback called once
+PASS adjacent claim accepted and callback called once
+ALL COMBINED SYNTHETIC CONTROLS PASSED. No game integration tested.
+
+--- stderr ---
+
+Output checks: expected ordered lines=True; stderr empty=True; stdout closed=True; stderr closed=True.
+Runtime output checks passed; checking selected inputs and copies after execution.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game unchanged: True
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy unchanged: True
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex unchanged: True
+mock-combined-host.exe SHA-256 after: 3BE7B3AD20C3888DB048D14BEBFDBB03A92A40F70A770340053A90EC2D335087
+mock-combined-host.exe unchanged: True
+mock-plugin-good.dll SHA-256 after: 753C91CBE549AD45142F3222D087DCDB005798660579A734788AAC47F354BA4D
+mock-plugin-good.dll unchanged: True
+mock-plugin-bad-abi.dll SHA-256 after: D2EABB8E1CCADCA0BFF3D49F177E839F96282D03D48B6E96E6383EB421185B32
+mock-plugin-bad-abi.dll unchanged: True
+mock-plugin-bad-id.dll SHA-256 after: FC93ED930EC9DF0F16EE66704918E516DC5ACED27A926CFB971500D8598DEBBB
+mock-plugin-bad-id.dll unchanged: True
+Game-root dxgi.chain.dll exists after: False
+--- Run-directory entries after execution, before report write ---
+mock-combined-host.exe ; directory=False
+mock-plugin-bad-abi.dll ; directory=False
+mock-plugin-bad-id.dll ; directory=False
+mock-plugin-good.dll ; directory=False
+Copy mock-combined-host.exe SHA-256 after: 3BE7B3AD20C3888DB048D14BEBFDBB03A92A40F70A770340053A90EC2D335087
+Copy mock-plugin-good.dll SHA-256 after: 753C91CBE549AD45142F3222D087DCDB005798660579A734788AAC47F354BA4D
+Copy mock-plugin-bad-abi.dll SHA-256 after: D2EABB8E1CCADCA0BFF3D49F177E839F96282D03D48B6E96E6383EB421185B32
+Copy mock-plugin-bad-id.dll SHA-256 after: FC93ED930EC9DF0F16EE66704918E516DC5ACED27A926CFB971500D8598DEBBB
+RUNNER CHECKS PASSED: synthetic single-threaded fixture test only.
+This does not prove real build detection, game-memory checks, conflict discovery, atomicity, production safety, game compatibility or soul-drop behavior.

@@ -1,0 +1,39 @@
+BUILD ONLY: compiler and linker execute; generated DLL is not loaded or run.
+No game, loader, state file, package, save, proxy, chain or plugin is opened or changed by this script.
+Compiler/linker executables and their normal process dependencies run as the current user; Research is not a security sandbox.
+Output is an experimental observation component, not a full companion runtime, chain, mod or installer.
+The authorization function always denies, including when state appears enabled and caller claims consent.
+State parsing is a deliberately restrictive ASCII subset; it is not the installed loader parser.
+UTC: 2026-11-30T16:13:38.4486171Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\companion-state-component-build-a488dcf715c8420e84946685ae296dda
+Builder SHA-256: 2A303B6F21069AEF7395D634B3C233E057D4ADE654D74A6DFB9D65C83A2BD08B
+compiler path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+compiler SHA-256 before: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+linker path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\lld-link.exe
+linker SHA-256 before: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+Only compiler and linker disk files are fingerprinted; no game, loader or other installation hashes are checked.
+=== compile-state-component ===
+Exit code: 0
+--- compile-state-component.stdout.txt ---
+
+--- compile-state-component.stderr.txt ---
+
+=== link-state-component ===
+Exit code: 0
+--- link-state-component.stdout.txt ---
+
+--- link-state-component.stderr.txt ---
+
+SHA-256 harmony-companion-state.h: CF7F88F1D701E1A22924BF08C9E4DEF3B1EC13903D44AA5BE53173B79709ACE3
+SHA-256 harmony-companion-state.c: 59DD7046CECDF4966A5C07A18390F2307A77989213A77B4CA5E5B612B0F01014
+SHA-256 harmony-companion-state.obj: 138DA76C16AE27355B4C6337CAD2E686CEF1EDE2081815A0544F1101B067F095
+SHA-256 harmony-companion-state.dll: 4B86E4A807478EA7D03457E7A2001BD73D5FBB074E5758A8FB5BD1947917B845
+SHA-256 harmony-companion-state.lib: 35CB106226A278A6E9C4973E7F123BCEDC543CD5A10504A02B7ADCB05AD2E024
+Compile and link completed; no generated code was run and no PE inspection was performed.
+Do not install or load the DLL. A separate review and runner are needed for Windows execution.
+compiler SHA-256 after: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+compiler unchanged: True
+linker SHA-256 after: 6590AC0122CD5E11FCD05CC9CD5B7AD01CB89961487B9B81C4330FB59ABCB5D9
+linker unchanged: True
+BUILD CHECKS PASSED: compile/link only; no Windows runtime checks performed.

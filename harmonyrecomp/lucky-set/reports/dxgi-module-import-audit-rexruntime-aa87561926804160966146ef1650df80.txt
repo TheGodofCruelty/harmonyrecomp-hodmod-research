@@ -1,0 +1,54 @@
+READ-ONLY DLL IMPORT AUDIT; no game, audited DLL or graphics code is executed.
+Enumerates ordinary and delay-import module descriptors; lists names or ordinals for literal dxgi.dll only.
+Does not inspect other modules, API-set aliases, dynamic LoadLibrary/GetProcAddress calls, or runtime use.
+Static declaration, export presence, and successful forwarding are different observations.
+UTC: 2026-11-30T09:15:33.7752834Z
+Selected DLL path: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll
+Bytes parsed: 12534784
+SHA-256 of parsed bytes: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Matches running-session snapshot disk hash: True
+Machine: 0x8664 (x64); PE32+; sections: 7; data directories declared: 16
+
+=== Ordinary imports ===
+Directory RVA: 0x00A94010; declared size: 600
+  Module: WS2_32.dll
+  Module: dxgi.dll
+  DXGI lookup table: OriginalFirstThunk (import name table); RVA 0x00A94310
+    name CreateDXGIFactory1; hint 4
+  DXGI entries: 1
+  Module: bcrypt.dll
+  Module: KERNEL32.dll
+  Module: USER32.dll
+  Module: GDI32.dll
+  Module: IMM32.dll
+  Module: ole32.dll
+  Module: ADVAPI32.dll
+  Module: SHELL32.dll
+  Module: dwmapi.dll
+  Module: MSVCP140.dll
+  Module: MSVCP140_ATOMIC_WAIT.dll
+  Module: WINMM.dll
+  Module: SETUPAPI.dll
+  Module: HID.DLL
+  Module: VCRUNTIME140.dll
+  Module: VCRUNTIME140_1.dll
+  Module: api-ms-win-crt-time-l1-1-0.dll
+  Module: api-ms-win-crt-locale-l1-1-0.dll
+  Module: api-ms-win-crt-stdio-l1-1-0.dll
+  Module: api-ms-win-crt-heap-l1-1-0.dll
+  Module: api-ms-win-crt-runtime-l1-1-0.dll
+  Module: api-ms-win-crt-math-l1-1-0.dll
+  Module: api-ms-win-crt-environment-l1-1-0.dll
+  Module: api-ms-win-crt-convert-l1-1-0.dll
+  Module: api-ms-win-crt-filesystem-l1-1-0.dll
+  Module: api-ms-win-crt-string-l1-1-0.dll
+  Module: api-ms-win-crt-utility-l1-1-0.dll
+Descriptor count: 29; dxgi.dll descriptors: 1
+
+=== Delay-load imports ===
+Directory RVA: 0x00000000; declared size: 0
+Directory is absent.
+
+AUDIT COMPLETE within stated scope.
+Current selected DLL SHA-256 after audit: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Current file matches parsed bytes: True

@@ -1,0 +1,39 @@
+READ-ONLY LIVE DXGI FACTORY1 DISPATCH SLOT SNAPSHOT
+OpenProcess uses query/read rights; no target memory is written and no target function is called.
+Add-Type compiles a local helper in PowerShell, not in the game. No DLL or chain is installed.
+Disk hashes do not verify loaded image bytes. Module and memory observations are not atomic.
+Containment does not identify a function, prove a call occurred, or establish behavior or compatibility.
+UTC: 2026-11-30T09:57:40.8537620Z
+Current directory: D:\Games\Retro\Recompiles\harmonyrecomp
+RexRuntime before: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll ; disk SHA-256: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Game-root proxy before: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; disk SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Both selected disk hashes match the earlier audit; loaded bytes are checked only at the reported locations.
+Candidate PID 9852: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+Selected PID: 9852; start time: 2026-11-30T10:08:21.8376141+01:00
+Initial loaded-module snapshot entries: 181
+Module: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll ; base 0x00007FFF8E730000 ; size 0xD3F000
+Module: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; base 0x00007FFF95EC0000 ; size 0x136000
+Module: C:\Windows\system32\dxgi.dll ; base 0x00007FF891BA0000 ; size 0xF6000
+Proxy: live MZ/PE, x64, PE32+ and SizeOfImage checked; this is not a whole-image identity check.
+RexRuntime: live MZ/PE, x64, PE32+ and SizeOfImage checked; this is not a whole-image identity check.
+Live proxy Factory1 entry at RVA 0x1090: 48-8B-05-89-17-0D-00-48-85-C0-74-02-FF-E0-E9-5D-FF-FF-FF
+Matches previously disassembled disk entry: True
+Live proxy fallback at RVA 0x1000: B8-01-40-00-80-C3 ; matches recorded E_NOTIMPL stub: True
+Previously observed RexRuntime IAT RVA 0xA957B0, first read: 0x00007FFF95EC1090; equals current proxy entry address: True
+The known IAT RVA is not rediscovered from the live import table in this snapshot.
+Proxy dispatch slot RVA 0xD2820 (address 0x00007FFF95F92820), first read: 0x00007FF891BBE0C0
+Initial module snapshot, first slot target: target-containing modules in snapshot: 1
+  C:\Windows\system32\dxgi.dll ; base 0x00007FF891BA0000 ; size 0xF6000 ; target RVA 0x1E0C0
+Second RexRuntime IAT read: 0x00007FFF95EC1090; matches first: True
+Second slot read: 0x00007FF891BBE0C0; matches first: True
+Second entry read matches first: True; second fallback read matches first: True
+Later module snapshot: entries=181; matching proxy path/base/size=1; matching RexRuntime path/base/size=1
+Later module snapshot, first slot target: target-containing modules in snapshot: 1
+  C:\Windows\system32\dxgi.dll ; base 0x00007FF891BA0000 ; size 0xF6000 ; target RVA 0x1E0C0
+Later observed start time matches initial: True
+SNAPSHOT FINISHED within scope; inspect all observations and cautions.
+A nonzero slot is a sampled pointer, not proof of invocation, original loader, destination behavior, or game-chain compatibility.
+RexRuntime after: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll ; disk SHA-256: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+RexRuntime disk hash matches before: True
+Game-root proxy after: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll ; disk SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Proxy disk hash matches before: True

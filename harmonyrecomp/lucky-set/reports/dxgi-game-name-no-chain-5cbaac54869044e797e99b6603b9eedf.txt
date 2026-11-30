@@ -1,0 +1,23 @@
+NO-CHAIN CONTROL: the game-named executable is a test host, not the game.
+This run executes the copied REAL proxy. It is not an OS security sandbox.
+Control directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-game-name-control-767bb134089a4a61ba71819f7ed9a0c3\without-chain
+Test host SHA-256: 7234A15C879B1D217FF9A9D94548895224B56AA5B4B3FF1ABE3944C9EF74A4E0
+Copied and game-root proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+No-chain control directory has only the checked host and proxy.
+Starting the test host. Timeout: 20 seconds.
+Timed out: False
+Exit code: 1
+--- stdout ---
+Sandbox host: loading copied proxy. This executes proxy initialization.
+Copied proxy loaded. Checking whether it loaded the dummy chain.
+Chain not observed immediately; Win32 error:
+126
+
+--- stderr ---
+
+Expected no-chain observation: host reports that the chain was not observed; this alone is not a proxy failure.
+Review output and any timeout or crash separately. No with-chain test has been run by this script.
+Game-root proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root chain exists after: False

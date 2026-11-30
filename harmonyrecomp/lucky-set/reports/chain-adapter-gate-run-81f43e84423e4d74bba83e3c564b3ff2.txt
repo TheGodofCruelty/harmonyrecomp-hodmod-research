@@ -1,0 +1,55 @@
+SYNTHETIC ADAPTER TEST: executes one copied native test executable, not the game.
+Research is not an OS security sandbox; executable and dependencies run as the current user.
+No real loader state, mod package, game code or memory, proxy, chain, patches or saves are used by this test.
+Build IDs, byte buffers, claims and callbacks are synthetic; rechecks are not atomic.
+Only the selected game, proxy and Rex files are fingerprinted; the loader executable is not checked.
+UTC: 2026-11-30T14:33:29.9678079Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Source build: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-adapter-gate-build-7814092472574dc2a5263cc7bd35b630
+Fresh run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\chain-adapter-gate-run-81f43e84423e4d74bba83e3c564b3ff2
+Runner SHA-256: 8015EA7F5A62266D99A755DD16233CBB26950F6324B98B590530BFCE4F7AF29D
+No selected process names found; this is not a comprehensive process or offline-state check.
+Game-root dxgi.chain.dll absent before execution.
+game SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+rex SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+mock-adapter-gate.exe SHA-256 before: C154957ED7AA33BFB3B1A592146AF3701612FCCFA6F626D1831FE59FACE41E2B
+Copy mock-adapter-gate.exe SHA-256 before: C154957ED7AA33BFB3B1A592146AF3701612FCCFA6F626D1831FE59FACE41E2B
+Fresh directory contains only the checked test executable immediately before execution; checks are not atomic.
+Removed 0 inherited HOD_ environment variables.
+Starting the synthetic adapter test once; timeout 20 seconds.
+Timed out: False
+Exit code: 0
+--- stdout ---
+PASS synthetic adapter selection
+PASS build 101 expected bytes allow callback
+PASS build 202 expected bytes allow callback
+PASS unknown build denied before callback
+PASS mismatched target bytes denied before callback
+PASS overlapping synthetic claim denied before callback
+PASS adjacent nonoverlapping claim allowed
+PASS truncated target range denied before callback
+PASS invalid overflowing claim denied before callback
+PASS changed bytes rejected at callback recheck
+PASS new conflict rejected at callback recheck
+ALL SYNTHETIC ADAPTER GATE CONTROLS PASSED. No game integration tested.
+
+--- stderr ---
+
+Output checks: expected ordered lines=True; stderr empty=True; stdout closed=True; stderr closed=True.
+Runtime output checks passed; checking selected inputs and copies after execution.
+game SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+game unchanged: True
+proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+proxy unchanged: True
+rex SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+rex unchanged: True
+mock-adapter-gate.exe SHA-256 after: C154957ED7AA33BFB3B1A592146AF3701612FCCFA6F626D1831FE59FACE41E2B
+mock-adapter-gate.exe unchanged: True
+Game-root dxgi.chain.dll exists after: False
+--- Run-directory entries after execution, before report write ---
+mock-adapter-gate.exe ; directory=False
+Copy mock-adapter-gate.exe SHA-256 after: C154957ED7AA33BFB3B1A592146AF3701612FCCFA6F626D1831FE59FACE41E2B
+RUNNER CHECKS PASSED: synthetic single-threaded fixture test only.
+This does not prove real build detection, game-memory checks, conflict discovery, atomicity, production safety, game compatibility or soul-drop behavior.

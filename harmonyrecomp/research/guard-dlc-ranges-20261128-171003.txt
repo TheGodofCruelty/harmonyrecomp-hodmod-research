@@ -1,0 +1,41 @@
+﻿
+
+File           : D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\8DB70085912C5829AC27A086CB48D8B39E2744FA58\data\item\guardset_dlc03.dat
+Version        : 1
+First          : 236
+Count          : 4
+Last           : 239
+Length         : 332
+ExpectedLength : 332
+LengthMatches  : True
+
+File           : D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA9658\data\item\guardset_dlc02.dat
+Version        : 1
+First          : 231
+Count          : 5
+Last           : 235
+Length         : 410
+ExpectedLength : 410
+LengthMatches  : True
+
+File           : D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D58\data\item\guardset_dlc04.dat
+Version        : 1
+First          : 240
+Count          : 5
+Last           : 244
+Length         : 410
+ExpectedLength : 410
+LengthMatches  : True
+
+File           : D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\assets\dlc\E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA758\data\item\guardset_dlc07.dat
+Version        : 1
+First          : 245
+Count          : 5
+Last           : 249
+Length         : 410
+ExpectedLength : 410
+LengthMatches  : True
+
+
+
+

@@ -1,0 +1,216 @@
+READ-ONLY INPUT AUDIT. Writes only this report; does not start or load the game, loader or plugins.
+Candidate observations are not permission to execute native code and do not prove active package identity or runtime state.
+JSON parser is observational, not a strict duplicate-key/security validator; hashes and directory scans are not atomic.
+UTC: 2026-11-30T15:08:33.8285604Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Loader candidate directory: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader
+State candidate: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods.json
+Script SHA-256: 014FF52FB345C330BE8B4C9F3B17F34BE4094B2A4EB671DB3FEFD202B28906D8
+No selected process names observed; not a comprehensive process or offline-state check.
+game path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe; SHA-256: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+proxy path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll; SHA-256: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+tools launcher path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe; SHA-256: C522AF106CB40D5EDFE190FDDF5D8B768B056E43CACFD01BB09CF4BBC10AF2A7
+tools backend path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe; SHA-256: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+Game-root chain candidate exists at snapshot: False
+--- Loader state candidate ---
+State bytes: 698; SHA-256 of bytes read: 0F4D7F5ABD3FDA89B4A9C2D05812329038809B220084106688B44C5A0CDCC24D
+State entry lucky-armor-nathan-test : enabled=False (Boolean); order=0
+State entry policy-code-retry-e35951580be5 : enabled=<absent>; order=10
+State entry policy-memory-d670acbcdb55 : enabled=<absent>; order=11
+State SHA-256 after read: 0F4D7F5ABD3FDA89B4A9C2D05812329038809B220084106688B44C5A0CDCC24D
+--- Bounded package candidate scan ---
+Scan root is the historical modloader directory only; depth <= 5, <= 2048 directories, <= 128 .hodmod files; reparse-point subdirectories skipped.
+Every matching archive is reported; only an exact single root hodmod.json is inspected, without extracting files.
+ZIP assembly: System.IO.Compression, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\charlotte-jump-kick.hodmod
+  File size: 1644; SHA-256 before manifest read: F20B014953AB74A520D4A77B85042F4FC6318ED325AFA989A548C8BBF1774C3D
+  Manifest bytes: 4579; SHA-256: 8EDAB6D0DA398DA2AC1800DF01A637B20DDAAA80395D2F64DFFBFC325898423A
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : charlotte-jump-kick
+  Manifest version : 3
+  Manifest title : Charlotte: Jonathan's leftover jump kick
+  Package SHA-256 after manifest read: F20B014953AB74A520D4A77B85042F4FC6318ED325AFA989A548C8BBF1774C3D; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\charlotte-triple-jump.hodmod
+  File size: 1256; SHA-256 before manifest read: 7D9F6CF392FA89151B29BFC80D39E70DA000F6BC01A806FB9E16013FFF6101C7
+  Manifest bytes: 3265; SHA-256: A3E286FF28C6F1ECB6AC02E0420F6B4725747868F562EC4C5577DFD843C31853
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : charlotte-triple-jump
+  Manifest version : 3
+  Manifest title : Charlotte: triple jump
+  Package SHA-256 after manifest read: 7D9F6CF392FA89151B29BFC80D39E70DA000F6BC01A806FB9E16013FFF6101C7; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\collision-shapes.hodmod
+  File size: 771; SHA-256 before manifest read: 298D56AA30E031922AB9FDA320DC97AEF6A75E6229AE891F6F91CFF55AE1BC25
+  Manifest bytes: 1289; SHA-256: 434BE487E645CAA7D519F2032E4CD964D6C525D963CD19AB556A878279927AF9
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : collision-shapes
+  Manifest version : 1
+  Manifest title : Extended collision (half and quarter blocks)
+  Package SHA-256 after manifest read: 298D56AA30E031922AB9FDA320DC97AEF6A75E6229AE891F6F91CFF55AE1BC25; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\cotm-enemies.hodmod
+  File size: 2620; SHA-256 before manifest read: 02FDD05F30451E5BBA751E9956701AE075F9BC9914470105BA6A8A8B905E1F70
+  Manifest bytes: 14536; SHA-256: A27BF3CF2C11839AE8E3C0518A5272AD19755D28B5AE40400AC24D8798431B1C
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : cotm-enemies
+  Manifest version : 2
+  Manifest title : CotM enemies (Circle of the Moon)
+  Package SHA-256 after manifest read: 02FDD05F30451E5BBA751E9956701AE075F9BC9914470105BA6A8A8B905E1F70; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\familiars.hodmod
+  File size: 8078; SHA-256 before manifest read: C16A4F6495F1F50E77F9F21A31777A5183C471D108FB5F0831F3740B21D4D9CB
+  Manifest bytes: 28562; SHA-256: CF7C4DFB8754B92355C392FEBD579BD3B386474EC6F6B628A077A9B993948D64
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : familiars
+  Manifest version : 5
+  Manifest title : Familiars (Alucard)
+  Package SHA-256 after manifest read: C16A4F6495F1F50E77F9F21A31777A5183C471D108FB5F0831F3740B21D4D9CB; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\glyphs.hodmod
+  File size: 4797; SHA-256 before manifest read: 0792B8B3030ED55BAD29886231B5B7C967B8F4CDC8713E0DFD8F74CB40FFF80D
+  Manifest bytes: 20318; SHA-256: B771271D4BB80A9D98EC39B3406FB672B62AE67A4B767927524A68E7432759A1
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : glyphs
+  Manifest version : 4
+  Manifest title : Glyphs: Refectio and Arma Custos (Shanoa)
+  Package SHA-256 after manifest read: 0792B8B3030ED55BAD29886231B5B7C967B8F4CDC8713E0DFD8F74CB40FFF80D; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\nathan.hodmod
+  File size: 955571; SHA-256 before manifest read: 3260FA4D9AF2DCCA7A7CE53A062367D5071143CB776C8AC5F94491A421D9824F
+  Manifest bytes: 148855; SHA-256: 3A54F9187897C60BBD33CEF2955362D8714857C1747A8AFCF0CB4FE000EE79BC
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : nathan
+  Manifest version : 3
+  Manifest title : Nathan Graves (Circle of the Moon)
+  Package SHA-256 after manifest read: 3260FA4D9AF2DCCA7A7CE53A062367D5071143CB776C8AC5F94491A421D9824F; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\shield-rod.hodmod
+  File size: 5953; SHA-256 before manifest read: 8B22A71A13EC862AB0BA934D4B043EB06264F16EB8C164ED23D6A13B49104905
+  Manifest bytes: 23557; SHA-256: 6932E795A1A4AF2D3E53F939D7BA83BE8F540F942415ADB94F046C4C9C062BFD
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : shield-rod
+  Manifest version : 4
+  Manifest title : Shield Rod (Alucard)
+  Package SHA-256 after manifest read: 8B22A71A13EC862AB0BA934D4B043EB06264F16EB8C164ED23D6A13B49104905; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\mods\sound-heap.hodmod
+  File size: 1454; SHA-256 before manifest read: BE10733A2FB7F810160A9BFA526090C9A999B11D23D66FF58F342EF1FF294D1B
+  Manifest bytes: 4140; SHA-256: 5A1CF18A8CA8C1DF62241C9D21B11083A0A74ED7E69A7F47A27B8AA4E45E02DE
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : sound-heap
+  Manifest version : 2
+  Manifest title : Bigger sound memory (for longer music)
+  Package SHA-256 after manifest read: BE10733A2FB7F810160A9BFA526090C9A999B11D23D66FF58F342EF1FF294D1B; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\lucky-armor-nathan-test.hodmod
+  File size: 895; SHA-256 before manifest read: AD21C7DA65CE9B431F38624DC54827E9E3214D4AC869F0BC3A6AD419693A616A
+  Manifest bytes: 1710; SHA-256: DDC8659022495DDC02E76D5A190A110CF6E33E4CD0529B6D8B70252EA9056571
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : lucky-armor-nathan-test
+  Manifest version : 1
+  Manifest title : Lucky Armor - Nathan Eligibility Test
+  Package SHA-256 after manifest read: AD21C7DA65CE9B431F38624DC54827E9E3214D4AC869F0BC3A6AD419693A616A; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\policy-code-retry-e35951580be5.hodmod
+  File size: 555; SHA-256 before manifest read: 7AFE916048CCF7DDAAC7F35A3B8F907EFFCE33F29193BE37A2CCF16DC4643A68
+  Manifest bytes: 1767; SHA-256: 74A1056F061B603858BA4CC40779EA0BA6E3ABF21C6EAC643F4B8115C2278B09
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : policy-code-retry-e35951580be5
+  Manifest version : 1
+  Manifest title : Policy diagnostic - code retry
+  Package SHA-256 after manifest read: 7AFE916048CCF7DDAAC7F35A3B8F907EFFCE33F29193BE37A2CCF16DC4643A68; matches before: True
+Candidate package: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\policy-memory-d670acbcdb55.hodmod
+  File size: 562; SHA-256 before manifest read: 489256804397BA4D8638E8A5538D8695BE8CFD05ECAA19842EB11F1E06BD713D
+  Manifest bytes: 1786; SHA-256: 9F827259BF5313A330E4DB6005A950568E2B4521B78616CCA52C193264FE6C9B
+  Manifest format : hodmod
+  Manifest format_version : 1
+  Manifest id : policy-memory-d670acbcdb55
+  Manifest version : 1
+  Manifest title : Policy diagnostic - memory control
+  Package SHA-256 after manifest read: 489256804397BA4D8638E8A5538D8695BE8CFD05ECAA19842EB11F1E06BD713D; matches before: True
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\arc
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\enemy
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\gimmick
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\opd
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\player
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\sound
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\stage
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\data\text
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc01\data
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc02\data
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc03\data
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc04\data
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\built\5844abea691e1c29\dlc07\data
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\out\157139619f335893-b71ddd350e14e8cc
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\out\5b79df271f9fa995-6efe4fc2da932573
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\out\647f0fc2247a5500-59422b824161b7e3
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\out\7c35841caf0d8de8-dc7009515026f622
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\out\8438e5496f38cef7-44136fa355b3678a
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\out\a408ee7e81008043-01415236f561b035
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\cotm-enemies-RESOURCES-1724f5f6e42c\raw\cotm
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\familiars-RESOURCES-c03fe7bf5304\out\33dec5d6ed45022d-2f859e84a7d35773
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\familiars-RESOURCES-c03fe7bf5304\out\51806183ce238458-c11442858029d5f1
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\familiars-RESOURCES-c03fe7bf5304\out\91c4c66746421975-44136fa355b3678a
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\familiars-RESOURCES-c03fe7bf5304\out\aa38431e61fe6ea1-fbf81269e11c1378
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\familiars-RESOURCES-c03fe7bf5304\raw\sotn
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\glyphs-RESOURCES-dd252741d5d0\out\4c823cfe87387ec0-b549a4175e85ce4e
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\nathan-RESOURCES-1724f5f6e42c\out\51806183ce238458-79b340b0e8e74d69
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\nathan-RESOURCES-1724f5f6e42c\out\5ede436db3f9f958-44136fa355b3678a
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\nathan-RESOURCES-1724f5f6e42c\out\6308d01840d202db-09fc78216b170bb6
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\nathan-RESOURCES-1724f5f6e42c\out\67adf811bc1562d8-92be7c394df075b4
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\nathan-RESOURCES-1724f5f6e42c\out\9336525ec041569b-977434a3f8642356
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\nathan-RESOURCES-1724f5f6e42c\raw\cotm
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\shield-rod-RESOURCES-1acb61771cc4\out\25bca99db7a07e46-44136fa355b3678a
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\shield-rod-RESOURCES-1acb61771cc4\out\7237169d590dba85-5c23ee73793f3888
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\shield-rod-RESOURCES-1acb61771cc4\out\7237169d590dba85-a1ec42d47176a111
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\shield-rod-RESOURCES-1acb61771cc4\out\ee470b60163546a7-bf294a542a175da3
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\hodmods\shield-rod-RESOURCES-1acb61771cc4\raw\sotn
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-122657_cotm-enemies_836d\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-122657_cotm-enemies_836d\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-170314_three7s-field-test_ca74\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-170314_three7s-field-test_ca74\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-172336_surcoat-price-test_1666\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-172336_surcoat-price-test_1666\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-173212_three7s-shop-test_ea82\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-173212_three7s-shop-test_ea82\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-173532_three7s-shop-test_8509\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-173532_three7s-shop-test_8509\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-174109_three7s-field-test_092e\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-174109_three7s-field-test_092e\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-174211_three7s-shop-field-test_3b08\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-174211_three7s-shop-field-test_3b08\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-183049_three7s-availability-test_1739\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-183049_three7s-availability-test_1739\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-201754_lucky-armor-prototype_3746\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-201754_lucky-armor-prototype_3746\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-205343_lucky-armor-nathan-test_9383\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-205343_lucky-armor-nathan-test_9383\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-222438_lucky-armor-speed-test_55a2\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-222438_lucky-armor-speed-test_55a2\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-230630_lucky-armor-speed-100-test_921a\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-230630_lucky-armor-speed-100-test_921a\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-232832_lucky-boots-test_5b2e\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261128-232832_lucky-boots-test_5b2e\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-003404_mp-selector-6-test_2112\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-003404_mp-selector-6-test_2112\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-005957_mp-selector-0-control_ab51\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-005957_mp-selector-0-control_ab51\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-015947_soul-eater-row-identification-test_e616\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-015947_soul-eater-row-identification-test_e616\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-020551_soul-eater-magnitude-2-test_f710\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-020551_soul-eater-magnitude-2-test_f710\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-021152_soul-eater-magnitude-20-test_22dd\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-021152_soul-eater-magnitude-20-test_22dd\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-165312_soul-eater-gate-1-lck-marker-test_bbce\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-165312_soul-eater-gate-1-lck-marker-test_bbce\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-165641_soul-eater-gate-0-lck-marker-test_6068\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-165641_soul-eater-gate-0-lck-marker-test_6068\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-225458_shield-rod_79ee\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261129-225458_shield-rod_79ee\CE0FC7BBA1020357\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261130-133840_lucky-armor-nathan-test_1b11\B13EBABEBABEBABE\58410A7A
+Depth limit reached at: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\modloader\loader_data\save_backups\20261130-133840_lucky-armor-nathan-test_1b11\CE0FC7BBA1020357\58410A7A
+Scan summary: directories=186; package candidates=12; package inspections with matching hashes=12; package inspections incomplete=0; directory skips/errors=0; cap reached=False; depth-limit directories are not searched further.
+A matching ID and stable read hashes do not establish which package the loader used, install success, runtime activation, or native plugin authorization.

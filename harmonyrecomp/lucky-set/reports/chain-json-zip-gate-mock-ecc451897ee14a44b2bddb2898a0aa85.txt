@@ -1,0 +1,44 @@
+SYNTHETIC JSON/ZIP IDENTITY CONTROL: in-memory fixtures only; no installed mod, game, loader, save or plugin read.
+No native plugin or game is loaded. The PowerShell process loads standard .NET compression assemblies.
+This restrictive experimental parser is not the installed loader parser and does not establish loader authority.
+Fixture hashes and consent are synthetic assumptions; no real source, freshness, session or atomicity is verified.
+UTC: 2026-11-30T15:40:44.4151418Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Script SHA-256: CF496081B6322952887B130F6DA14655B260CBD551BC7220185B0CC7E697105B
+PASS valid fixture : ALLOW
+PASS disabled state : STATE_DENIED
+PASS missing enabled : STATE_DENIED
+PASS string enabled : STATE_DENIED
+PASS wrong session : STATE_FORMAT
+PASS duplicate state ids : STATE_COUNT
+PASS duplicate state keys : JSON_DUPLICATE_KEY
+PASS case-colliding nested keys : JSON_DUPLICATE_KEY
+PASS escaped property name refused : JSON_KEY_SUBSET
+PASS malformed JSON : JSON_INVALID
+PASS trailing JSON : JSON_INVALID
+PASS oversized state : JSON_SIZE
+PASS manifest duplicate key : JSON_DUPLICATE_KEY
+PASS manifest wrong id : MANIFEST_IDENTITY
+PASS manifest wrong format version : MANIFEST_IDENTITY
+PASS manifest missing version : MANIFEST_IDENTITY
+PASS bad UTF8 manifest : JSON_INVALID_UTF8
+PASS archive path traversal : ZIP_PATH
+PASS archive absolute path : ZIP_PATH
+PASS archive backslash path : ZIP_PATH
+PASS duplicate archive path : ZIP_DUPLICATE_PATH
+PASS case-colliding archive path : ZIP_DUPLICATE_PATH
+PASS missing manifest entry : ZIP_REQUIRED
+PASS payload case mismatch : ZIP_REQUIRED
+PASS too many archive entries : ZIP_ENTRY_COUNT
+PASS oversized archive entry : ZIP_ENTRY_SIZE
+PASS oversized archive total : ZIP_TOTAL_SIZE
+PASS oversized archive bytes : ZIP_SIZE
+PASS invalid archive : ZIP_INVALID
+PASS package hash mismatch : PACKAGE_HASH
+PASS payload hash mismatch : PLUGIN_HASH
+PASS revoked consent : CONSENT_DENIED
+PASS consent hash mismatch : CONSENT_DENIED
+PASS consent session mismatch : CONSENT_DENIED
+Checks: 34; failures: 0
+ALL SYNTHETIC JSON/ZIP IDENTITY CONTROLS PASSED.
+ALLOW is a synthetic decision only; no actual mod activation, package validity or native integration is established.

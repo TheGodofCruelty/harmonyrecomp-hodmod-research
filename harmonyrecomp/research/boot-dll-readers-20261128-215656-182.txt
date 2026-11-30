@@ -1,0 +1,349 @@
+READ-ONLY GENERATED DLL MODULE BOOT READER SEARCH
+Writes only this timestamped Research report. No game files, saves, mods, packages or settings are modified.
+Paths may reveal the Windows username. Static heuristic only; no runtime observation or vtable identity is established.
+Search scope: numbered harmonyrecomp_recomp.N.cpp files directly within generated/dll_* folders, not default or arbitrary nested files.
+Finds PPC lfs/lfsu loads at +28 from r4 or registers copied from r4 at any point in the function.
+Aliases are never invalidated: register reuse, branches and calls can make them stale. Indexed, interprocedural, integer, and other float access forms are missed.
+Earlier virtual calls might modify the buffer. The actual module, virtual target, candidate row and speed formula remain unverified.
+Generated root: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\generated
+DLL module directories: 42
+
+=== MODULE INVENTORY ===
+dll_fcaltair
+dll_fcaxe
+dll_fcbat
+dll_fcbigbat
+dll_fcbonep
+dll_fccrow
+dll_fcdeath
+dll_fcdracula
+dll_fcdrapet
+dll_fcfishman
+dll_fcfranc
+dll_fcghost
+dll_fcguillotine
+dll_fclance
+dll_fcmeduhead
+dll_fcmedusa
+dll_fcmummy
+dll_fcnomi
+dll_fcpanther
+dll_fcredskl
+dll_fcskl
+dll_fcwhitedra
+dll_fczombi
+dll_fudokugan
+dll_fufugubara
+dll_fuhannya
+dll_fuhbsr
+dll_fuhiguruma
+dll_fuhisyouka
+dll_fuketsugan
+dll_fukyokotsu
+dll_furyukibi
+dll_fusimon
+dll_psanfauglir
+dll_psbeel
+dll_psberrigan
+dll_psfishh
+dll_psgaibon
+dll_pskillerf
+dll_psukobach
+dll_region
+dll_ryukotsu
+
+=== TOTALS BY MATCHING MODULE ===
+Numbered files: 42; detected functions: 29481; matching load instructions: 0
+No matches with this narrow heuristic; this is not proof that DLL modules do not read the field.
+
+=== CANDIDATE LOAD CONTEXTS (first 150 in module/file order; not ranked) ===
+
+Contexts printed: 0 of 0.
+
+=== REGISTRY / EXPORT CLUES ===
+default/module_registry.cpp: 589 lines; first 180 lines follow
+1: //=============================================================================
+2: // ReXGlue Generated - harmonyrecomp Module Registry
+3: //=============================================================================
+4: 
+5: #include <rex/system/kernel_state.h>
+6: 
+7: void RegisterRecompiledModules(rex::system::KernelState* kernel_state) {
+8: 
+9:   kernel_state->RegisterRecompiledModule(
+10:       "dllalucard.dll",
+11:       "data/player_dll/dllalucard.dll",
+12:       "harmonyrecomp_dllAlucard");
+13: 
+14:   kernel_state->RegisterRecompiledModule(
+15:       "dllaxearmor.dll",
+16:       "data/player_dll/dllaxearmor.dll",
+17:       "harmonyrecomp_dllAxeArmor");
+18: 
+19:   kernel_state->RegisterRecompiledModule(
+20:       "dllcharlotte.dll",
+21:       "data/player_dll/dllcharlotte.dll",
+22:       "harmonyrecomp_dllCharlotte");
+23: 
+24:   kernel_state->RegisterRecompiledModule(
+25:       "dlljonathan.dll",
+26:       "data/player_dll/dlljonathan.dll",
+27:       "harmonyrecomp_dllJonathan");
+28: 
+29:   kernel_state->RegisterRecompiledModule(
+30:       "dllshanoa.dll",
+31:       "data/player_dll/dllshanoa.dll",
+32:       "harmonyrecomp_dllShanoa");
+33: 
+34:   kernel_state->RegisterRecompiledModule(
+35:       "dllsoma.dll",
+36:       "data/player_dll/dllsoma.dll",
+37:       "harmonyrecomp_dllSoma");
+38: 
+39:   kernel_state->RegisterRecompiledModule(
+40:       "dllshotfcvkshot.dll",
+41:       "data/dll/shot/dllshotfcvkshot.dll",
+42:       "harmonyrecomp_dllshotFCvkshot");
+43: 
+44:   kernel_state->RegisterRecompiledModule(
+45:       "dllsimon.dll",
+46:       "data/player/dllsimon.dll",
+47:       "harmonyrecomp_dllSimon");
+48: 
+49:   kernel_state->RegisterRecompiledModule(
+50:       "dllshotfccurseexpl.dll",
+51:       "data/dll/shot/dllshotfccurseexpl.dll",
+52:       "harmonyrecomp_dllshotFCcurseexpl");
+53: 
+54:   kernel_state->RegisterRecompiledModule(
+55:       "dllshotfcgshuriken.dll",
+56:       "data/dll/shot/dllshotfcgshuriken.dll",
+57:       "harmonyrecomp_dllshotFCgshuriken");
+58: 
+59:   kernel_state->RegisterRecompiledModule(
+60:       "dllshotfchadouken.dll",
+61:       "data/dll/shot/dllshotfchadouken.dll",
+62:       "harmonyrecomp_dllshotFChadouken");
+63: 
+64:   kernel_state->RegisterRecompiledModule(
+65:       "dllshotfcmdaiko.dll",
+66:       "data/dll/shot/dllshotfcmdaiko.dll",
+67:       "harmonyrecomp_dllshotFCmdaiko");
+68: 
+69:   kernel_state->RegisterRecompiledModule(
+70:       "dllfuma.dll",
+71:       "data/player/dllfuma.dll",
+72:       "harmonyrecomp_dllFuma");
+73: 
+74:   kernel_state->RegisterRecompiledModule(
+75:       "dlljulius.dll",
+76:       "data/player/dlljulius.dll",
+77:       "harmonyrecomp_dllJulius");
+78: 
+79:   kernel_state->RegisterRecompiledModule(
+80:       "dllrichter.dll",
+81:       "data/player/dllrichter.dll",
+82:       "harmonyrecomp_dllRichter");
+83: 
+84:   kernel_state->RegisterRecompiledModule(
+85:       "dllmaria.dll",
+86:       "data/player/dllmaria.dll",
+87:       "harmonyrecomp_dllMaria");
+88: 
+89:   kernel_state->RegisterRecompiledModule(
+90:       "dll_psanfauglir.dll",
+91:       "dll/enemy/dll_psanfauglir.dll",
+92:       "harmonyrecomp_DLL_PSanfauglir");
+93: 
+94:   kernel_state->RegisterRecompiledModule(
+95:       "dll_psbeel.dll",
+96:       "dll/enemy/dll_psbeel.dll",
+97:       "harmonyrecomp_DLL_PsBeel");
+98: 
+99:   kernel_state->RegisterRecompiledModule(
+100:       "dll_psberrigan.dll",
+101:       "dll/enemy/dll_psberrigan.dll",
+102:       "harmonyrecomp_DLL_PSberrigan");
+103: 
+104:   kernel_state->RegisterRecompiledModule(
+105:       "dll_psgaibon.dll",
+106:       "dll/enemy/dll_psgaibon.dll",
+107:       "harmonyrecomp_DLL_PSgaibon");
+108: 
+109:   kernel_state->RegisterRecompiledModule(
+110:       "dllshotglyphacerbatus.dll",
+111:       "dll/shot/dllshotglyphacerbatus.dll",
+112:       "harmonyrecomp_dllshotGlyphAcerbatus");
+113: 
+114:   kernel_state->RegisterRecompiledModule(
+115:       "dllshotpsanfsoul.dll",
+116:       "dll/shot/dllshotpsanfsoul.dll",
+117:       "harmonyrecomp_dllshotPSanfsoul");
+118: 
+119:   kernel_state->RegisterRecompiledModule(
+120:       "dllshotpsbeelshot.dll",
+121:       "dll/shot/dllshotpsbeelshot.dll",
+122:       "harmonyrecomp_dllshotPsBeelShot");
+123: 
+124:   kernel_state->RegisterRecompiledModule(
+125:       "dllshotpsbeelsoul.dll",
+126:       "dll/shot/dllshotpsbeelsoul.dll",
+127:       "harmonyrecomp_dllshotPsBeelSoul");
+128: 
+129:   kernel_state->RegisterRecompiledModule(
+130:       "dllshotpsberriganshot.dll",
+131:       "dll/shot/dllshotpsberriganshot.dll",
+132:       "harmonyrecomp_dllshotPSberriganshot");
+133: 
+134:   kernel_state->RegisterRecompiledModule(
+135:       "dllshotpsberrigansoul.dll",
+136:       "dll/shot/dllshotpsberrigansoul.dll",
+137:       "harmonyrecomp_dllshotPSberrigansoul");
+138: 
+139:   kernel_state->RegisterRecompiledModule(
+140:       "dllshotpsgaibonshot.dll",
+141:       "dll/shot/dllshotpsgaibonshot.dll",
+142:       "harmonyrecomp_dllshotPSgaibonshot");
+143: 
+144:   kernel_state->RegisterRecompiledModule(
+145:       "dllshotpsgaibonsoul.dll",
+146:       "dll/shot/dllshotpsgaibonsoul.dll",
+147:       "harmonyrecomp_dllshotPSgaibonsoul");
+148: 
+149:   kernel_state->RegisterRecompiledModule(
+150:       "dllyoko.dll",
+151:       "data/player/dllyoko.dll",
+152:       "harmonyrecomp_dllYoko");
+153: 
+154:   kernel_state->RegisterRecompiledModule(
+155:       "dll_psfishh.dll",
+156:       "dll/enemy/dll_psfishh.dll",
+157:       "harmonyrecomp_DLL_PSfishh");
+158: 
+159:   kernel_state->RegisterRecompiledModule(
+160:       "dll_pskillerf.dll",
+161:       "dll/enemy/dll_pskillerf.dll",
+162:       "harmonyrecomp_DLL_PSkillerf");
+163: 
+164:   kernel_state->RegisterRecompiledModule(
+165:       "dll_psukobach.dll",
+166:       "dll/enemy/dll_psukobach.dll",
+167:       "harmonyrecomp_DLL_PSukobach");
+168: 
+169:   kernel_state->RegisterRecompiledModule(
+170:       "dll_region.dll",
+171:       "dll/enemy/dll_region.dll",
+172:       "harmonyrecomp_DLL_Region");
+173: 
+174:   kernel_state->RegisterRecompiledModule(
+175:       "dllshotglyphglobus.dll",
+176:       "dll/shot/dllshotglyphglobus.dll",
+177:       "harmonyrecomp_dllshotGlyphGlobus");
+178: 
+179:   kernel_state->RegisterRecompiledModule(
+180:       "dllshotpsfishhshot.dll",
+WARNING: Registry listing capped at 180 lines.
+Module-specific export/ordinal text matches in init and register files, first 100 lines total:
+dll_fcaltair/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcaltair/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcaltair/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcaltair/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcaxe/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcaxe/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcaxe/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcaxe/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcbat/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcbat/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcbat/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcbat/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcbigbat/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcbigbat/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcbigbat/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcbigbat/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcbonep/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcbonep/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcbonep/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcbonep/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fccrow/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fccrow/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fccrow/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fccrow/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcdeath/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcdeath/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcdeath/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcdeath/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcdracula/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcdracula/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcdracula/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcdracula/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcdrapet/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcdrapet/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcdrapet/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcdrapet/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcfishman/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcfishman/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcfishman/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcfishman/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcfranc/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcfranc/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcfranc/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcfranc/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcghost/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcghost/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcghost/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcghost/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcguillotine/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcguillotine/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcguillotine/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcguillotine/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fclance/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fclance/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fclance/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fclance/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcmeduhead/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcmeduhead/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcmeduhead/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcmeduhead/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcmedusa/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcmedusa/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcmedusa/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcmedusa/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcmummy/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcmummy/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcmummy/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcmummy/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcnomi/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcnomi/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcnomi/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcnomi/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcpanther/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcpanther/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcpanther/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcpanther/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcredskl/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcredskl/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcredskl/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcredskl/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcskl/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcskl/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcskl/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcskl/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fcwhitedra/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fcwhitedra/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fcwhitedra/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fcwhitedra/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fczombi/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fczombi/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fczombi/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fczombi/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fudokugan/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fudokugan/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fudokugan/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fudokugan/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+dll_fufugubara/harmonyrecomp_register.cpp:10: #define REX_MODULE_EXPORT __declspec(dllexport)
+dll_fufugubara/harmonyrecomp_register.cpp:12: #define REX_MODULE_EXPORT __attribute__((visibility("default")))
+dll_fufugubara/harmonyrecomp_register.cpp:16: extern "C" REX_MODULE_EXPORT
+dll_fufugubara/harmonyrecomp_register.cpp:21: extern "C" REX_MODULE_EXPORT
+Registration clue lines: 168; printed: 100; cap: 100.
+WARNING: Registration clue lines capped.
+Absence of matching text does not prove export data is absent. Inspect implementations and module mapping separately.

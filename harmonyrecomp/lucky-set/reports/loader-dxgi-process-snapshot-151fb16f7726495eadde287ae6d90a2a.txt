@@ -1,0 +1,93 @@
+READ-ONLY LOADER/GAME PROCESS AND MODULE SNAPSHOT.
+No process is launched; no target DLL is loaded or injected by this script.
+Results are point-in-time observations, not a launch trace or proof of who loaded a DLL.
+File hashes are of current disk files, not verified in-memory module bytes.
+Only selected process and module names are inspected; missing or inaccessible entries are not proof of absence.
+No command lines or environment variables are intentionally recorded.
+UTC: 2026-11-30T09:09:35.9945632Z
+Current directory: D:\Games\Retro\Recompiles\harmonyrecomp
+64-bit Windows: True; 64-bit PowerShell: True
+
+=== Selected game-root files ===
+  Game executable path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+  Disk size: 48153600 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+  Game-root proxy candidate path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll
+  Disk size: 883712 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+  Game-root chain candidate path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.chain.dll
+  Disk file not found or not a regular file; no hash.
+
+=== Selected process snapshot ===
+CIM process list and module lists are gathered at different times; processes can exit or change.
+Matching selected process count: 4; harmonyrecomp.exe count: 1
+
+--- harmonyrecomp.exe; PID 9852 ---
+Reported process executable path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+Reported parent PID: 28816
+Parent in CIM snapshot: hodtools.exe; path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Parent PID is a snapshot hint only; PID reuse and an exited launcher can make attribution unreliable.
+  Process executable on disk path: D:\Games\Retro\Recompiles\harmonyrecomp\harmonyrecomp.exe
+  Disk size: 48153600 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Process start time (local): 2026-11-30T10:08:21.8376141+01:00
+Module enumeration succeeded; entries: 180
+Selected-name module entries: 4
+  Loaded module name: rexruntime.dll
+  Loaded module path / current disk file path: D:\Games\Retro\Recompiles\harmonyrecomp\rexruntime.dll
+  Disk size: 12534784 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+  Loaded module name: dxgi.dll
+  Loaded module path / current disk file path: D:\Games\Retro\Recompiles\harmonyrecomp\dxgi.dll
+  Disk size: 883712 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+  Loaded module name: dxgi.dll
+  Loaded module path / current disk file path: C:\Windows\system32\dxgi.dll
+  Disk size: 1013784 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+  Loaded module name: D3D12.dll
+  Loaded module path / current disk file path: C:\Windows\SYSTEM32\D3D12.dll
+  Disk size: 135496 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: BA6C94C616CC8AEB226C3376EFFA1E5647A32E2E425DE3CAB86478D94B21051B
+
+--- HoD Tools.exe; PID 20256 ---
+Reported process executable path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe
+Reported parent PID: 43960
+Parent in CIM snapshot: explorer.exe; path: C:\Windows\explorer.exe
+Parent PID is a snapshot hint only; PID reuse and an exited launcher can make attribution unreliable.
+  Process executable on disk path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe
+  Disk size: 239616 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: C522AF106CB40D5EDFE190FDDF5D8B768B056E43CACFD01BB09CF4BBC10AF2A7
+Process start time (local): 2026-11-30T10:07:55.0163954+01:00
+Module enumeration succeeded; entries: 43
+Selected-name module entries: 0
+None of the selected module names appeared in this enumeration; dynamic and earlier loads are not covered.
+
+--- hodtools.exe; PID 26176 ---
+Reported process executable path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Reported parent PID: 20256
+Parent in CIM snapshot: HoD Tools.exe; path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Tools.exe
+Parent PID is a snapshot hint only; PID reuse and an exited launcher can make attribution unreliable.
+  Process executable on disk path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+  Disk size: 70901760 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+Process start time (local): 2026-11-30T10:07:55.2639570+01:00
+Module enumeration succeeded; entries: 37
+Selected-name module entries: 0
+None of the selected module names appeared in this enumeration; dynamic and earlier loads are not covered.
+
+--- hodtools.exe; PID 28816 ---
+Reported process executable path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Reported parent PID: 26176
+Parent in CIM snapshot: hodtools.exe; path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+Parent PID is a snapshot hint only; PID reuse and an exited launcher can make attribution unreliable.
+  Process executable on disk path: D:\Games\Retro\Recompiles\harmonyrecomp\HoD Editor\HoD Editor Files\tools\hodtools.exe
+  Disk size: 70901760 bytes; attributes: Archive
+  Disk SHA-256 at snapshot: 2BCE4ACA5A15CC7AEF432CFED73C69476BFC2792DF1FF21A0A1CBE47064F0764
+Process start time (local): 2026-11-30T10:07:55.6103086+01:00
+Module enumeration succeeded; entries: 61
+Selected-name module entries: 0
+None of the selected module names appeared in this enumeration; dynamic and earlier loads are not covered.
+
+SNAPSHOT FINISHED. Review access errors, timing and individual process/module results.
+This does not trace DXGI exports, calls, loader initialization, mod activation, or all process names.

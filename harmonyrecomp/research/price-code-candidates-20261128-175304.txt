@@ -1,0 +1,933 @@
+﻿Read-only generated code heuristic search
+A price-offset load is only a lead, not proof of armor or shop code.
+Search covers immediate decimal load offsets in original PPC comments only.
+Register reuse can produce false positives; adjusted addresses, different offsets,
+registers and separate functions can produce false negatives.
+Source directory: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\generated\default
+Files: 66; functions: 34306; candidates: 715
+Showing at most 100 candidates ranked by a simple same-base-offset heuristic.
+
+sub_827AFE38 harmonyrecomp_recomp.53.cpp:55045 score=8 stride78=False
+  line 55173: // lwz r11,76(r11)
+  line 55503: // lwz r11,20(r11)
+  line 55578: // lwz r11,64(r11)
+  line 55668: // lhz r11,58(r11)
+  line 55683: // lhz r11,60(r11)
+  line 55728: // lwz r11,68(r11)
+  line 55743: // lwz r11,72(r11)
+
+sub_82873FD8 harmonyrecomp_recomp.61.cpp:17904 score=8 stride78=False
+  line 17994: // lhz r8,76(r31)
+  line 18323: // lwz r7,20(r8)
+  line 18496: // lwz r7,20(r8)
+  line 19244: // lhz r8,62(r31)
+  line 19250: // lhz r7,64(r31)
+  line 19258: // lhz r3,68(r31)
+  line 19673: // lhz r10,70(r31)
+  line 19675: // lhz r9,72(r31)
+  line 20432: // lhz r10,62(r31)
+  line 20436: // lhz r9,64(r31)
+  line 20440: // lhz r5,68(r31)
+  line 21147: // lwz r11,20(r30)
+  line 21790: // lwz r10,20(r11)
+  line 21873: // lwz r4,20(r5)
+  line 22503: // lhz r9,62(r31)
+  line 22509: // lhz r7,64(r31)
+  line 22517: // lhz r3,68(r31)
+  line 22549: // lwz r10,20(r11)
+  line 22725: // lwz r10,20(r11)
+  line 23151: // lhz r10,70(r31)
+  line 23153: // lhz r9,72(r31)
+  line 23847: // lhz r10,62(r31)
+  line 23851: // lhz r9,64(r31)
+  line 23855: // lhz r5,68(r31)
+  line 24846: // lwz r10,20(r11)
+  line 24906: // lwz r9,20(r10)
+  line 25759: // lwz r10,20(r11)
+  line 26577: // lhz r9,64(r11)
+  line 26648: // lhz r8,64(r11)
+  line 26730: // lhz r3,64(r11)
+  ... additional loads omitted
+
+sub_822260E8 harmonyrecomp_recomp.0.cpp:14828 score=7 stride78=False
+  line 14864: // lwz r11,64(r31)
+  line 14870: // lwz r10,60(r31)
+  line 14899: // lwz r10,60(r31)
+  line 15033: // lwz r11,76(r31)
+  line 15041: // lwz r11,72(r31)
+  line 15114: // lwz r11,72(r31)
+
+sub_823CC0B0 harmonyrecomp_recomp.16.cpp:24606 score=7 stride78=False
+  line 25211: // lbz r10,76(r30)
+  line 25300: // lwz r11,20(r11)
+  line 25354: // lwz r11,64(r31)
+  line 25834: // lwz r10,68(r31)
+  line 25840: // lwz r10,68(r31)
+  line 25848: // lwz r10,72(r31)
+  line 25854: // lwz r10,68(r31)
+  line 25870: // lwz r10,68(r31)
+  line 25878: // lwz r10,76(r31)
+  line 25884: // lwz r10,68(r31)
+  line 25951: // lwz r11,60(r31)
+  line 25966: // lwz r11,60(r31)
+  line 25979: // lwz r11,60(r31)
+  line 26075: // lwz r10,60(r31)
+
+sub_823F9D80 harmonyrecomp_recomp.17.cpp:67521 score=7 stride78=False
+  line 67561: // lwz r3,60(r31)
+  line 67621: // lwz r3,60(r31)
+  line 67649: // lwz r3,60(r31)
+  line 67680: // lwz r3,60(r31)
+  line 67704: // lwz r3,60(r31)
+  line 67729: // lwz r3,60(r31)
+  line 67758: // lwz r3,60(r31)
+  line 67786: // lwz r3,60(r31)
+  line 67813: // lwz r3,64(r31)
+  line 67846: // lwz r3,68(r31)
+  line 67978: // lwz r3,76(r31)
+  line 68011: // lwz r11,72(r31)
+  line 68017: // lwz r3,72(r31)
+
+sub_824083E8 harmonyrecomp_recomp.18.cpp:27030 score=7 stride78=False
+  line 27098: // lwz r10,60(r27)
+  line 27417: // lwz r11,64(r27)
+  line 27424: // lwz r11,68(r27)
+  line 27428: // lwz r11,72(r27)
+  line 27485: // lwz r3,72(r27)
+  line 27513: // lwz r3,76(r27)
+
+sub_8240EE00 harmonyrecomp_recomp.18.cpp:43281 score=7 stride78=False
+  line 43362: // lwz r11,76(r31)
+  line 43388: // lwz r11,76(r31)
+  line 43400: // lwz r10,60(r31)
+  line 43402: // lwz r11,68(r31)
+  line 43408: // lwz r10,64(r31)
+  line 43410: // lwz r11,72(r31)
+  line 43416: // lwz r11,68(r31)
+  line 43420: // lwz r11,72(r31)
+  line 43540: // lwz r11,76(r31)
+  line 43647: // lwz r11,76(r31)
+
+sub_82471B10 harmonyrecomp_recomp.21.cpp:63025 score=7 stride78=False
+  line 64163: // lwz r4,60(r28)
+  line 64174: // lwz r4,64(r28)
+  line 64185: // lwz r4,68(r28)
+  line 64196: // lwz r4,72(r28)
+  line 64207: // lwz r4,76(r28)
+
+sub_825D7740 harmonyrecomp_recomp.35.cpp:59955 score=7 stride78=False
+  line 60011: // lwz r4,60(r31)
+  line 60080: // lwz r4,60(r31)
+  line 60108: // lwz r11,64(r31)
+  line 60127: // lwz r3,64(r31)
+  line 60133: // lwz r10,20(r11)
+  line 60144: // lwz r3,64(r31)
+  line 60163: // lwz r3,64(r31)
+  line 60193: // lwz r3,64(r31)
+  line 60237: // lwz r11,60(r31)
+  line 60239: // lwz r30,72(r31)
+  line 60254: // lhz r4,76(r31)
+
+sub_825F28B8 harmonyrecomp_recomp.36.cpp:51070 score=7 stride78=False
+  line 51143: // lwz r30,60(r31)
+  line 51794: // lwz r9,64(r31)
+  line 51821: // lwz r7,20(r11)
+  line 51939: // lwz r11,64(r31)
+  line 51950: // lwz r11,64(r31)
+  line 51996: // lwz r11,64(r31)
+  line 52004: // lwz r11,64(r31)
+  line 52110: // lwz r11,64(r31)
+  line 52118: // lwz r11,64(r31)
+  line 52496: // lwz r28,64(r31)
+  line 52529: // lwz r11,64(r31)
+  line 52757: // lwz r10,76(r31)
+  line 52786: // lwz r8,76(r31)
+  line 53196: // lwz r30,60(r31)
+  line 53203: // lwz r8,76(r31)
+  line 53232: // lwz r7,76(r31)
+  line 53313: // lwz r7,76(r31)
+  line 53392: // lwz r11,72(r31)
+  line 53411: // lwz r9,72(r31)
+  line 53428: // lwz r9,64(r31)
+  line 53627: // lwz r11,72(r31)
+  line 53646: // lwz r9,72(r31)
+  line 53663: // lwz r9,68(r31)
+  line 53680: // lwz r10,68(r31)
+  line 53704: // lwz r11,68(r31)
+  line 53738: // lwz r10,64(r31)
+  line 53747: // lwz r10,64(r31)
+  line 53785: // lwz r11,64(r31)
+  line 53800: // lwz r11,64(r31)
+  line 53843: // lwz r11,20(r16)
+  ... additional loads omitted
+
+sub_826306A8 harmonyrecomp_recomp.39.cpp:1597 score=7 stride78=False
+  line 1701: // lwz r10,60(r11)
+  line 1721: // lwz r10,68(r11)
+  line 1727: // lwz r9,64(r11)
+  line 1741: // lwz r10,76(r11)
+  line 1747: // lwz r9,72(r11)
+
+sub_8266E978 harmonyrecomp_recomp.41.cpp:10858 score=7 stride78=False
+  line 10885: // lwz r11,20(r3)
+  line 10942: // lwz r11,60(r3)
+  line 10956: // lwz r11,64(r3)
+  line 10970: // lwz r11,68(r3)
+  line 10984: // lwz r11,72(r3)
+  line 10998: // lwz r11,76(r3)
+
+sub_826886E8 harmonyrecomp_recomp.42.cpp:2105 score=7 stride78=False
+  line 2291: // lwz r11,76(r29)
+  line 3171: // lwz r9,72(r29)
+  line 3723: // lwz r4,68(r29)
+  line 3749: // lwz r10,68(r29)
+  line 3775: // lwz r7,68(r29)
+  line 3801: // lwz r4,68(r29)
+  line 3827: // lwz r10,64(r29)
+  line 3907: // lwz r5,60(r29)
+
+sub_8269A9B8 harmonyrecomp_recomp.42.cpp:44743 score=7 stride78=False
+  line 44886: // lwz r11,60(r27)
+  line 44892: // lwz r11,64(r27)
+  line 45177: // lwz r11,68(r31)
+  line 45198: // lwz r11,72(r31)
+  line 45204: // lwz r11,76(r31)
+  line 45237: // lwz r11,60(r31)
+  line 45274: // lwz r11,64(r31)
+
+sub_8274A488 harmonyrecomp_recomp.49.cpp:18620 score=7 stride78=False
+  line 18650: // lwz r11,60(r5)
+  line 18665: // lwz r11,64(r5)
+  line 18681: // lwz r11,68(r5)
+  line 18694: // lwz r11,72(r5)
+  line 18713: // lwz r10,76(r5)
+
+sub_8274D1B0 harmonyrecomp_recomp.49.cpp:25450 score=7 stride78=False
+  line 26832: // lwz r24,20(r1)
+  line 27078: // lwz r9,76(r1)
+  line 27101: // lwz r6,64(r1)
+  line 27226: // lwz r3,20(r1)
+  line 27325: // lwz r4,68(r1)
+  line 27433: // lwz r9,68(r1)
+  line 27551: // lwz r24,20(r1)
+  line 27562: // lwz r26,20(r1)
+  line 27571: // lwz r23,60(r1)
+  line 27601: // lwz r19,72(r1)
+  line 27653: // lwz r18,76(r1)
+  line 27683: // lwz r16,64(r1)
+  line 27699: // lwz r15,72(r1)
+  line 27741: // lwz r15,60(r1)
+  line 27761: // lwz r15,20(r1)
+
+sub_8276BDB0 harmonyrecomp_recomp.51.cpp:24081 score=7 stride78=False
+  line 24097: // lwz r10,72(r11)
+  line 24099: // lwz r9,68(r11)
+  line 24101: // lwz r8,60(r11)
+  line 24105: // lwz r7,64(r11)
+  line 24126: // lwz r9,72(r10)
+  line 24128: // lwz r6,68(r10)
+  line 24130: // lwz r5,64(r10)
+  line 24134: // lwz r10,60(r10)
+  line 24191: // lwz r31,76(r11)
+  line 24197: // lwz r4,64(r6)
+  line 24203: // lwz r27,76(r6)
+  line 24205: // lwz r24,60(r6)
+
+sub_8277B340 harmonyrecomp_recomp.52.cpp:1317 score=7 stride78=False
+  line 1453: // lwz r9,68(r31)
+  line 1457: // lwz r8,60(r31)
+  line 1461: // lwz r9,72(r31)
+  line 1473: // lwz r9,64(r31)
+  line 1499: // lwz r8,76(r31)
+  line 1557: // lwz r11,64(r30)
+
+sub_827A5F58 harmonyrecomp_recomp.53.cpp:31185 score=7 stride78=False
+  line 31466: // lwz r11,64(r3)
+  line 31477: // lwz r11,68(r3)
+  line 31510: // lwz r11,72(r3)
+  line 31532: // lwz r11,60(r3)
+  line 31543: // lwz r11,76(r3)
+
+sub_827BA718 harmonyrecomp_recomp.54.cpp:5272 score=7 stride78=False
+  line 5307: // lwz r3,76(r31)
+  line 5309: // lwz r20,68(r31)
+  line 5311: // lwz r24,72(r31)
+  line 5403: // lwz r11,68(r31)
+  line 5409: // lwz r3,60(r31)
+  line 5422: // lwz r3,60(r31)
+  line 5447: // lwz r10,68(r31)
+  line 5494: // lwz r11,72(r31)
+  line 5500: // lwz r3,60(r31)
+  line 5525: // lwz r11,20(r31)
+  line 5536: // lwz r11,20(r31)
+  line 5560: // lwz r3,60(r31)
+  line 5636: // lwz r11,68(r31)
+  line 5655: // lwz r11,64(r31)
+  line 5661: // lwz r3,60(r31)
+  line 5682: // lwz r3,60(r31)
+  line 5692: // lwz r11,76(r11)
+
+sub_823E6340 harmonyrecomp_recomp.17.cpp:20413 score=6 stride78=False
+  line 20484: // lwz r11,64(r31)
+  line 20517: // lwz r11,68(r31)
+  line 20544: // lwz r11,72(r31)
+  line 20559: // lwz r11,76(r31)
+  line 21187: // lwz r11,72(r31)
+  line 21235: // lwz r11,76(r31)
+
+sub_82410388 harmonyrecomp_recomp.18.cpp:46581 score=6 stride78=False
+  line 46687: // lwz r11,20(r11)
+  line 46723: // lwz r11,76(r28)
+  line 46751: // lwz r11,76(r28)
+  line 46762: // lwz r9,76(r28)
+  line 46817: // lwz r10,60(r28)
+  line 46823: // lwz r11,68(r28)
+  line 46831: // lwz r10,72(r28)
+  line 46975: // lwz r11,76(r28)
+  line 47032: // lwz r10,76(r28)
+  line 47124: // lwz r10,60(r28)
+  line 47130: // lwz r11,68(r28)
+  line 47138: // lwz r10,72(r28)
+
+sub_824626F0 harmonyrecomp_recomp.21.cpp:24945 score=6 stride78=False
+  line 25284: // lwz r11,60(r11)
+  line 25641: // lhz r4,20(r30)
+  line 26292: // lwz r11,60(r11)
+  line 26479: // lwz r11,72(r11)
+  line 26510: // lwz r11,76(r11)
+  line 26523: // lwz r11,72(r11)
+  line 26697: // lbz r27,68(r30)
+  line 26755: // lbz r11,72(r30)
+  line 26773: // lbz r11,70(r30)
+  line 27013: // lwz r11,64(r30)
+  line 27458: // lwz r11,72(r11)
+  line 27473: // lwz r11,76(r11)
+  line 27488: // lwz r11,60(r11)
+
+sub_82479998 harmonyrecomp_recomp.22.cpp:13759 score=6 stride78=False
+  line 13958: // lwz r11,68(r21)
+  line 13960: // lwz r10,64(r21)
+  line 13998: // lwz r11,68(r21)
+  line 15059: // lbz r11,72(r11)
+  line 16327: // lwz r11,76(r11)
+  line 16453: // lwz r9,20(r31)
+  line 16892: // lwz r31,76(r11)
+  line 17031: // lwz r11,68(r30)
+  line 17200: // lwz r11,68(r31)
+  line 17261: // lwz r11,68(r31)
+  line 17319: // lwz r11,68(r30)
+  line 17641: // lbz r11,64(r11)
+  line 18572: // lwz r11,20(r11)
+  line 18610: // lwz r11,20(r11)
+
+sub_825D7078 harmonyrecomp_recomp.35.cpp:58933 score=6 stride78=False
+  line 58945: // lwz r11,60(r3)
+  line 58962: // lwz r3,60(r31)
+  line 58999: // lwz r11,60(r31)
+  line 59040: // lhz r11,76(r31)
+  line 59063: // lwz r3,72(r31)
+  line 59086: // lwz r3,72(r31)
+
+sub_825EE500 harmonyrecomp_recomp.36.cpp:40354 score=6 stride78=False
+  line 40623: // lwz r3,72(r4)
+  line 40655: // lwz r11,60(r4)
+  line 40701: // lwz r3,76(r4)
+  line 40810: // lwz r11,68(r4)
+  line 40835: // lwz r11,60(r4)
+  line 40846: // lwz r11,60(r4)
+  line 40852: // lwz r3,76(r4)
+  line 40898: // lwz r5,60(r4)
+  line 40939: // lwz r11,68(r4)
+  line 40974: // lwz r11,60(r4)
+  line 40999: // lwz r3,76(r4)
+
+sub_8261D758 harmonyrecomp_recomp.38.cpp:19434 score=6 stride78=False
+  line 19454: // lwz r28,20(r30)
+  line 19456: // lwz r31,64(r4)
+  line 19516: // lwz r7,64(r31)
+  line 19520: // lwz r7,68(r31)
+  line 19524: // lwz r7,72(r31)
+  line 19528: // lwz r7,76(r31)
+  line 19556: // lwz r7,64(r31)
+  line 19560: // lwz r7,68(r31)
+  line 19564: // lwz r7,72(r31)
+  line 19568: // lwz r7,76(r31)
+
+sub_826728C0 harmonyrecomp_recomp.41.cpp:20302 score=6 stride78=False
+  line 20611: // lwz r11,60(r31)
+  line 20647: // lwz r11,60(r31)
+  line 20799: // lwz r10,72(r31)
+  line 21121: // lwz r11,60(r31)
+  line 21174: // lwz r11,60(r31)
+  line 21241: // lwz r9,76(r31)
+  line 21256: // lwz r11,60(r31)
+  line 21382: // lwz r9,60(r31)
+  line 21454: // lwz r11,60(r31)
+
+sub_826B4AB8 harmonyrecomp_recomp.43.cpp:34720 score=6 stride78=False
+  line 35027: // lwz r6,20(r9)
+  line 35114: // lwz r4,68(r11)
+  line 35162: // lwz r4,72(r11)
+  line 35246: // lwz r6,20(r3)
+  line 35348: // lwz r11,20(r9)
+  line 35383: // lwz r11,20(r9)
+  line 35474: // lhz r10,64(r31)
+  line 35547: // lwz r10,20(r9)
+  line 35589: // lwz r10,20(r11)
+  line 35640: // lwz r5,20(r9)
+  line 35788: // lwz r9,76(r10)
+  line 35804: // lwz r9,60(r11)
+  line 35836: // lwz r10,20(r11)
+  line 35945: // lwz r10,76(r11)
+  line 36043: // lwz r11,20(r8)
+  line 36068: // lwz r8,20(r10)
+  line 36115: // lwz r4,20(r9)
+  line 36156: // lwz r9,76(r10)
+  line 36172: // lwz r9,60(r11)
+  line 36204: // lwz r10,20(r11)
+  line 36293: // lwz r9,20(r11)
+  line 36331: // lwz r9,20(r10)
+  line 36448: // lwz r5,20(r7)
+  line 36497: // lwz r7,20(r3)
+  line 36600: // lwz r10,76(r11)
+  line 36607: // lhz r11,64(r31)
+  line 36637: // lwz r6,20(r8)
+  line 36692: // lwz r10,76(r11)
+  line 36706: // lwz r10,60(r11)
+  line 36736: // lwz r10,20(r11)
+  ... additional loads omitted
+
+sub_82731970 harmonyrecomp_recomp.48.cpp:18105 score=6 stride78=False
+  line 18113: // lwz r11,20(r1)
+  line 18121: // lwz r8,20(r1)
+  line 18133: // lwz r3,20(r1)
+  line 18151: // lwz r6,20(r1)
+  line 18161: // lwz r11,20(r1)
+  line 18171: // lwz r7,20(r1)
+  line 18229: // lwz r3,20(r1)
+  line 18243: // lwz r6,20(r1)
+  line 18245: // lwz r5,72(r6)
+  line 18251: // lwz r4,20(r1)
+  line 18253: // lwz r3,76(r4)
+  line 18259: // lwz r11,20(r1)
+  line 18267: // lwz r9,20(r1)
+  line 18273: // lwz r7,20(r1)
+  line 18282: // lwz r5,20(r1)
+  line 18284: // lwz r4,20(r1)
+  line 18292: // lwz r9,64(r5)
+  line 18298: // lwz r7,20(r1)
+  line 18440: // lwz r10,20(r1)
+  line 18572: // lwz r10,20(r1)
+  line 18584: // lwz r4,20(r1)
+  line 18604: // lwz r4,20(r1)
+  line 18606: // lwz r3,72(r4)
+  line 18612: // lwz r11,20(r1)
+  line 18614: // lwz r10,76(r11)
+  line 18620: // lwz r9,20(r1)
+  line 18628: // lwz r7,20(r1)
+  line 18634: // lwz r5,20(r1)
+  line 18643: // lwz r3,20(r1)
+  line 18645: // lwz r11,20(r1)
+  ... additional loads omitted
+
+sub_827322E8 harmonyrecomp_recomp.48.cpp:19374 score=6 stride78=False
+  line 19382: // lwz r11,20(r1)
+  line 19390: // lwz r8,20(r1)
+  line 19402: // lwz r3,20(r1)
+  line 19424: // lwz r4,20(r1)
+  line 19446: // lwz r5,20(r1)
+  line 19448: // lwz r4,20(r1)
+  line 19468: // lwz r4,20(r1)
+  line 19488: // lwz r4,20(r1)
+  line 19498: // lwz r9,20(r1)
+  line 19508: // lwz r5,20(r1)
+  line 19518: // lwz r10,20(r1)
+  line 19528: // lwz r6,20(r1)
+  line 19530: // lwz r5,64(r6)
+  line 19605: // lwz r11,20(r1)
+  line 19607: // lwz r10,72(r11)
+  line 19613: // lwz r9,20(r1)
+  line 19615: // lwz r8,76(r9)
+  line 19621: // lwz r7,20(r1)
+  line 19627: // lwz r5,20(r1)
+  line 19636: // lwz r3,20(r1)
+  line 19638: // lwz r11,20(r1)
+  line 19652: // lwz r5,20(r1)
+  line 19659: // lwz r3,20(r1)
+  line 19661: // lwz r11,64(r3)
+  line 19665: // lwz r10,20(r1)
+  line 19761: // lwz r8,20(r1)
+  line 19763: // lwz r7,64(r8)
+  line 19781: // lwz r3,20(r1)
+  line 19866: // lwz r4,20(r1)
+  line 19886: // lwz r6,20(r1)
+  ... additional loads omitted
+
+sub_82771E60 harmonyrecomp_recomp.51.cpp:40743 score=6 stride78=False
+  line 40799: // lwz r11,64(r29)
+  line 40840: // lwz r10,76(r29)
+  line 40852: // lwz r9,72(r29)
+  line 40860: // lwz r10,76(r29)
+  line 40979: // lwz r8,68(r31)
+  line 40983: // lwz r6,72(r31)
+  line 40985: // lwz r9,64(r31)
+  line 40993: // lwz r8,76(r31)
+  line 41048: // lwz r10,68(r29)
+
+sub_827B4958 harmonyrecomp_recomp.53.cpp:66233 score=6 stride78=False
+  line 66279: // lhz r10,76(r30)
+  line 66320: // lwz r11,64(r30)
+  line 66390: // lwz r10,20(r11)
+  line 66488: // lbz r11,72(r30)
+
+sub_827B4C88 harmonyrecomp_recomp.53.cpp:66704 score=6 stride78=False
+  line 66777: // lbz r11,72(r29)
+  line 66809: // lhz r11,76(r29)
+  line 66831: // lhz r11,76(r29)
+  line 66857: // lhz r10,76(r27)
+  line 66875: // lhz r11,76(r29)
+  line 66885: // lwz r11,64(r29)
+
+sub_827B8540 harmonyrecomp_recomp.54.cpp:145 score=6 stride78=False
+  line 223: // lbz r11,72(r30)
+  line 254: // lwz r10,60(r30)
+  line 258: // lbz r10,72(r30)
+  line 292: // lhz r11,76(r30)
+
+sub_828C9C00 harmonyrecomp_recomp.65.cpp:52145 score=6 stride78=False
+  line 52632: // lwz r9,20(r10)
+  line 53215: // lhz r10,70(r18)
+  line 53217: // lhz r9,72(r18)
+  line 54360: // lhz r10,70(r18)
+  line 54362: // lhz r9,72(r18)
+  line 54757: // lwz r11,20(r31)
+  line 55426: // lwz r10,20(r11)
+  line 56275: // lwz r10,20(r11)
+  line 57275: // lhz r7,64(r11)
+  line 57346: // lhz r8,64(r11)
+  line 57428: // lhz r4,64(r11)
+  line 57709: // lwz r10,20(r11)
+  line 57728: // lwz r31,20(r17)
+  line 58000: // lwz r9,20(r10)
+  line 58029: // lwz r30,20(r17)
+  line 58236: // lhz r5,76(r18)
+
+sub_82372AE8 harmonyrecomp_recomp.12.cpp:58276 score=5 stride78=False
+  line 58353: // lwz r11,76(r28)
+  line 58355: // lwz r10,72(r28)
+  line 58366: // lwz r10,20(r31)
+  line 58384: // lwz r10,20(r31)
+
+sub_823CCB50 harmonyrecomp_recomp.16.cpp:26104 score=5 stride78=False
+  line 26154: // lwz r3,76(r31)
+  line 26166: // lwz r3,72(r31)
+  line 26178: // lwz r3,68(r31)
+
+sub_823F4090 harmonyrecomp_recomp.17.cpp:53626 score=5 stride78=False
+  line 53697: // lwz r11,72(r31)
+  line 53730: // lwz r11,76(r31)
+
+sub_823F94C0 harmonyrecomp_recomp.17.cpp:66163 score=5 stride78=False
+  line 66193: // lwz r3,76(r31)
+  line 66205: // lwz r3,72(r31)
+
+sub_823F9790 harmonyrecomp_recomp.17.cpp:66620 score=5 stride78=False
+  line 66641: // lwz r11,76(r3)
+  line 66726: // lwz r3,76(r31)
+  line 67006: // lwz r10,72(r31)
+  line 67112: // lwz r10,72(r31)
+  line 67196: // lwz r11,72(r31)
+  line 67289: // lwz r11,72(r31)
+
+sub_823F9C58 harmonyrecomp_recomp.17.cpp:67339 score=5 stride78=False
+  line 67379: // lwz r3,72(r31)
+  line 67387: // lwz r3,76(r31)
+  line 67419: // lwz r11,64(r10)
+
+sub_82406478 harmonyrecomp_recomp.18.cpp:22282 score=5 stride78=False
+  line 22541: // lwz r11,68(r31)
+  line 22545: // lwz r11,72(r31)
+  line 22549: // lwz r3,76(r31)
+
+sub_824125F0 harmonyrecomp_recomp.18.cpp:51779 score=5 stride78=False
+  line 52073: // lwz r11,72(r31)
+  line 52081: // lwz r11,76(r31)
+
+sub_82414180 harmonyrecomp_recomp.18.cpp:55898 score=5 stride78=False
+  line 55919: // lwz r3,72(r31)
+  line 55924: // lwz r3,76(r31)
+  line 55964: // lwz r11,64(r10)
+
+sub_82414780 harmonyrecomp_recomp.18.cpp:56811 score=5 stride78=False
+  line 56835: // lwz r3,76(r28)
+  line 56894: // lwz r3,72(r28)
+
+sub_82415010 harmonyrecomp_recomp.18.cpp:58114 score=5 stride78=False
+  line 58376: // lwz r8,20(r30)
+  line 58400: // lwz r3,72(r31)
+  line 58638: // lwz r10,76(r31)
+  line 58644: // lwz r3,76(r31)
+
+sub_8225C688 harmonyrecomp_recomp.2.cpp:11066 score=5 stride78=False
+  line 11124: // lbz r5,72(r3)
+  line 11209: // lwz r8,76(r3)
+
+sub_8225C7D8 harmonyrecomp_recomp.2.cpp:11278 score=5 stride78=False
+  line 11338: // lbz r5,72(r31)
+  line 11427: // lwz r8,76(r31)
+
+sub_8225CC08 harmonyrecomp_recomp.2.cpp:11963 score=5 stride78=False
+  line 12019: // lbz r5,72(r3)
+  line 12100: // lwz r8,76(r3)
+
+sub_8225CD88 harmonyrecomp_recomp.2.cpp:12206 score=5 stride78=False
+  line 12262: // lbz r5,72(r3)
+  line 12345: // lwz r8,76(r3)
+
+sub_82441518 harmonyrecomp_recomp.20.cpp:14171 score=5 stride78=False
+  line 14211: // lwz r11,76(r11)
+  line 14237: // lwz r11,72(r11)
+
+sub_824470B8 harmonyrecomp_recomp.20.cpp:27932 score=5 stride78=False
+  line 27998: // lbz r11,72(r11)
+  line 28387: // lwz r11,76(r11)
+
+sub_8245AD10 harmonyrecomp_recomp.21.cpp:6418 score=5 stride78=False
+  line 6823: // lwz r11,72(r11)
+  line 6851: // lwz r11,76(r11)
+
+sub_8246F5C0 harmonyrecomp_recomp.21.cpp:57418 score=5 stride78=False
+  line 57434: // lwz r11,64(r3)
+  line 57438: // lwz r9,60(r3)
+  line 57535: // lwz r11,72(r11)
+  line 57723: // lwz r11,72(r31)
+  line 57727: // lwz r11,76(r31)
+
+sub_824802F8 harmonyrecomp_recomp.22.cpp:29684 score=5 stride78=False
+  line 29791: // lwz r11,72(r28)
+  line 30008: // lwz r11,20(r11)
+  line 30312: // lwz r11,76(r28)
+
+sub_8253F2B8 harmonyrecomp_recomp.30.cpp:4411 score=5 stride78=False
+  line 4544: // lwz r11,72(r31)
+  line 4629: // lwz r11,76(r31)
+
+sub_82548688 harmonyrecomp_recomp.30.cpp:28118 score=5 stride78=False
+  line 28142: // lwz r9,76(r3)
+  line 28146: // lwz r10,72(r3)
+  line 28266: // lwz r10,76(r29)
+
+sub_825CA470 harmonyrecomp_recomp.35.cpp:28481 score=5 stride78=False
+  line 28517: // lwz r10,20(r31)
+  line 28550: // lwz r3,76(r29)
+  line 28573: // lwz r9,20(r31)
+  line 28639: // lwz r10,20(r31)
+  line 28666: // lwz r10,20(r31)
+  line 28702: // lwz r10,20(r31)
+  line 29214: // lwz r10,72(r29)
+
+sub_825D2880 harmonyrecomp_recomp.35.cpp:48281 score=5 stride78=False
+  line 48297: // lwz r10,76(r11)
+  line 48325: // lwz r10,72(r11)
+  line 48345: // lwz r10,68(r11)
+  line 48486: // lwz r10,20(r11)
+  line 48498: // lwz r5,60(r9)
+
+sub_825DF720 harmonyrecomp_recomp.36.cpp:5125 score=5 stride78=False
+  line 5157: // lwz r9,20(r10)
+  line 5189: // lwz r11,20(r30)
+  line 5193: // lwz r28,72(r31)
+  line 5197: // lhz r31,76(r31)
+
+sub_825E6908 harmonyrecomp_recomp.36.cpp:22131 score=5 stride78=False
+  line 22143: // lwz r11,60(r3)
+  line 22185: // lwz r6,72(r31)
+  line 22187: // lhz r4,76(r31)
+  line 22207: // lwz r6,72(r31)
+  line 22209: // lhz r4,76(r31)
+  line 22229: // lwz r6,72(r31)
+  line 22231: // lhz r4,76(r31)
+
+sub_82607230 harmonyrecomp_recomp.37.cpp:27678 score=5 stride78=False
+  line 27706: // lwz r11,72(r31)
+  line 27725: // lwz r11,76(r31)
+
+sub_8265A398 harmonyrecomp_recomp.40.cpp:33711 score=5 stride78=False
+  line 33732: // lwz r9,76(r10)
+  line 33738: // lwz r11,72(r10)
+  line 33876: // lwz r11,72(r11)
+
+sub_82669DF8 harmonyrecomp_recomp.40.cpp:70983 score=5 stride78=False
+  line 71012: // lwz r11,72(r30)
+  line 71061: // lwz r3,76(r30)
+  line 71081: // lwz r3,76(r30)
+  line 71093: // lwz r11,20(r11)
+
+sub_8266A498 harmonyrecomp_recomp.41.cpp:392 score=5 stride78=False
+  line 404: // lwz r11,72(r3)
+  line 422: // lwz r11,60(r11)
+  line 437: // lwz r30,68(r31)
+  line 456: // lwz r30,76(r31)
+  line 475: // lwz r3,72(r31)
+
+sub_8266A5C8 harmonyrecomp_recomp.41.cpp:576 score=5 stride78=False
+  line 588: // lwz r11,72(r3)
+  line 596: // lwz r11,64(r11)
+  line 620: // lwz r3,76(r30)
+  line 647: // lwz r3,72(r30)
+  line 692: // lwz r11,20(r11)
+  line 699: // lwz r11,72(r30)
+  line 703: // lwz r11,64(r11)
+  line 705: // lwz r11,20(r11)
+
+sub_8266BED8 harmonyrecomp_recomp.41.cpp:4448 score=5 stride78=False
+  line 4623: // lwz r11,76(r31)
+  line 4634: // lwz r11,72(r31)
+
+sub_82699770 harmonyrecomp_recomp.42.cpp:42061 score=5 stride78=False
+  line 42270: // lwz r11,72(r31)
+  line 42509: // lwz r11,76(r31)
+
+sub_826AC5D8 harmonyrecomp_recomp.43.cpp:16240 score=5 stride78=False
+  line 16356: // lwz r10,76(r10)
+  line 16379: // lwz r11,76(r11)
+  line 16394: // lwz r11,76(r10)
+  line 16409: // lwz r11,76(r9)
+  line 16424: // lwz r11,76(r8)
+  line 17112: // lhz r9,72(r11)
+  line 17219: // lhz r9,72(r11)
+
+sub_826B2618 harmonyrecomp_recomp.43.cpp:29631 score=5 stride78=False
+  line 29643: // lwz r11,76(r4)
+  line 29655: // lhz r11,72(r4)
+  line 29681: // lhz r10,72(r30)
+
+sub_826B3DD0 harmonyrecomp_recomp.43.cpp:32962 score=5 stride78=False
+  line 33493: // lhz r11,72(r10)
+  line 33520: // lhz r10,72(r11)
+  line 33522: // lwz r3,76(r11)
+  line 33533: // lhz r9,72(r10)
+  line 33550: // lwz r10,76(r10)
+  line 33587: // lwz r11,76(r11)
+  line 33604: // lwz r11,76(r10)
+  line 33647: // lwz r11,76(r11)
+  line 33668: // lwz r11,76(r9)
+  line 33688: // lhz r9,72(r10)
+  line 33891: // lwz r29,20(r10)
+  line 34073: // lwz r10,20(r11)
+
+sub_826B6700 harmonyrecomp_recomp.43.cpp:38626 score=5 stride78=False
+  line 38687: // lwz r11,76(r31)
+  line 38759: // lwz r3,72(r31)
+
+sub_826B6818 harmonyrecomp_recomp.43.cpp:38787 score=5 stride78=False
+  line 38839: // lwz r10,76(r31)
+  line 38901: // lwz r3,72(r31)
+
+sub_826B6910 harmonyrecomp_recomp.43.cpp:38929 score=5 stride78=False
+  line 38969: // lwz r10,76(r31)
+  line 39034: // lwz r3,72(r31)
+
+sub_826B7398 harmonyrecomp_recomp.43.cpp:40424 score=5 stride78=False
+  line 40621: // lwz r10,76(r31)
+  line 40683: // lwz r3,72(r31)
+
+sub_82785B80 harmonyrecomp_recomp.52.cpp:26259 score=5 stride78=False
+  line 26294: // lwz r11,72(r11)
+  line 26453: // lwz r11,76(r11)
+
+sub_827A9198 harmonyrecomp_recomp.53.cpp:38894 score=5 stride78=False
+  line 39046: // lwz r11,68(r3)
+  line 39220: // lwz r11,72(r3)
+  line 39265: // lwz r11,76(r3)
+
+sub_827B4F68 harmonyrecomp_recomp.53.cpp:67134 score=5 stride78=False
+  line 67256: // lwz r9,68(r25)
+  line 67260: // lwz r9,72(r25)
+  line 67264: // lwz r9,76(r25)
+
+sub_827BD880 harmonyrecomp_recomp.54.cpp:12713 score=5 stride78=False
+  line 12777: // lwz r11,20(r31)
+  line 12805: // lwz r11,20(r31)
+  line 12812: // lwz r11,76(r31)
+  line 12818: // lwz r3,72(r31)
+  line 12841: // lwz r3,72(r31)
+  line 12858: // lwz r3,72(r31)
+  line 12875: // lwz r3,72(r31)
+  line 12883: // lwz r11,72(r11)
+  line 12901: // lwz r11,72(r11)
+
+sub_827BDC50 harmonyrecomp_recomp.54.cpp:13293 score=5 stride78=False
+  line 13333: // lwz r11,20(r31)
+  line 13357: // lwz r11,20(r31)
+  line 13366: // lwz r11,76(r31)
+  line 13372: // lwz r3,72(r31)
+  line 13400: // lwz r3,72(r31)
+  line 13422: // lwz r3,72(r31)
+
+sub_822348E8 harmonyrecomp_recomp.0.cpp:51193 score=4 stride78=False
+  line 51213: // lwz r11,60(r3)
+  line 51249: // lwz r11,60(r31)
+  line 51267: // lwz r11,60(r31)
+  line 51272: // lwz r11,60(r31)
+  line 51280: // lwz r11,60(r31)
+  line 51288: // lwz r11,60(r31)
+  line 51290: // lbz r8,72(r31)
+  line 51314: // lbz r7,70(r31)
+  line 51316: // lhz r4,68(r31)
+  line 51318: // lwz r3,60(r31)
+  line 51327: // lwz r10,60(r31)
+  line 51340: // lwz r11,60(r31)
+  line 51344: // lwz r11,60(r31)
+  line 51350: // lwz r11,60(r31)
+  line 51355: // lwz r11,60(r31)
+  line 51360: // lwz r11,60(r31)
+
+sub_823C9ED8 harmonyrecomp_recomp.16.cpp:19449 score=4 stride78=False
+  line 19626: // lhz r11,72(r3)
+  line 19756: // lhz r11,64(r3)
+  line 19792: // lhz r11,58(r3)
+
+sub_823F82A0 harmonyrecomp_recomp.17.cpp:63512 score=4 stride78=False
+  line 63909: // lhz r30,70(r28)
+  line 64045: // lhz r3,72(r28)
+  line 64340: // lwz r11,60(r31)
+  line 64390: // lwz r11,64(r31)
+  line 64430: // lwz r11,72(r31)
+  line 64646: // lhz r30,70(r28)
+  line 64782: // lhz r3,72(r28)
+
+sub_8240C088 harmonyrecomp_recomp.18.cpp:36301 score=4 stride78=False
+  line 36428: // lwz r5,72(r30)
+  line 36459: // lwz r5,72(r30)
+  line 36549: // lwz r5,72(r30)
+  line 36576: // lwz r5,72(r30)
+  line 36601: // lwz r11,60(r30)
+  line 36605: // lwz r3,64(r30)
+  line 36616: // lwz r3,68(r30)
+
+sub_82259BF0 harmonyrecomp_recomp.2.cpp:4267 score=4 stride78=False
+  line 4621: // lwz r11,20(r30)
+  line 4673: // lwz r11,60(r31)
+  line 4683: // lbz r10,60(r30)
+  line 4709: // lbz r6,72(r30)
+  line 4715: // lwz r4,64(r30)
+  line 4720: // lwz r11,64(r30)
+
+sub_8243F738 harmonyrecomp_recomp.20.cpp:9966 score=4 stride78=False
+  line 10581: // lwz r10,64(r31)
+  line 10601: // lbz r10,68(r31)
+  line 10621: // lbz r10,70(r31)
+  line 10659: // lbz r4,72(r31)
+
+sub_824956D0 harmonyrecomp_recomp.23.cpp:10381 score=4 stride78=False
+  line 10727: // lwz r11,20(r30)
+  line 10779: // lwz r11,60(r31)
+  line 10789: // lbz r10,60(r30)
+  line 10815: // lbz r6,72(r30)
+  line 10821: // lwz r4,64(r30)
+  line 10826: // lwz r11,64(r30)
+
+sub_82292CE0 harmonyrecomp_recomp.4.cpp:12397 score=4 stride78=False
+  line 12477: // lwz r30,60(r11)
+  line 12670: // lwz r11,64(r11)
+  line 12781: // lwz r23,60(r11)
+  line 13008: // lwz r11,72(r11)
+  line 13085: // lwz r10,72(r11)
+  line 13117: // lwz r11,64(r11)
+
+sub_82293218 harmonyrecomp_recomp.4.cpp:13237 score=4 stride78=False
+  line 13372: // lwz r22,60(r7)
+  line 13376: // lwz r30,64(r7)
+  line 13871: // lwz r11,72(r11)
+  line 14050: // lwz r11,20(r11)
+  line 14177: // lwz r11,72(r7)
+  line 14304: // lwz r11,60(r26)
+  line 14659: // lwz r8,72(r11)
+  line 14678: // lwz r9,72(r11)
+  line 14704: // lwz r10,72(r11)
+  line 14761: // lwz r10,72(r11)
+  line 14882: // lwz r11,60(r26)
+  line 15016: // lwz r24,64(r11)
+  line 15663: // lwz r10,72(r11)
+
+sub_82297470 harmonyrecomp_recomp.4.cpp:23732 score=4 stride78=False
+  line 24332: // lwz r10,72(r11)
+  line 24546: // lwz r11,20(r11)
+  line 24853: // lwz r10,72(r11)
+  line 24879: // lwz r11,20(r11)
+  line 25041: // lwz r10,72(r11)
+  line 25086: // lwz r10,72(r11)
+  line 25099: // lwz r10,72(r11)
+  line 25134: // lwz r10,72(r11)
+  line 25232: // lwz r11,72(r11)
+  line 25290: // lwz r10,72(r11)
+  line 25319: // lwz r11,72(r11)
+  line 25435: // lwz r11,60(r11)
+  line 25698: // lwz r11,68(r11)
+  line 25787: // lwz r7,76(r7)
+  line 25868: // lwz r11,64(r11)
+
+sub_8229F598 harmonyrecomp_recomp.4.cpp:44207 score=4 stride78=False
+  line 44301: // lwz r11,20(r11)
+  line 45283: // lwz r11,72(r11)
+  line 45320: // lwz r10,72(r11)
+  line 45516: // lwz r10,60(r11)
+  line 45520: // lwz r11,64(r11)
+
+sub_8264D9D0 harmonyrecomp_recomp.40.cpp:2643 score=4 stride78=False
+  line 2698: // lwz r11,60(r31)
+  line 2763: // lwz r11,72(r31)
+  line 2769: // lwz r11,64(r31)
+
+sub_82757268 harmonyrecomp_recomp.50.cpp:4970 score=4 stride78=False
+  line 5019: // lwz r3,60(r31)
+  line 5029: // lwz r3,64(r31)
+  line 5039: // lwz r3,68(r31)
+  line 5049: // lwz r3,72(r31)
+
+sub_8277B638 harmonyrecomp_recomp.52.cpp:1743 score=4 stride78=False
+  line 1755: // lwz r11,76(r3)
+  line 1765: // lwz r11,64(r3)
+  line 1890: // lwz r11,64(r31)
+  line 1907: // lwz r11,72(r31)
+  line 1987: // lwz r10,60(r31)
+  line 2035: // lwz r10,68(r31)
+  line 2090: // lwz r9,64(r31)
+  line 2098: // lwz r9,72(r31)
+  line 2154: // lwz r11,60(r31)
+
+sub_827876F0 harmonyrecomp_recomp.52.cpp:30226 score=4 stride78=False
+  line 30238: // lwz r11,20(r3)
+  line 30302: // lwz r7,60(r27)
+  line 30374: // lwz r11,68(r27)
+  line 30388: // lwz r11,64(r27)
+  line 30392: // lwz r10,72(r27)
+
+sub_82794F58 harmonyrecomp_recomp.52.cpp:62668 score=4 stride78=False
+  line 62816: // lwz r11,60(r3)
+  line 62839: // lwz r9,64(r3)
+  line 62867: // lwz r3,72(r3)
+
+sub_8279B058 harmonyrecomp_recomp.53.cpp:3928 score=4 stride78=False
+  line 3989: // lwz r3,72(r11)
+  line 4107: // lwz r11,64(r11)
+  line 4253: // lwz r9,60(r23)
+  line 4288: // lwz r9,60(r23)
+  line 4292: // lwz r9,76(r23)
+  line 4322: // lwz r11,60(r11)
+
+sub_8279B5E8 harmonyrecomp_recomp.53.cpp:4800 score=4 stride78=False
+  line 4907: // lwz r4,60(r31)
+  line 4980: // lwz r10,60(r31)
+  line 5015: // lwz r11,60(r31)
+  line 5037: // lwz r10,20(r28)
+  line 5239: // lwz r30,64(r31)
+  line 5273: // lwz r3,72(r31)
+
+sub_8279E840 harmonyrecomp_recomp.53.cpp:12518 score=4 stride78=False
+  line 12560: // lwz r11,60(r21)
+  line 12622: // lwz r11,72(r31)
+  line 12756: // lwz r10,60(r31)
+  line 12865: // lwz r11,64(r31)
+

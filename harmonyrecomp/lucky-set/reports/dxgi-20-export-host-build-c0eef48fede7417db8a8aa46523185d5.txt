@@ -1,0 +1,41 @@
+BUILD ONLY: compiler and linker run; the host, proxy, chain, loader and game are not executed.
+MOCK IS NOT DXGI. Never install it or call it from the game or a real DXGI client.
+The future host loads a copy of the real proxy; initialization can have side effects.
+Research directories do not prevent external reads, writes, or other side effects.
+UTC: 2026-11-30T11:11:55.5879059Z
+Game root: D:\Games\Retro\Recompiles\harmonyrecomp
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-20-export-host-build-c0eef48fede7417db8a8aa46523185d5
+Proxy disk SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game disk SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+RexRuntime disk SHA-256 before: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+Mock disk SHA-256 before: CC5C3BD3C8C071A065CD8FBF0695EBA3150D822906D18AFFB7023FB57727FEDC
+Compiler path: D:\Games\Retro\Recompiles\harmonyrecomp\.setup\toolchain\llvm\bin\clang++.exe
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+
+=== compile-host ===
+Exit code: 0
+--- compile-host.stdout.txt ---
+
+--- compile-host.stderr.txt ---
+
+
+=== link-host ===
+Exit code: 0
+--- link-host.stdout.txt ---
+
+--- link-host.stderr.txt ---
+
+SHA-256 dispatch-host.c: 120532566DDB269989F4362603E43424E75B636D412F480563E67488E1A27435
+SHA-256 dispatch-host.obj: 1D781BA8E894D348FC164729B0B805246EA4859C646A87F933FB7AAF2AA58056
+SHA-256 harmonyrecomp.exe: B6C951590B63D386FBA0FABF962BB696918EDCB040C7C236F0DD66F46B2B3ED6
+BUILD SUCCEEDED. The generated game-named file is a test host, not the game; nothing was executed.
+Do not run it directly. A separate reviewed runner must create and verify fresh isolated copies.
+Proxy disk SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Proxy unchanged: True
+Game disk SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game unchanged: True
+RexRuntime disk SHA-256 after: 5CA30D0E9DC61F1408E381BF79E37BF8EBAE758805AD0FD52B3A2B3CEBED54AD
+RexRuntime unchanged: True
+Mock disk SHA-256 after: CC5C3BD3C8C071A065CD8FBF0695EBA3150D822906D18AFFB7023FB57727FEDC
+Mock unchanged: True
+Game-root chain exists after: False

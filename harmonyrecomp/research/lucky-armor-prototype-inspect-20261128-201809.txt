@@ -1,0 +1,37 @@
+Lucky Armor prototype: static output inspection; NOT runtime or save-safety validation
+Selected package folder: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61
+Package number inferred from folder and filenames: 61
+Clean base SHA-256: E00BA6C3EC5CAA1380858296BE9E2BAA33A43014D3D1D1A98611DF8D6C6A9050
+Selection is manual: files could be stale or from another mod. Verify active loader entry separately.
+The table is intentionally byte-identical to the earlier clone probe; table bytes alone cannot identify this mod.
+
+Table: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\item\guardset_dlc61.dat
+Table bytes: 98; SHA-256: 84F4F48A719D03BCC16E8F21C9D0826F4D6C36EA1ED2CF02D121FD45C229FF9C
+Exact expected table: True; differing common bytes: 0; expected length: 98
+0000: 47 55 52 44 00 00 00 01 00 00 00 01 00 00 00 FA
+0010: 00 00 00 00 00 00 00 00 00 00 00 00 00 CB 00 01
+0020: 00 02 00 00 00 00 07 FF 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0040: 00 00 00 00 00 00 00 00 00 00 00 63 00 07 00 07
+0050: 00 07 00 0A 00 8C 00 00 04 D2 00 00 00 04 00 01
+0060: 00 D2
+
+English bank: C:\Users\TheGodofCruelty\Documents\harmonyrecomp\0000000000000000\58410A7A\00000002\HoDGameMod_61\data\text\textres61_en.txrc
+Bank bytes: 144; SHA-256: 5FB24917DE580A039B061CD22B2ABF3288D0517343EB7CFADC756F8DFE4A31D7
+Matches earlier clone-probe bank hash: False
+Bank magic: TXRC
+Hex prefix (up to 128 bytes); this does not decode or validate strings:
+0000: 54 58 52 43 CD CF 71 3D 00 00 00 01 00 00 00 20
+0010: 00 00 00 30 00 00 00 40 00 00 00 50 00 00 00 00
+0020: 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 00 00 00 00 00 01 00 00 00 01 00 01
+0040: 02 C0 00 00 09 C0 00 0B 00 00 00 00 00 00 00 00
+0050: EF 49 5D 8B 00 5B 5C C4 D5 35 81 B0 EF 40 57 A6
+0060: 04 02 74 C4 D8 2F 8B C9 EA 56 4B A7 13 43 71 F6
+0070: C1 36 FB B4 11 7B 68 D9 34 24 9C E1 B4 5A BA B2
+
+Manifest requests group 2 index 0: Lucky Armor
+Manifest requests group 3 index 0: Experimental armor that increases luck.
+The bank was not decoded. Hash, existence and magic do not prove requested strings or runtime resolution.
+English only; no other language banks are included.
+No check here proves package registration, conflict absence, shop behavior, character masks, or save safety.

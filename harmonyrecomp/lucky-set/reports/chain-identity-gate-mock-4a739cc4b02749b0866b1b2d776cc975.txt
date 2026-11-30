@@ -1,0 +1,46 @@
+SYNTHETIC IN-MEMORY IDENTITY CONTROL: no package archives, JSON parsing, native code loading or game integration.
+This runs PowerShell code as the current user; Research is not a security sandbox.
+No real loader state, mods, game files, chain, process memory or saves are accessed.
+Synthetic source/freshness assertions are assumed inputs, not independently validated authority.
+Tests are single-threaded; rechecks and any future use are not atomic.
+UTC: 2026-11-30T15:27:39.0843767Z
+Research: D:\Games\Retro\Recompiles\harmonyrecomp\Research
+Game root derived but not inspected: D:\Games\Retro\Recompiles\harmonyrecomp
+Script SHA-256: 72E56EC42CADBCE968F011B132F74CBD8655A8253E36FB06F20CB439F7F3EA31
+PASS matching identity and consent : ALLOW
+PASS unsupported source : SOURCE_OR_SESSION
+PASS stale source : SOURCE_OR_SESSION
+PASS malformed freshness flag : SOURCE_OR_SESSION
+PASS missing registration : REGISTRATION_COUNT
+PASS duplicate registration : REGISTRATION_COUNT
+PASS unknown API version : BAD_REGISTRATION
+PASS invalid registration hash : BAD_REGISTRATION
+PASS missing state : STATE_COUNT
+PASS duplicate state records : STATE_COUNT
+PASS disabled state : STATE_DENIED
+PASS absent enabled value : STATE_DENIED
+PASS mistyped enabled value : STATE_DENIED
+PASS state from another session : STATE_DENIED
+PASS missing package : PACKAGE_COUNT
+PASS duplicate package ID : PACKAGE_COUNT
+PASS package version mismatch : PACKAGE_IDENTITY
+PASS changed package bytes : PACKAGE_HASH
+PASS missing plugin : PLUGIN_COUNT
+PASS duplicate plugin ID : PLUGIN_COUNT
+PASS changed plugin bytes : PLUGIN_HASH
+PASS missing consent : CONSENT_COUNT
+PASS duplicate consent : CONSENT_COUNT
+PASS revoked consent : CONSENT_DENIED
+PASS mistyped consent : CONSENT_DENIED
+PASS consent for different plugin bytes : CONSENT_DENIED
+PASS consent for different package bytes : CONSENT_DENIED
+PASS consent for different session : CONSENT_DENIED
+PASS pre-recheck valid fixture : ALLOW
+PASS recheck detects changed plugin bytes : PLUGIN_HASH
+PASS pre-recheck enabled fixture : ALLOW
+PASS recheck detects disabled state : STATE_DENIED
+PASS invalid ID is rejected : BAD_ID
+Checks: 33; failures: 0
+ALL SYNTHETIC IDENTITY CONTROLS PASSED.
+No DLL is loaded or simulated callback invoked. ALLOW is only a test decision, not authorization.
+Does not test JSON duplicate keys, ZIP/manifests, paths, real loader state, provenance, real freshness, atomicity or chain coexistence.

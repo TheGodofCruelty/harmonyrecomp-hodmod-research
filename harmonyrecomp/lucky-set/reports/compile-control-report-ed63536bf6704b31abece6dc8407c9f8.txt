@@ -1,0 +1,71 @@
+SOUL DISPATCHER: UNMODIFIED COMPILE-ONLY CONTROL
+No linking, game launch, game-memory access or intentional installation changes.
+Local paths may contain personal information.
+UTC: 2026-11-29T20:27:06.2409182Z
+Work directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-ed63536bf6704b31abece6dc8407c9f8
+
+Compiler SHA-256: 57E32B1EA2456F12F97BF802453171BBFF12D56B2C486B4ECA0C75343C0CDA2C
+Installed source SHA-256 before: 8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD
+Installed executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Installed object SHA-256 before: EBC1589F0273E79AE575587FA76B953C3093B7B6034184F129A196FA44D03024
+Copied source SHA-256 before: 8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD
+
+=== Compiler response file ===
+-DHARMONYRECOMP_VERSION=\"v0.6.0\"
+-DREXGLUE_BUILD_CONFIG=\"Release\"
+-DREX_FUNC_TABLE_BASE=0x8C000000ull
+-DREX_HAS_D3D12=1
+-DSPDLOG_COMPILED_LIB
+-DSPDLOG_FMT_EXTERNAL
+-DTRACY_DELAYED_INIT
+-DTRACY_ENABLE
+-DTRACY_FIBERS
+-DTRACY_IMPORTS
+-DTRACY_MANUAL_LIFETIME
+-DTRACY_ON_DEMAND
+-O3
+-DNDEBUG
+-std=gnu++23
+-D_DLL
+-D_MT
+-Xclang
+--dependent-lib=msvcrt
+-msse4.1
+"-ID:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src"
+"-ID:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\src"
+"-ID:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\src\generated\default"
+-isystem
+"D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\include"
+-isystem
+"D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\include\tracy"
+-isystem
+"D:\Games\Retro\Recompiles\harmonyrecomp\.setup\package\sdk\include\dxc"
+-MD
+-MT
+"D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-ed63536bf6704b31abece6dc8407c9f8\harmonyrecomp_recomp.21.cpp.obj"
+-MF
+"D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-ed63536bf6704b31abece6dc8407c9f8\harmonyrecomp_recomp.21.cpp.obj.d"
+-o
+"D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-ed63536bf6704b31abece6dc8407c9f8\harmonyrecomp_recomp.21.cpp.obj"
+-c
+"D:\Games\Retro\Recompiles\harmonyrecomp\Research\soul-dispatcher-compile-control-ed63536bf6704b31abece6dc8407c9f8\harmonyrecomp_recomp.21.cpp"
+
+Compiler started; only the copied source is compiled.
+Compiler exit code: 1
+Output object SHA-256: NOT FOUND
+Dependency file SHA-256: NOT FOUND
+RESULT: compile failed or output object missing.
+
+=== Final fingerprints ===
+Installed source SHA-256 after: 8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD
+Copied source SHA-256 after: 8373AE068A848E5ACAD52DBB2DFA54DC3F9F955EB3AA5F478A4BDB185A1F46DD
+Installed executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Installed object SHA-256 after: EBC1589F0273E79AE575587FA76B953C3093B7B6034184F129A196FA44D03024
+
+=== Compiler stdout ===
+
+
+=== Compiler stderr ===
+clang++: error: no such file or directory: 'D:GamesRetroRecompilesharmonyrecompResearchsoul-dispatcher-compile-control-ed63536bf6704b31abece6dc8407c9f8harmonyrecomp_recomp.21.cpp'
+clang++: error: no input files
+

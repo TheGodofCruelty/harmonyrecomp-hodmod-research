@@ -1,0 +1,57 @@
+AUTO FACTORY CONTROL: game-named TEST HOST, not the real game.
+Executes the copied real proxy, test chain, system DXGI and graphics code.
+This is NOT an OS security sandbox. Incomplete test chain: NEVER install.
+Lazy initialization is not safe under loader lock or recursive entry.
+Selected factory: CreateDXGIFactory2 (index 2); one variant only.
+Source build directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-build-6f36811450bc42b9a59d6e79f1e5fde8
+Fresh run directory: D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-run-2-d45764b34b25422f8c4646f921ccd7c1
+Windows system DXGI path: C:\Windows\system32\dxgi.dll
+Game-root proxy SHA-256 before: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root executable SHA-256 before: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+System DXGI SHA-256 before: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-build-6f36811450bc42b9a59d6e79f1e5fde8\auto-factory-host-2.exe: 4A54FEB641CC3C9A54AB5B7844C3CA93A0BF57FF3AFED4A2A0606DE31AEB1998
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-build-6f36811450bc42b9a59d6e79f1e5fde8\dxgi.dll: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-build-6f36811450bc42b9a59d6e79f1e5fde8\dxgi.chain.dll: DCD62D3A568B29F467C7952D9AC10F115E39A96053122CF43EBF5DE876AF8214
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-run-2-d45764b34b25422f8c4646f921ccd7c1\harmonyrecomp.exe: 4A54FEB641CC3C9A54AB5B7844C3CA93A0BF57FF3AFED4A2A0606DE31AEB1998
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-run-2-d45764b34b25422f8c4646f921ccd7c1\dxgi.dll: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Verified SHA-256 D:\Games\Retro\Recompiles\harmonyrecomp\Research\dxgi-auto-factory-run-2-d45764b34b25422f8c4646f921ccd7c1\dxgi.chain.dll: DCD62D3A568B29F467C7952D9AC10F115E39A96053122CF43EBF5DE876AF8214
+Fresh directory contains only the three checked inputs before execution.
+Removed 0 inherited HOD_ environment variables from the test host.
+Starting the single test host. Timeout: 20 seconds.
+Timed out: False
+Exit code: 0
+--- stdout ---
+Loading copied proxy; DLL initialization occurs before path verification.
+PASS: no chain initialization before first call. Host supplies no addresses.
+Selected factory:
+CreateDXGIFactory2
+First call via proxy and lazy chain:
+HRESULT:
+0x00000000
+PASS: non-null IDXGIFactory released.
+PASS: chain-selected system path and all name-resolved addresses checked after initialization.
+Second call directly through chain:
+HRESULT:
+0x00000000
+PASS: non-null IDXGIFactory released.
+Third call directly through resolved system export:
+HRESULT:
+0x00000000
+PASS: non-null IDXGIFactory released.
+PASS: one initialization, two wrapper calls, direct system call did not hit wrapper.
+TEST HOST ONLY: no game, failure injection, concurrency or other DXGI exports tested.
+
+--- stderr ---
+
+Review the exit code and individual observations; no other factory variant or game was tested.
+Game-root proxy SHA-256 after: 0B9A38BD641563F2D3D7BE47B20D28D5FEA610C0F0BAAA893B27DC9899E3180F
+Game-root proxy unchanged: True
+Game-root executable SHA-256 after: 93FCF4A3980200B4481B605214F6D3EF4E672FE2941F7BDBEDF6717202231A5B
+Game-root executable unchanged: True
+System DXGI SHA-256 after: D6E1AEB795EAF1161C8709B12D36AFD2707723CB0AAADE3AEB55EAEE3E53F466
+System DXGI unchanged: True
+Game-root chain exists after: False
+--- Run directory entries after execution ---
+dxgi.chain.dll ; directory=False
+dxgi.dll ; directory=False
+harmonyrecomp.exe ; directory=False
