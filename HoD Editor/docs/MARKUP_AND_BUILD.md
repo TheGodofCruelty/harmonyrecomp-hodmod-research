@@ -670,9 +670,11 @@ The kinds (all fixed to the built-in ports' outputs):
 | `card-icon-art` | sprite-edit | `{"files": {"card_slot_icon_source.png": "files/..."}}` | changed `data/opd/menu/p_ui_equip0.opd`, `f_ui_equip1a.csr`; computed settings of feature `card-icon` |
 | `cotm-worm-art`, `cotm-cerberus-art`, `cotm-bomber-art`, `cotm-voice-banks`, `cotm-enemy-modules`, `cotm-kit-modules` | cotm-convert, packages | `{}` | the Catacombs enemies' kit and kit package |
 
-A third-party mod may name these kinds, but they only make the built-in ports' files. There is no generic converter,
-so another game's art for **your own** mod must be made by you and carried (`files/`) or added to a package from your
-resources (`add`, section 11).
+A third-party mod may name these kinds, but they only make the built-in ports' files. For **your own** mod, the
+generic converters make another game's files from the player's own copy: `rom-sprite` (art from an OoE or CotM ROM or
+the SotN disc), `rom-sound` (sound banks), `rom-icon` (SotN item icons) and `rom-weapon` (a SotN weapon's sprite); their
+rules and walkthroughs are in `HODMOD_REFERENCE_FOR_AI.md` §7.4-§7.7. You can still make the files yourself and carry
+them (`files/`) or add them to a package from your resources (`add`, section 11).
 
 ---
 

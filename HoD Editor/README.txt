@@ -1,4 +1,4 @@
-HoD Level Editor and Mod Loader 0.6.0-SUPERALPHA
+HoD Level Editor and Mod Loader 0.6.1-SUPERALPHA
 ===================================
 
 Install: put "HoD Tools.exe" and the "HoD Editor Files" folder in the game's folder, next to

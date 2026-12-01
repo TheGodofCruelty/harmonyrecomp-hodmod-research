@@ -387,7 +387,9 @@ mod carries no game art: the player's Mod Loader reads their ROM and their game 
    `"pack": "rows"` (the default), each frame becomes one image and the images are packed onto 128x128 pages. A frame
    can add `ops` (`move`, `flip`, `tilt`, `rotate`, `scale`, `crop`), a `palette` number, and a `box` or `false`. With
    `"pack": {"pages": [...]}`, the source texture becomes the page itself (OoE). Those frames keep their parts and can
-   use `only`, `dx`, `dy`, `band_of` and `raw`. `{"empty": true}` gives a blank frame.
+   use `only`, `dx`, `dy`, `band_of` and `raw`. Pages keep x flips only: a frame with a y-flipped part needs `"pack":
+   "rows"`, and x-flipped parts need their page listed again as `{"src", "mirror": true}` (a second page file,
+   `f_<name>_1.csr`). `{"empty": true}` gives a blank frame.
 4. **Name the files and where they go.** Each sprite has `opd`, `pages` (a stem `f_x`, or a list), `col`, `palettes`
    (`{src, index, clear0}`) and `to`. `to` is either `file:data/opd/<folder>/` or `file:data/enemy/<folder>/` (new game
    files), or `package:data/<folder>/` (files of your package). `anims` and `boxes` are optional. `pictures` makes a
@@ -744,6 +746,7 @@ Needs `behaviour`; any mod may have it. Spec: `docs/research/behaviour_api/BEHAV
 | Key | Rule |
 | --- | --- |
 | `api` | 1 |
+| names | script ids and the names in `data`, `bins`, `items` and `characters`: `^[a-z0-9][a-z0-9-]{0,39}$` (lower-case letters, digits and `-`; no `_`) |
 | `scripts` | 1-16 `{"id", "lua" \| "wasm": "files/behaviour/..."}`; Lua text ≤1 MB; WebAssembly ≤4 MB, MVP only, imports only from `"hod"` with the API's names and signatures, memory max ≤256 pages, `hod_init` `() -> ()` (`tools/hodlib/wasmcheck.py` says why one is refused) |
 | `data` | `{name: "files/behaviour/<x>.json"}`, ≤32, ≤4 MB together; not `items`, `assets`, `characters` (the loader's). A value may instead be `{"build": {"kind", "params", "output"}, "sha256"}`: a resource recipe's output made at each start (its kind named in `needs`; the output must be one the kind makes as behaviour data, e.g. `sotn-familiar-art`'s `art.json`), checked as JSON then. Or `{"computed": "<feature id>"}`: that feature's settings the loader works out at each start (`nathan-dss`: `{"pair_text_first": n}` from the number the mod's package was installed under; `card-icon`: its frames); the mod must name the feature in `features` |
 | `bins` | `{name: "files/behaviour/<x>.bin"}` or `{name: {"build", "sha256"}}` (a recipe output the kind makes as data, bin or a feature's data file, e.g. `sotn-shield-spells`' `shield-rod.dat`), ≤8, ≤32 MB together; behaviour.txt gets `bin <name>`, read with `hod.bytes(name)` |
@@ -764,6 +767,21 @@ Store version guard (MOD_SAVE_DATA_DESIGN 3.4): only when the placed proxy carri
 newer version of the mod read-only. The Mod save data table shows each store's version and flags a newer one; Start's
 summary names each enabled mod whose store (the test store with `debug_store`) is newer; Import's confirm says so too.
 Clear is the way back for a deliberate downgrade.
+
+**Fields, draw options and event answers at a glance** (the engine headers are the full rules: `bh_game_api.h`,
+`bh_draw_api.h`, `bh_character_api.h`, `bh_events.h`; an unknown field or option raises):
+
+| What | Names |
+| --- | --- |
+| `hod.get(p, f)` / `p.f`, a player | `hp`, `hp_max`, `mp`, `is_local`, `alive`, `index`, `x`, `y`, `facing`, `scale_x`, `scale_y`, `guard`, `held`, `int`, `atk`, `weapon_atk`, `character`, `body.frame`, `playtime`, `equip.0`..`equip.14` (hod.get only). `x`, `y` are the point the game computes from the body box (player +0x8EC/+0x8F0: the body's centre, where the glyph art is drawn), not the feet |
+| an enemy | `x`, `y`, `vx`, `vy`, `facing`, `hp`, `hp_max`, `alive`, `target_x`, `target_y`, `death_ticks`, `on_floor`, `wall_left`, `wall_right` |
+| a shot | `x`, `y`, `vx`, `vy`, `marker`, `owner`, `level`, `struck`, `ends` |
+| a host character (the mod's own, 9.1) | the template's fields, plus `velocity.x`, `velocity.y`, `grounded`, `crouching`, `seat`, `move.walk_speed`, `move.jump_velocity`, `move.gravity_scale`, `move.air_jumps_max` |
+| `hod.set(p, f, v)` | only a host character of this mod, on its owner's machine: the template's owner-write fields (in range), `velocity.x` / `velocity.y` (-3000..3000 px/s), the `move.*` scales. Not for ordinary players |
+| `hod.draw(sprite, frame, x, y, {...})` | `relative` (`after_body` / `before_body`), `blend` (`alpha` / `add`), `scale_x`, `scale_y` (1/64..64), `angle` (radians), `opacity` (0..1), `flip`, `tint` (0xRRGGBB), `pivot_x`, `pivot_y`, `depth`, `list` (0-6), `palette` (0-255), `palette_of`. `hod.draw_quads{source, verts, blend, relative, depth, list, palette, palette_of}` |
+| `attack` answer | `{add_elements = mask or names, scale = 0..1000}`; nothing else is read (`cancel` is ignored, and `scale = 0` still leaves 1 damage) |
+| `cast` answer | `"native"`, `"handled"`, `"refuse"` |
+| `hurt` answer | `{amount, cancel = true, strip_status, absorb, ...}` (spec §5.1) |
 
 **Script calls for familiar-style mods (Familiars G1, G2, G9, G3, G5, G11; proxy ec06885 and ce0c377).** Spec: the
 "Familiars G1, G2, G9" and "Familiars G3, G5, G11" sections at the end of `BEHAVIOUR_API_SPEC.md`; the engine headers'
@@ -896,7 +914,8 @@ collision_shapes on (stage <name>: N shapes from <mods>)`; `hod.debug`'s cell vi
 1. **Reading** (`Patch`): the zip limits, `hodmod.json`, `parse_manifest` (every rule in sections 2-10), carried files
    against their `sha256`. Any failure is a `PatchError` and the mod is listed as broken with that message.
 2. **Hash**: the mod's identity in records is its `id`; the whole zip's sha256 (`Patch.sha256`) tells versions apart.
-   Adding a mod with an existing user mod's id replaces it; a built-in id is refused. The resources folder is keyed
+   Adding a mod with an existing user mod's id replaces it; a built-in id is refused unless the mod is an update of
+   that built-in (11.1). The resources folder is keyed
    by the hash of the `resources` block, so a changed block takes the files again.
 3. **Check** (`check`, each time the list is looked at): the allowed capabilities (2.1), the game build (section 4),
    each overlay made from the player's own file (recipes run and their results hashed), the proxy parts it needs.
@@ -917,6 +936,36 @@ collision_shapes on (stage <name>: N shapes from <mods>)`; `hod.debug`'s cell vi
    different groups, `enemy-drops` while drop slots are free).
 5. **Turning on**: options chosen, the files written or served, groups written at their time (5); turning off puts
    everything back.
+
+### 11.1 Shipping an update to a built-in mod (0.6.1)
+
+A newer version of a mod that comes with the tools reaches players without a tools release: the player adds it with
+**Add** (or drops it on the page) like any mod. The Mod Loader takes it as an **update** when all of these hold
+(`hodlib/shippedmods.py`, against the tools' record `tools/modloader/mods/shipped.json`):
+
+- the same mod `uuid` and the same `id` as the shipped version;
+- a higher `version` than the one in use (the shipped one, or an update added before);
+- nothing built-in-only the shipped version doesn't already do: no new `code-patch`/`stage-time`/`survival-arena`
+  need or proxy feature, no new `player_module`, pin, built-in character UUID, character without a host, enemy kit
+  (only a built-in that ships one may have one), non-`module-clone` enemy kit recipe, shot module outside the 9.x rules or package file made as native code
+  (`nathan-module`, `cotm-enemy-modules`). No compiled mod code comes through an update, and the native-file rules
+  (no `.dll`/`.exe`/`.o`/`.aot` carried or as an overlay target) hold as for every mod.
+
+Keep every other UUID of the shipped manifest too (items, packages, characters): saves, item numbers, other mods'
+`depends` and the player's settings for the mod (kept by `id`) stay valid. The update keeps the built-in's rules, its
+place in the list and its on/off state. It is stored in the Mod Loader's own added-mods folder (`loader_data/hodmods`),
+so a tools update never overwrites it; it is used while it is newer than the tools' own file, and a tools update that
+ships the same or a newer version takes over again (the old update is then shown as not used). The mod's line reads
+"built-in v7, update v8 added"; its right-click menu has **Remove the update**, which goes back to the shipped version.
+
+Refused: the shipped `uuid` under another `id`, another `uuid` under a shipped `id`, an equal or lower `version`, and
+any new built-in-only power (the message names it). A file copied over the shipped one in `tools/modloader/mods/` by
+hand gets the same rules (a higher version is an update; anything else is listed as can't be on); Add is the supported
+way. Tools developers: `tools/make_hodmods.py` writes the record with every built-in it builds; commit `shipped.json`
+with the `.hodmod` (`modloader/test_builtin_update.py` checks they match).
+
+Limit (0.6.1): the level editor and Enemy Maker still read a built-in's enemy kit, items and music from the shipped
+file, so an update of `cotm-enemies` that changes its kit is seen only by the Mod Loader.
 
 ## 12. What a mod made outside the tools can and can't do
 
@@ -1046,6 +1095,17 @@ find on your own game (section 14 and `MARKUP_AND_BUILD.md` §14-§15).
 - **No mod works in a game started another way** (section 10): the game's files are never changed, and everything
   the proxy runs or serves needs a start from the Mod Loader or the level editor's Play.
 - **No mod restricts online play.**
+- **`item_slots` row offsets start at 4.** A row's `check` / `fill` / `set` offsets run 4 .. size + 3 (a WEPN row: 4 to
+  153): the table-row layout's +0..+3 is the row before's last word ("+0x00-0x03 belongs to the row before"), and
+  size .. size + 3 is this row's own last word (`ITEM_SLOTS_SPEC.md` §5).
+- **Names in a mod are lower-case letters, digits and `-` only** (`^[a-z0-9][a-z0-9-]{0,39}$`, the mod id rule, no
+  `_`): behaviour script ids and the names in `data`, `bins`, `items` and `characters` ("bad name 'ooe_glyphs'").
+- **`rom-sprite` pack pages keep x flips only.** With `"pack": {"pages": [...]}` a source frame with a y-flipped part is
+  refused: use `"pack": "rows"` for it. A frame with x-flipped parts also needs its page listed as `{"src": ...,
+  "mirror": true}` (a second page file, `f_<name>_1.csr`, beside the unflipped one).
+- **`host-module-func` finds leaf functions too** (since 2026-12-02). About a third of a module's functions have no
+  stack frame and no `.pdata` entry; the loader ends them at the next mapped function or `.pdata` entry. Before, they
+  were "not found in its library" (dllShanoa 83251310 and 832513A8).
 
 ## 15. Errors and what they mean
 

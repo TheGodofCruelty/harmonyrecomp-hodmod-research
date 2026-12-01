@@ -3,6 +3,32 @@
 What changed in each version of the HoD Level Editor and Mod Loader. The newest version is at the top; changes not
 in a release yet are under "Unreleased". The release package carries this file as CHANGELOG.txt.
 
+## 0.6.1-SUPERALPHA (2026-12-02)
+
+### Added
+- **The package carries the modding docs and the WebAssembly examples.** Beside the .hodmod reference and the build
+  guide, `docs\research\` now has the behaviour API spec, the ROM art recipes, the character host design, the item
+  slots spec and the chest pools notes, at the paths the reference names. `examples\wasm\` has the two WebAssembly
+  behaviour mods (Refectio and the speed test): built .hodmod files to add as they are, plus their C sources.
+- **Mod Loader: Add takes an update of a mod that comes with the tools** (Dana's request). A newer version of a
+  built-in mod (same uuid and id, higher version) can be added like any mod: it is used in the built-in's place, keeps
+  its settings, save data and item numbers, and stays in the Mod Loader's own folder, so a tools update doesn't
+  overwrite it; a tools update shipping the same or a newer version takes over again. The mod's line shows "built-in
+  v7, update v8 added", and its right-click menu removes the update. An update can't do anything built-in-only the
+  shipped version doesn't (no compiled mod code comes back through one). The tools now know their own mods by
+  uuid, id and version (`mods/shipped.json`), so a file copied over a shipped mod gets the same rules instead of the
+  built-in's powers.
+
+### Fixed
+- **Mod Loader: code writes into a character's module find every function** (fixes Dana's report). About a third of
+  a player module's functions (leaf functions, without unwind data) were refused as "not found in its library", so
+  `host-module-func` writes there never went in: Shanoa's weapon-glyph writes in dllShanoa among them. All 12 player
+  modules were checked on both Wrexxial v0.6.0 builds, and a new test resolves every mapped function each run.
+- Docs: the .hodmod reference now lists the player, enemy and shot fields, the `hod.draw` options and what the
+  `attack` and `cast` answers take, and three rules mod makers hit: item_slots row offsets start at 4, names in a mod
+  are lower-case letters, digits and `-`, and rom-sprite pack pages keep x flips only. The build guide no longer says
+  there is no generic converter.
+
 ## 0.6.0-SUPERALPHA (2026-12-01)
 
 ### Added

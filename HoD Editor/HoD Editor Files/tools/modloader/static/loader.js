@@ -1002,7 +1002,7 @@ function renderMods(inPlan) {
       : m.status === 'potential' ? `<span class="badge new" title="${esc(m.reason || '')}">may not work</span>`
       : m.untested ? `<span class="badge" title="${esc(m.reason || '')}">not tested</span>` : '';
     const meta = g.broken ? esc(g.reason || 'cannot read') : ['game mod', g.author && 'by ' + esc(g.author), 'version ' + esc(g.version),
-      madeWith(g.made_with), g.builtin ? 'comes with the tools' : esc(g.file.split(/[\\/]/).pop())].filter(Boolean).join(' · ');
+      madeWith(g.made_with), g.builtin ? (g.update ? hmUpdateText(g.update) : 'comes with the tools') : esc(g.file.split(/[\\/]/).pop())].filter(Boolean).join(' · ');
     const open = L.selHm === g.id;   // (the whole description for the selected one)
     const what = g.broken ? '' : (open ? `<span class="meta">${esc(g.summary || '')}</span>` +
       `<span class="meta">Changes: ${esc((m.changes || []).join('; ') || 'nothing for this game')}</span>` +
@@ -1453,7 +1453,7 @@ document.addEventListener('drop', async (e) => {
     status(`Adding ${f.name}…`);
     try {
       const r = await api((game ? '/api/hodmods/upload?name=' : '/api/mods/upload?name=') + encodeURIComponent(f.name), f, true);
-      if (game) { selectHm(r.hodmod.id); status(`Added the game mod ${r.hodmod.title} (off until you turn it on)`); }
+      if (game) { selectHm(r.hodmod.id); status(r.hodmod.update ? `Added an update of ${r.hodmod.title}, which comes with the tools (used while it is newer than the tools' own; right-click it to remove the update)` : `Added the game mod ${r.hodmod.title} (off until you turn it on)`); }
       else if (!(await offerReplace(r, f.name))) { selectMod(r.mod.id); status(`Added ${r.mod.title}`); }
     } catch (er) { status(`${f.name}: ${er.message}`, true); }
   }
@@ -1495,6 +1495,7 @@ function hmMenu(e, id, inPkgs) {
   else if (!g.broken) items.push(['hm-on', 'Turn on (on Install)']);
   if (on && hmOnIds().length > 1) items.push(['hm-up', 'Move up'], ['hm-down', 'Move down']);
   if (!inPkgs && !g.builtin) items.push(['hm-delete', 'Delete…', 'danger']);
+  if (!inPkgs && g.builtin && g.update && g.update.added) items.push(['hm-unupdate', `Remove the update (back to version ${g.update.shipped})…`, 'danger']);
   openMenu(e, items);
 }
 $('mods').addEventListener('contextmenu', (e) => {
@@ -1549,6 +1550,7 @@ $('ctx').addEventListener('click', async (e) => {
     if (b.dataset.a === 'hm-up') hmMove(hmId, -1);
     if (b.dataset.a === 'hm-down') hmMove(hmId, 1);
     if (b.dataset.a === 'hm-delete') askRemoveHm(hmId);
+    if (b.dataset.a === 'hm-unupdate') askRemoveUpdate(hmId);
     return;
   }
   if (ed && b.dataset.a === 'uninstall-editor') {
@@ -1569,6 +1571,24 @@ It was installed from the level editor. Its level file in the editor is not touc
   if (b.dataset.a === 'in' && mod) putInPlan(mod);
   if (b.dataset.a === 'delete' && mod) askRemove(mod);
 });
+function hmUpdateText(u) {   // (a mod that comes with the tools, with an update: hodmods.Mods.layout)
+  const who = u.added ? 'added' : 'copied into the tools folder';
+  return u.used ? `built-in v${u.shipped}, update v${u.version} ${who}`
+    : `comes with the tools (v${u.shipped}); update v${u.version} ${who} is not used: ${esc(u.reason)}`;
+}
+async function askRemoveUpdate(id) {
+  const g = hmList().find((x) => x.id === id);
+  if (!g || !g.update || !g.update.added) return;
+  if (!confirm(`Remove the update of “${g.title}” (version ${g.update.version})?
+
+The version that comes with the tools (version ${g.update.shipped}) is used again. Its settings and save data stay.`)) return;
+  try {
+    const r = await api('/api/hodmods/remove_update', { id });
+    status(`Removed ${r.removed}` + ((r.notes || []).length ? '. Note: ' + r.notes.join(' ') : ''), (r.notes || []).length > 0);
+  } catch (e) { status('Remove failed: ' + e.message, true); }
+  L.stateText = null;
+  await refresh();
+}
 async function askRemoveHm(id) {
   const g = hmList().find((x) => x.id === id);
   if (!g || g.builtin) return;
