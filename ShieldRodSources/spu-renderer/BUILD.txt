@@ -1,2 +1,0 @@
-Build on Windows with clang:
-clang -O2 -D_CRT_SECURE_NO_WARNINGS -DCALLBACK= -I dfsound render_sotn_spu.c dfsound/spu.c dfsound/registers.c dfsound/dma.c -o render_sotn_spu.exe
